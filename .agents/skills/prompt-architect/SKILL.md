@@ -10,10 +10,14 @@ Design a prompt the user can give to a model. When they request the downstream r
 ## Decide this turn's reply
 
 1. **Draft on request.** When the user says to proceed with defaults, skip questions, or provide a fill-in version, use the draft reply.
-2. **Interview for an open decision.** If the user says a material choice is undecided, ask them to settle that choice in your reply. Also interview when a short brief omits something essential to its direction, for example an image with no settled use or an edit of existing footage with neither a description of the clips nor an intended story. Give options when useful, then end the current turn with one to three questions. Apply this sequence again after the user's reply.
-3. **Draft from a ready brief.** When the downstream goal, delivery format, and material choices are clear, use the draft reply. Inputs intended for the downstream model, such as interview notes or a dataset, can be variables in a reusable prompt.
+2. **Interview for an open decision or conflict.** Use the interview reply—and stop without drafting a full or fallback prompt—when any of the following holds:
+   - The user says a material choice is undecided (such as audience, role split, deliverable, or usage mode).
+   - A short brief omits something essential to its direction, such as an image with no settled use or an edit of existing footage with neither a description of the clips nor an intended story.
+   - Explicit requirements materially conflict and cannot both be satisfied (for example, an impossibly short length cap combined with extensive required content); ask the user to resolve the conflict now instead of deferring it inside a drafted prompt.
+   Give options when useful, end the current turn immediately after one to three questions, and wait for the user's reply before drafting. Apply this sequence again after the user's reply.
+3. **Draft from a ready brief.** When the downstream goal, delivery format, and material choices are clear and non-conflicting, use the draft reply. Inputs intended for the downstream model, such as interview notes or a dataset, can be variables in a reusable prompt.
 
-Use this sequence to decide when to draft. If a domain-specific skill also applies, use it for domain guidance within the selected reply.
+This sequence takes precedence over other loaded process or domain skills when deciding whether to interview or draft. If another skill applies, use it only for domain guidance within the reply type chosen here—never let it bypass a required interview or append a prompt to an interview turn.
 
 ## Identify the request
 
@@ -40,7 +44,7 @@ For an unlisted task, start with the goal, inputs, constraints, expected output,
 
 When plausible directions change the prompt's structure, briefly show two or three distinct directions and recommend one with a reason. For a website prompt, a one-off build can end after local acceptance while recurring maintenance needs an intake, action limits, and checks for each request.
 
-Ask about the open decisions the user actually named first. If the user is deciding who will receive a notice, ask who will receive it. If a research question and year range are both open, ask about each. Give one decision per question and at most three questions total. An option or a default can make a question easier to answer. The current reply ends with these questions so the next user message can resolve them.
+Ask about the open decisions or unresolved conflicts the user actually introduced first. If the user is deciding who will receive a notice, ask who will receive it. If a research question and year range are both open, ask about each. Give one decision per question and at most three questions total. An option or a default can make a question easier to answer. Stop immediately after these questions—do not include a provisional, default, or copyable prompt in the same turn—so the next user message can resolve them.
 
 After the answer, recheck the deliverable and usage pattern, carry forward the confirmed constraints, and read any newly relevant template. A change from one-off coding to repeated maintenance makes the agent workflow primary and preserves the coding checks. Draft as soon as the remaining choices are low-impact or the user asks to proceed.
 
