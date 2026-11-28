@@ -5,27 +5,29 @@ description: Use when a user wants to search, retrieve, apply, or add reusable p
 
 # Prompt Architect
 
-Manage and use a lightweight, Markdown-based prompt library for fast retrieval, while supporting custom prompt drafting and refinement when no saved prompt fits.
+Manage and use a large, Markdown-based prompt library (2,400+ categorized prompts) via a **two-level progressive index** for fast retrieval, while supporting custom prompt drafting and refinement when no saved prompt fits.
 
-## Mode 1: 检索与快速使用（默认优先）
+## Mode 1: 两级索引快速检索与使用（默认优先）
 
 When the user asks to find, pick, apply, or reuse a prompt (or makes a prompt request that likely matches an existing template):
 
-1. Read [`prompts/INDEX.md`](prompts/INDEX.md) first. Do not preload all prompt files upfront.
-2. Match candidates by category, use case, or tags. If the library grows large, grep `tags:` or keywords inside `prompts/` to narrow down.
-3. Read only the top 1–3 matched files under `prompts/<category>/<slug>.md`.
-4. **Single clear match**: Substitute any known `{{variables}}` from the user's message, keep unresolved required variables clearly marked, and return one copyable prompt—or execute the prompt directly when the user asked for the downstream output itself.
-5. **Multiple plausible matches**: Briefly list 2–3 candidates with their use cases and ask the user to choose one.
-6. **No match**: Fall back to Mode 3 to draft a custom prompt.
+1. **Level 1 — Read [`prompts/INDEX.md`](prompts/INDEX.md)** first. Do not preload individual prompt files upfront. Identify the 1–2 most relevant categories from the 15-category table.
+2. **Level 2 — Read `prompts/<category>/INDEX.md`** (and if that category has paginated files such as `INDEX-2.md`, read the next page or grep keywords across `prompts/<category>/INDEX*.md` or `prompts/*/*.md` `tags:` lines).
+3. **Select & Load**: Read only the top 1–3 matched files under `prompts/<category>/<slug>.md`.
+4. **Apply**:
+   - **Single clear match**: Substitute known `{{variables}}` or placeholders (`【...】` / `[...]`) from the user's message, keep unresolved required variables clearly marked, and return one copyable prompt—or execute it directly when the user asked for the downstream output itself.
+   - **Language note**: Original prompt text is preserved verbatim (`en` or `zh`) for best instruction-following fidelity; if the user prefers the prompt translated or adapted into Chinese/English, adapt it cleanly while keeping all constraints intact.
+   - **Multiple plausible matches**: Briefly list 2–3 candidates with their use cases and ask the user to pick one.
+   - **No match**: Fall back to Mode 3 to draft a custom prompt.
 
-## Mode 2: 收录与整理新提示词
+## Mode 2: 收录、归类与整理新提示词
 
-When the user asks to save, add, organize, or update a prompt in the library:
+When the user asks to save, add, organize, or re-categorize prompts in the library:
 
 1. Read [`prompts/_TEMPLATE.md`](prompts/_TEMPLATE.md) and [`prompts/INDEX.md`](prompts/INDEX.md).
-2. Create or update `prompts/<category>/<slug>.md` using the standard YAML frontmatter (`id`, `title`, `category`, `tags`, `model`, `variables`) and the three sections (`## 适用场景`, `## 提示词正文`, `## 使用说明`). Reuse an existing category folder or create a new lowercase hyphenated category folder when appropriate.
-3. Add or update the corresponding row in [`prompts/INDEX.md`](prompts/INDEX.md) so future lookups remain single-read fast.
-4. Confirm the saved file path, search tags, and declared `{{variables}}`.
+2. Create or update `prompts/<category>/<slug>.md` using the standard YAML frontmatter (`id`, `title`, `original_title`, `category`, `lang`, `tags`, `model`, `source`, `source_url`, `license`, `original_category`, `variables`) and the three sections (`## 适用场景`, `## 提示词正文`, `## 使用说明`). Reuse an existing category folder or create a new lowercase hyphenated category folder when reorganizing.
+3. Update BOTH the category's `prompts/<category>/INDEX.md` (or latest `INDEX-*.md` page if paginated) and the category count in [`prompts/INDEX.md`](prompts/INDEX.md).
+4. Confirm the saved file path, search tags, and declared variables.
 
 ## Mode 3: 从头编写 / 改写定制提示词
 

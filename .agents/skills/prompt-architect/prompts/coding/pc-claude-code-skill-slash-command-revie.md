@@ -1,0 +1,46 @@
+---
+id: "coding-pc-claude-code-skill-slash-command-revie"
+title: "编程 · Claude Code Skill (Slash Command): review-and-commit.md"
+original_title: "Claude Code Skill (Slash Command): review-and-commit.md"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "structured", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "STRUCTURED"
+variables: []
+---
+
+# 编程 · Claude Code Skill (Slash Command): review-and-commit.md
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：allowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)
+
+## 提示词正文
+
+```text
+---
+allowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)
+description: Create a git commit
+---
+
+## Context
+
+- Current git status: !`git status`
+- Current git diff (staged and unstaged changes): !`git diff HEAD`
+- Current branch: !`git branch --show-current`
+- Recent commits: !`git log --oneline -10`
+
+## Your task
+
+Review the existing changes and then create a git commit following the conventional commit format. If you think there are more than one distinct change you can create multiple commits.
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

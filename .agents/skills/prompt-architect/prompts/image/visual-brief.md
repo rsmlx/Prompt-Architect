@@ -1,24 +1,30 @@
 ---
-id: image-visual-brief
-title: 结构化生图提示词模板
-category: image
-tags: [生图, 绘图, 视觉设计, 海报, image, Midjourney, photography]
-model: 通用
+id: "image-visual-brief"
+title: "结构化生图提示词模板"
+original_title: "结构化生图提示词模板"
+category: "image"
+lang: "en"
+tags: ["图像与视觉生成", "image", "生图", "绘图", "视觉设计", "海报", "Midjourney", "photography", "English"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "image"
 variables:
-  - name: subject
-    desc: 画面核心主体与动作状态
+  - name: "subject"
+    desc: "画面核心主体与动作状态"
     required: true
-  - name: purpose
-    desc: 图片用途与版面场景（如封面主图、产品展示）
+  - name: "purpose"
+    desc: "图片用途与版面场景（如封面主图、产品展示）"
     required: true
-  - name: style
-    desc: 媒介与视觉风格（如胶片摄影、3D 渲染、极简扁平）
+  - name: "style"
+    desc: "媒介与视觉风格（如胶片摄影、3D 渲染、极简扁平）"
     required: false
-  - name: aspect_ratio
-    desc: 画幅比例（如 16:9、3:4、1:1）
+  - name: "aspect_ratio"
+    desc: "画幅比例（如 16:9、3:4、1:1）"
     required: false
-  - name: composition_notes
-    desc: 构图、留白或文字位置要求
+  - name: "composition_notes"
+    desc: "构图、留白或文字位置要求"
     required: false
 ---
 
@@ -40,6 +46,6 @@ Aspect Ratio & Constraints: {{aspect_ratio}} (default 16:9); describe all elemen
 
 ## 使用说明
 
-- 必填变量：`{{subject}}`、`{{purpose}}`
-- 可选变量：`{{style}}`、`{{aspect_ratio}}`、`{{composition_notes}}`
-- 可选补充：使用英文描述通常对 Midjourney / Flux / Imagen 等生图模型更稳定；仅在目标平台明确支持时再附加 `--ar` 或独立的负面提示词字段。
+- 关键变量/占位符：`{{subject}}`、`{{purpose}}`、`{{style}}`、`{{aspect_ratio}}`、`{{composition_notes}}`
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

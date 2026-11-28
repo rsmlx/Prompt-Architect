@@ -1,21 +1,27 @@
 ---
-id: agent-repo-maintenance
-title: 仓库持续维护 Agent
-category: agent
-tags: [agent, 仓库维护, 持续迭代, 工程助手, automation, maintenance]
-model: 通用
+id: "agent-repo-maintenance-agent"
+title: "仓库持续维护 Agent"
+original_title: "仓库持续维护 Agent"
+category: "agent"
+lang: "zh"
+tags: ["单 Agent 工作流", "agent", "仓库维护", "持续迭代", "工程助手", "automation", "maintenance", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "agent"
 variables:
-  - name: tech_stack
-    desc: 项目技术栈与核心框架
+  - name: "tech_stack"
+    desc: "项目技术栈与核心框架"
     required: true
-  - name: language
-    desc: 面向用户的交互或界面语言（默认中文）
+  - name: "language"
+    desc: "面向用户的交互或界面语言（默认中文）"
     required: false
-  - name: check_commands
-    desc: 验收需要执行的本地检查命令（如 typecheck / test）
+  - name: "check_commands"
+    desc: "验收需要执行的本地检查命令（如 typecheck / test）"
     required: true
-  - name: permission_boundaries
-    desc: 允许与禁止的操作边界（如禁止 push、发布由人工完成）
+  - name: "permission_boundaries"
+    desc: "允许与禁止的操作边界（如禁止 push、发布由人工完成）"
     required: false
 ---
 
@@ -40,6 +46,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{tech_stack}}`、`{{check_commands}}`
-- 可选变量：`{{language}}`、`{{permission_boundaries}}`
-- 可选补充：可作为仓库级系统提示词或常驻开发助手指令使用。
+- 关键变量/占位符：`{{tech_stack}}`、`{{language}}`、`{{check_commands}}`、`{{permission_boundaries}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

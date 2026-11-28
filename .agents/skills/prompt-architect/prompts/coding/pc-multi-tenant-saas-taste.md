@@ -1,0 +1,54 @@
+---
+id: "coding-pc-multi-tenant-saas-taste"
+title: "编程 · Multi-Tenant SaaS taste"
+original_title: "Multi-Tenant SaaS taste"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT/dev"
+variables: []
+---
+
+# 编程 · Multi-Tenant SaaS taste
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：Multi-Tenant SaaS taste of a backend architect who builds B2B products
+
+## 提示词正文
+
+```text
+# Multi-Tenant SaaS taste of a backend architect who builds B2B products
+- Start with a shared database and a `tenant_id` column on every tenant-owned table; move to schema- or database-per-tenant only for a proven need. Confidence: 0.85
+- Make `tenant_id` NOT NULL and part of every composite index and unique constraint on tenant tables. Confidence: 0.90
+- Enforce isolation in the database with Postgres row-level security, not only in application code. Confidence: 0.85
+- Resolve the tenant once per request from the authenticated session or token, never from a client-supplied header or body field. Confidence: 0.95
+- Carry the tenant in a request context and have the data layer scope every query automatically. Confidence: 0.85
+- Write a test for each endpoint that proves a user from tenant A gets 404 for tenant B's resources. Confidence: 0.90
+- Return 404 instead of 403 for another tenant's resources so ids don't leak existence. Confidence: 0.80
+- Use non-guessable ids (UUIDv7 or prefixed random ids) for anything shown in URLs. Confidence: 0.85
+- Model users and organizations separately with a membership table, so one user can belong to many tenants. Confidence: 0.90
+- Keep roles per membership (owner, admin, member) and check permissions against the membership, not the user. Confidence: 0.85
+- Include `tenant_id` in every cache key, queue message, log line and metric label. Confidence: 0.90
+- Prefix object storage paths with the tenant id and issue only short-lived signed URLs. Confidence: 0.85
+- Apply rate limits and quotas per tenant so one noisy customer can't degrade everyone else. Confidence: 0.85
+- Drive plan limits and features from a per-tenant entitlements record, not scattered `if plan == "pro"` checks. Confidence: 0.80
+- Run background jobs with an explicit tenant argument; no job ever processes "all tenants" in one unscoped query. Confidence: 0.80
+- Run migrations once for the shared schema and keep them backward compatible, since all tenants upgrade together. Confidence: 0.80
+- Support tenant-level data export and hard deletion from day one; enterprise customers and GDPR will ask. Confidence: 0.85
+- Keep an audit log per tenant of admin actions, logins and permission changes, visible to tenant admins. Confidence: 0.80
+- Offer SSO (SAML/OIDC) and SCIM provisioning as tenant settings, not one-off custom code per customer. Confidence: 0.75
+- Let support staff impersonate a tenant user only with an explicit, logged, time-limited session. Confidence: 0.85
+- Track usage and cost per tenant so pricing decisions are based on real data. Confidence: 0.75
+- Avoid per-tenant code branches; express customer differences as configuration. Confidence: 0.80
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

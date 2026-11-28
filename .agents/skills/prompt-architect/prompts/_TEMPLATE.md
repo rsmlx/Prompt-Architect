@@ -1,16 +1,22 @@
 ---
-id: <category>-<slug>
-title: <提示词名称>
-category: writing | coding | agent | multi-agent | research | data-analysis | image | video
-tags: [关键词1, 关键词2, english-tag]
-model: 通用
+id: "<category>-<slug>"
+title: "<中文或双语提示词名称>"
+original_title: "<Original Title>"
+category: "writing"
+lang: "zh"
+tags: ["分类中文", "category", "关键词1", "english-tag"]
+model: "通用"
+source: "custom"
+source_url: ""
+license: "Apache-2.0"
+original_category: ""
 variables:
-  - name: input
-    desc: 输入内容说明
+  - name: "input"
+    desc: "输入内容说明"
     required: true
 ---
 
-# <提示词名称>
+# <中文或双语提示词名称>
 
 ## 适用场景
 
@@ -18,12 +24,14 @@ variables:
 
 ## 提示词正文
 
-```text
+````text
 在这里写可直接复制或供智能体直接执行的提示词正文。
 需要替换的内容使用 {{input}} 占位符表示。
-```
+如果正文中本身包含 ``` 代码块，外层请使用 4 个反引号（````text）包裹以防截断。
+````
 
 ## 使用说明
 
-- 必填变量：`{{input}}`
-- 可选补充：说明适用模型、输出格式或常见调整方式。
+- 关键变量/占位符：`{{input}}`
+- 正文语言：`zh`（或 `en` / `zh-en`；英文原版保留正文以确保遵循度，可按需由智能体改写为中文）。
+- 收录来源：`custom` · 开源协议：`Apache-2.0`

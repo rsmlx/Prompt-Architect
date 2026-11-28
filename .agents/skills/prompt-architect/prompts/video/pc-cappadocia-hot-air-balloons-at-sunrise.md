@@ -1,0 +1,32 @@
+---
+id: "video-pc-cappadocia-hot-air-balloons-at-sunrise"
+title: "视频 · Cappadocia Hot Air Balloons at Sunrise (Image-to-Video Animation)"
+original_title: "Cappadocia Hot Air Balloons at Sunrise (Image-to-Video Animation)"
+category: "video"
+lang: "en"
+tags: ["视频与分镜脚本", "video", "prompts.chat", "text", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT"
+variables: []
+---
+
+# 视频 · Cappadocia Hot Air Balloons at Sunrise (Image-to-Video Animation)
+
+## 适用场景
+
+适用于「视频与分镜脚本」场景（来源：prompts.chat）：Start from the step 2 image "Colorful Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Sunrise" as the exact first frame, and animate it into a calm...
+
+## 提示词正文
+
+```text
+Start from the step 2 image "Colorful Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Sunrise" as the exact first frame, and animate it into a calm ${duration:6}-second cinematic shot. Keep the fairy chimneys, rock pinnacles, balloon colors and layout, valley mist, warm right-side sunrise light, and style exactly as in the image. The camera makes a slow, smooth forward drift with a slight upward tilt, as if rising gently with the scene. The balloons rise slowly at slightly different speeds, the mist slides softly through the valley gaps, and near rocks show a soft parallax against the farther balloons. Natural, realistic motion, no people, no crowds, no cuts, no text, no logos. Soft morning ambience, distant quiet air, faint breeze.
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

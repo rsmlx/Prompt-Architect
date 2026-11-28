@@ -1,21 +1,27 @@
 ---
-id: data-analysis-metric-diagnostic
-title: 数据指标计算与异常诊断
-category: data-analysis
-tags: [数据分析, 指标, 异动分析, SQL, BI, data-analysis, metrics]
-model: 通用
+id: "data-analysis-metric-diagnostic"
+title: "数据指标计算与异常诊断"
+original_title: "数据指标计算与异常诊断"
+category: "data-analysis"
+lang: "zh"
+tags: ["数据分析与可视化", "data-analysis", "数据分析", "指标", "异动分析", "SQL", "BI", "metrics", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "data-analysis"
 variables:
-  - name: question
-    desc: 要回答的业务问题或异动现象
+  - name: "question"
+    desc: "要回答的业务问题或异动现象"
     required: true
-  - name: dataset
-    desc: 数据表结构、字段或文件路径
+  - name: "dataset"
+    desc: "数据表结构、字段或文件路径"
     required: true
-  - name: metrics
-    desc: 核心指标及口径定义
+  - name: "metrics"
+    desc: "核心指标及口径定义"
     required: true
-  - name: comparison_baseline
-    desc: 对比基准周期或对照组
+  - name: "comparison_baseline"
+    desc: "对比基准周期或对照组"
     required: false
 ---
 
@@ -44,6 +50,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{question}}`、`{{dataset}}`、`{{metrics}}`
-- 可选变量：`{{comparison_baseline}}`
-- 可选补充：如需要输出可直接执行的 SQL 或 Python 分析脚本，可在提问时补充目标方言。
+- 关键变量/占位符：`{{question}}`、`{{dataset}}`、`{{metrics}}`、`{{comparison_baseline}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

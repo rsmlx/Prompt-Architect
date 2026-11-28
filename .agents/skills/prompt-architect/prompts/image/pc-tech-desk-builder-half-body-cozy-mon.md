@@ -1,0 +1,109 @@
+---
+id: "image-pc-tech-desk-builder-half-body-cozy-mon"
+title: "生图 · Tech Desk “Builder” (half-body, cozy monitor glow)"
+original_title: "Tech Desk “Builder” (half-body, cozy monitor glow)"
+category: "image"
+lang: "en"
+tags: ["图像与视觉生成", "image", "prompts.chat", "structured", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "STRUCTURED"
+variables: []
+---
+
+# 生图 · Tech Desk “Builder” (half-body, cozy monitor glow)
+
+## 适用场景
+
+适用于「图像与视觉生成」场景（来源：prompts.chat）："category": "TECH_DESK_BUILDER_HALF_BODY",
+
+## 提示词正文
+
+```text
+{
+  "category": "TECH_DESK_BUILDER_HALF_BODY",
+  "subject": {
+    "demographics": "Adult woman, 21-29, Turkish-looking, creator vibe.",
+    "hair": {
+      "color": "Dark brown",
+      "style": "Low ponytail or loose waves",
+      "texture": "Strands visible, slight flyaways"
+    },
+    "face": {
+      "eyes": "Focused but friendly",
+      "skin_details": "Real texture, no smoothing",
+      "makeup": "Minimal"
+    },
+    "clothing": {
+      "outfit": "Casual black top + light cardigan, no logos",
+      "fabric": "Real knit weave, subtle wrinkles"
+    },
+    "accessories": {
+      "jewelry": ["Silver hoops"]
+    }
+  },
+  "pose": {
+    "type": "Half-body seated",
+    "orientation": "Body slightly angled, shoulders relaxed",
+    "hands": "One hand near trackpad, other tucking hair behind ear",
+    "gaze": "Looking at camera with small smirk",
+    "posture": "Relaxed confident"
+  },
+  "setting": {
+    "environment": "Minimal desk setup",
+    "background_elements": [
+      "Laptop/monitor with generic blurred UI (NO readable text)",
+      "Warm desk lamp + cool monitor glow mix",
+      "Plant in corner, small clutter blurred"
+    ],
+    "depth": "Face sharp, background bokeh"
+  },
+  "camera": {
+    "shot_type": "Half-body lifestyle portrait",
+    "angle": "Slightly above eye level",
+    "focal_length_equivalent": "26mm phone or 50mm pro",
+    "framing": "4:5",
+    "focus": "Eyes sharp"
+  },
+  "lighting": {
+    "source": "Warm lamp + cool monitor glow",
+    "direction": "Soft mixed lighting with gentle shadows",
+    "highlights": "Natural facial speculars",
+    "shadows": "Soft, realistic"
+  },
+  "mood_and_expression": {
+    "tone": "Cozy creator, confident",
+    "expression": "Micro-smirk",
+    "atmosphere": "Late-night build session vibe"
+  },
+  "style_and_realism": {
+    "style": "Photorealistic lifestyle",
+    "imperfections": "Mild noise, slight imperfect WB"
+  },
+  "technical_details": {
+    "aspect_ratio": "4:5",
+    "noise": "Mild",
+    "resolution": "High"
+  },
+  "constraints": {
+    "adult_only": true,
+    "no_text": true,
+    "no_logos": true,
+    "no_watermarks": true,
+    "no_readable_screens": true
+  },
+  "negative_prompt": [
+    "readable UI text", "logos", "watermark",
+    "plastic skin", "cgi",
+    "extra fingers", "warped hands"
+  ]
+}
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

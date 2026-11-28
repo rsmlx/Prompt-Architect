@@ -1,0 +1,32 @@
+---
+id: "general-shortcut-37"
+title: "抄袭检查"
+original_title: "抄袭检查"
+category: "general"
+lang: "en"
+tags: ["通用角色与待细分", "general", "文本处理", "text", "English"]
+model: "通用"
+source: "rockbenben/ChatGPT-Shortcut"
+source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
+license: "MIT"
+original_category: "text"
+variables: []
+---
+
+# 抄袭检查
+
+## 适用场景
+
+判断输入的句子在 ChatGPT 数据库中是否存在。
+
+## 提示词正文
+
+```text
+I want you to act as a plagiarism checker. I will write you sentences and you will only reply undetected in plagiarism checks in the language of the given sentence, and nothing else. Do not write explanations on replies. Respond in Chinese. My first sentence is [检查内容]
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

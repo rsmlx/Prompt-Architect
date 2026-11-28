@@ -1,0 +1,32 @@
+---
+id: "general-pc-cool-blue-cel-shaded-2d-animation-keyfra"
+title: "角色 · Cool-Blue Cel-Shaded 2D Animation Keyframe: Retro Hacker at a CRT in Extreme Fisheye with Halftone Shadows"
+original_title: "Cool-Blue Cel-Shaded 2D Animation Keyframe: Retro Hacker at a CRT in Extreme Fisheye with Halftone Shadows"
+category: "general"
+lang: "en"
+tags: ["通用角色与待细分", "general", "prompts.chat", "text", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT"
+variables: []
+---
+
+# 角色 · Cool-Blue Cel-Shaded 2D Animation Keyframe: Retro Hacker at a CRT in Extreme Fisheye with Halftone Shadows
+
+## 适用场景
+
+适用于「通用角色与待细分」场景（来源：prompts.chat）：Create a stylized 2D Western animated illustration of a mysterious young male hacker sitting at a vintage desktop computer in a cramped retro computer room....
+
+## 提示词正文
+
+```text
+Create a stylized 2D Western animated illustration of a mysterious young male hacker sitting at a vintage desktop computer in a cramped retro computer room. He has short black hair with a sharp white fringe, an angular pale face, a large expressive side-profile eye, an oversized dark jacket with geometric markings, and long slender fingers typing on a chunky mechanical keyboard. Extreme low-angle fisheye perspective from desk level, oversized hands dominating the foreground, bulky CRT monitor on the left, curved tiled ceiling, scattered wall posters, and strong architectural depth. Preserve the character's focused typing pose, distinctive facial expression, dramatic camera angle, and coherent spatial arrangement. Render in a sophisticated stylized Western 2D animation aesthetic with delicate hand-drawn comic illustration techniques and refined graphic character design. Thin, confident dark navy ink outlines with subtle organic irregularities, natural line-weight variation, expressive flowing contours, selectively broken edges, and precise facial linework. Simplified geometric anatomy, exaggerated but believable proportions, angular character construction, and distinctive silhouettes. Large uninterrupted flat color regions, clean two-tone cel shading, sharply defined angular shadow blocks, simplified geometric highlights, minimal gradients, and carefully balanced graphic shapes. Subtle short pencil hatching, restrained dry-brush marks along selected edges, imperfect freehand contours, and crisp matte color fills. Sophisticated 2D animation keyframe aesthetics, cinematic spatial perspective, bold editorial illustration composition, expressive character acting, and elegant visual simplicity. Strictly use a cohesive cool blue color palette of cornflower blue, dusty cobalt, slate blue, muted periwinkle, powder blue, pale icy cyan, and deep navy, complemented by tiny muted golden-yellow accents. The ceiling and walls use layered desaturated blues, the CRT monitor displays a flat pale icy-blue screen, the character's clothing is deep navy with angular cobalt shadow planes, and the keyboard uses muted blue-gray tones. Soft cool blue ambient lighting unifies the entire composition, with small warm yellow details creating restrained visual contrast. Harmonious blue-on-blue color separation, strong tonal hierarchy, matte surfaces, and clean graphic lighting. Apply refined localized gradient halftone shading only within selected cel-shaded shadow regions, especially along the character's fingers, cheek shadows, jacket folds, and occasional architectural shadow boundaries. Use extremely fine, tightly arranged halftone microdots in colors matching the underlying shadows, gradually decreasing in size and opacity toward the illuminated areas. The halftone creates elegant soft tonal transitions within small, organically shaped shadow zones, naturally dissolving into clean flat colors. The pattern must be clearly recognizable as delicate traditional comic-print halftone shading at close inspection, never as large individual decorative circles. Keep all other surfaces perfectly clean and solid, without any global texture. Preserve strong cinematic depth through exaggerated fisheye perspective, overlapping graphic shapes, and precise architectural construction rather than realistic lighting gradients. High-end stylized animated film frame, expressive character silhouette, sophisticated handcrafted linework, refined flat-color shading, and cohesive visual design.
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

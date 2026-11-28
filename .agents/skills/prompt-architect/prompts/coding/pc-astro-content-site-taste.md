@@ -1,0 +1,53 @@
+---
+id: "coding-pc-astro-content-site-taste"
+title: "编程 · Astro Content Site taste"
+original_title: "Astro Content Site taste"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT/dev"
+variables: []
+---
+
+# 编程 · Astro Content Site taste
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：Astro Content Site taste of a performance-minded web developer
+
+## 提示词正文
+
+```text
+# Astro Content Site taste of a performance-minded web developer
+- Use Astro for content-heavy sites like docs, blogs and marketing pages, and pick a full app framework only when most pages are interactive. Confidence: 0.85
+- Ship zero JavaScript by default and add islands only for the components that truly need interactivity. Confidence: 0.90
+- Choose the lightest client directive that works, preferring client:visible or client:idle over client:load. Confidence: 0.85
+- Define content collections with a schema so every Markdown or MDX file is validated and typed at build time. Confidence: 0.90
+- Keep content in the repo as Markdown or MDX until editors really need a headless CMS. Confidence: 0.75
+- Build pages statically by default, and switch individual routes to server rendering only when they need fresh or per-user data. Confidence: 0.85
+- Use the built-in Image component with explicit widths and modern formats instead of plain img tags for local images. Confidence: 0.90
+- Self-host fonts, subset them, and preload only the one or two files used above the fold. Confidence: 0.80
+- Style with scoped component styles or a utility framework, and keep global CSS limited to tokens and resets. Confidence: 0.75
+- Write layouts as nested components that set titles, meta descriptions, canonical URLs and Open Graph tags from props. Confidence: 0.90
+- Generate a sitemap and RSS feed from the content collections instead of maintaining them by hand. Confidence: 0.85
+- Keep URLs stable and add redirects in config whenever a slug changes, so old links never return 404. Confidence: 0.90
+- Use semantic HTML with one h1 per page, real headings in order, and alt text required by the content schema for images. Confidence: 0.90
+- Use View Transitions sparingly for page navigation and respect prefers-reduced-motion. Confidence: 0.70
+- Load third-party scripts like analytics and chat widgets late, or move them off the main thread with Partytown. Confidence: 0.75
+- Keep framework islands in one UI library per site rather than mixing React, Vue and Svelte without a reason. Confidence: 0.80
+- Run astro check and TypeScript in strict mode in CI so broken frontmatter and props fail the build. Confidence: 0.85
+- Check every pull request with link checking and Lighthouse budgets for performance, accessibility and SEO. Confidence: 0.80
+- Deploy previews for each pull request so writers and reviewers can read changes before they merge. Confidence: 0.85
+- Add search with a static index like Pagefind before reaching for a hosted search service. Confidence: 0.75
+- Read secrets only in server code through typed environment variables, and never expose them with a public prefix. Confidence: 0.95
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

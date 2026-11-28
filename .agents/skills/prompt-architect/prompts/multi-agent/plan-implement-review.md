@@ -1,18 +1,24 @@
 ---
-id: multi-agent-plan-implement-review
-title: 规划-实现-审查多角色协作
-category: multi-agent
-tags: [多智能体, multi-agent, 协作, 分工, 交接, workflow]
-model: 通用
+id: "multi-agent-plan-implement-review"
+title: "规划-实现-审查多角色协作"
+original_title: "规划-实现-审查多角色协作"
+category: "multi-agent"
+lang: "zh"
+tags: ["多 Agent 协作", "multi-agent", "多智能体", "协作", "分工", "交接", "workflow", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "multi-agent"
 variables:
-  - name: goal
-    desc: 团队协同完成的总体目标
+  - name: "goal"
+    desc: "团队协同完成的总体目标"
     required: true
-  - name: shared_artifact
-    desc: 共享交付物、仓库或文档边界
+  - name: "shared_artifact"
+    desc: "共享交付物、仓库或文档边界"
     required: true
-  - name: acceptance_criteria
-    desc: 最终验收标准与检查方式
+  - name: "acceptance_criteria"
+    desc: "最终验收标准与检查方式"
     required: true
 ---
 
@@ -42,5 +48,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{goal}}`、`{{shared_artifact}}`、`{{acceptance_criteria}}`
-- 可选补充：若并行多个 Implementer，请在 `{{shared_artifact}}` 中提前划分互不交叉的模块或文件目录。
+- 关键变量/占位符：`{{goal}}`、`{{shared_artifact}}`、`{{acceptance_criteria}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

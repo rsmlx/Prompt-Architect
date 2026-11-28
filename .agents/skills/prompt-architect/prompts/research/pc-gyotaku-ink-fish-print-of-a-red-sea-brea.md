@@ -1,0 +1,38 @@
+---
+id: "research-pc-gyotaku-ink-fish-print-of-a-red-sea-brea"
+title: "研究 · Gyotaku Ink Fish Print of a Red Sea Bream and Two Mackerel on Washi Paper"
+original_title: "Gyotaku Ink Fish Print of a Red Sea Bream and Two Mackerel on Washi Paper"
+category: "research"
+lang: "en"
+tags: ["调研与学术研究", "research", "prompts.chat", "text", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT"
+variables: []
+---
+
+# 研究 · Gyotaku Ink Fish Print of a Red Sea Bream and Two Mackerel on Washi Paper
+
+## 适用场景
+
+适用于「调研与学术研究」场景（来源：prompts.chat）：A traditional Japanese gyotaku fish print, made by inking real fish and pressing thin washi paper onto them, photographed flat as a finished artwork. Horizon...
+
+## 提示词正文
+
+```text
+A traditional Japanese gyotaku fish print, made by inking real fish and pressing thin washi paper onto them, photographed flat as a finished artwork. Horizontal 4:3 composition on a sheet of warm off-white handmade washi with visible long kozo fibers, soft deckled edges and a faint crease.
+
+Subject: one red sea bream (madai) printed large across the center, facing left, with two smaller mackerel side by side below it, also facing left. The prints are in deep sumi black ink with the true gyotaku texture: every scale pressed as a fine crescent pattern, fin rays as delicate radiating lines, the gill plate and lateral line clearly embossed, slightly uneven ink density where the paper touched the body more or less firmly, a few dry-brush gaps and soft halos at the edges. The sea bream carries a soft vermilion-red wash over its whole body, fading paler toward the belly; each fish has a small hand-painted eye added with a fine brush, as in classic gyotaku.
+
+Details: a vertical column of brushed Japanese-style calligraphy marks at the right edge is abstract and illegible, with one small red square seal stamp beneath it. Light ink speckles near the fins.
+
+Lighting: even, soft, flat museum reproduction light, true colors, high detail, the paper texture visible across the whole sheet. No frame, no table, no hands, no readable text.
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

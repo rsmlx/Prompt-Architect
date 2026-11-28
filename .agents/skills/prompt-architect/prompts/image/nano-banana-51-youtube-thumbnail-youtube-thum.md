@@ -1,0 +1,37 @@
+---
+id: "image-nano-banana-51-youtube-thumbnail-youtube-thum"
+title: "生图 · YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay"
+original_title: "No. 51: YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay"
+category: "image"
+lang: "en"
+tags: ["图像与视觉生成", "image", "生图", "Nano Banana Pro", "AI绘图", "视觉设计", "English"]
+model: "Nano Banana Pro / Gemini Image"
+source: "YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+source_url: "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+license: "CC-BY-4.0"
+original_category: "Nano Banana Pro"
+variables:
+  - name: "caption_text"
+    desc: "替换参数 caption_text（默认：You Don't Need To Edit Anymore... AI is Here Now）"
+    required: true
+---
+
+# 生图 · YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay
+
+## 适用场景
+
+适用于「图像与视觉生成」场景（来源：Nano Banana Pro）：YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay
+
+## 提示词正文
+
+```text
+Acting as a professional graphics designer and a thumbnail designer, use the attached image to create a high-quality cinematic, attractive and bold Montserrat font text style for the caption. 
+
+The caption of the thumbnail is  ["{argument name="caption_text" default="You Don't Need To Edit Anymore... AI is Here Now"}"]. Make sure to use nice images for the blended background effects. My aspect ratio is 16:9
+```
+
+## 使用说明
+
+- 关键变量/占位符：`{{caption_text}}`
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) · 开源协议：`CC-BY-4.0`

@@ -1,21 +1,27 @@
 ---
-id: writing-rewrite-and-polish
-title: 文本润色与结构改写
-category: writing
-tags: [写作, 润色, 改写, 排版, writing, rewrite, polish]
-model: 通用
+id: "writing-rewrite-and-polish"
+title: "文本润色与结构改写"
+original_title: "文本润色与结构改写"
+category: "writing"
+lang: "zh"
+tags: ["写作改写", "writing", "写作", "润色", "改写", "排版", "rewrite", "polish", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "writing"
 variables:
-  - name: source_text
-    desc: 原始文本或草稿素材
+  - name: "source_text"
+    desc: "原始文本或草稿素材"
     required: true
-  - name: audience
-    desc: 目标读者或发布渠道
+  - name: "audience"
+    desc: "目标读者或发布渠道"
     required: true
-  - name: tone
-    desc: 期望语气与风格（如专业简洁、亲切自然）
+  - name: "tone"
+    desc: "期望语气与风格（如专业简洁、亲切自然）"
     required: false
-  - name: constraints
-    desc: 篇幅、必含信息或格式限制
+  - name: "constraints"
+    desc: "篇幅、必含信息或格式限制"
     required: false
 ---
 
@@ -43,6 +49,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{source_text}}`、`{{audience}}`
-- 可选变量：`{{tone}}`、`{{constraints}}`
-- 可选补充：若原文有严格不能修改的专有名词或合规条款，可在 `{{constraints}}` 中直接列明。
+- 关键变量/占位符：`{{source_text}}`、`{{audience}}`、`{{tone}}`、`{{constraints}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

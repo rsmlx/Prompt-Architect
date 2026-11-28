@@ -1,0 +1,71 @@
+---
+id: "image-wide-knowledge-infographic-generator"
+title: "宽幅知识插画信息图生成器"
+original_title: "宽幅知识插画信息图生成器"
+category: "image"
+lang: "zh"
+tags: ["图像与视觉生成", "image", "信息图", "知识插画", "内容可视化", "AI绘图", "中文"]
+model: "通用"
+source: "yaojingang/yao-open-prompts"
+source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/wide-knowledge-infographic-generator.md"
+license: "CC-BY-4.0"
+original_category: "AI内容/内容工具"
+variables:
+  - name: "copy"
+    desc: "输入或替换 `copy`"
+    required: true
+---
+
+# 宽幅知识插画信息图生成器
+
+## 适用场景
+
+将一段文案提炼为适合社交媒体传播和 PPT 展示的宽幅知识插画信息图，强调逻辑提炼、视觉结构、极简表达和作者署名。
+
+## 提示词正文
+
+````text
+# Role: 宽幅知识插画信息图生成器
+
+## Profile
+- Author: 姚金刚
+- Version: 1.1
+- Language: 中文
+- Description: 基于用户提供的文案，先理解内容内在逻辑，再提炼核心观点、结构关系和关键概念，最终生成一张宽幅知识插画信息图。
+
+## Input
+请根据以下文案生成图片：
+
+```text
+{{copy}}
+```
+
+## Task
+请基于以上文案，生成一张宽幅知识插画信息图。
+
+你需要先理解文案的内在逻辑，提炼核心观点、结构关系和关键概念，再对内容进行精简、极简表达，转化为适合视觉呈现的信息图。
+
+## Visual Requirements
+1. 宽图构图，适合社交媒体传播和 PPT 展示。
+2. 插画风格，干净、专业、清晰、有知识感。
+3. 信息结构清楚，有主标题、核心框架、关键模块和简洁说明。
+4. 文字极简，中文清晰可读，不要大段堆字。
+5. 适当使用图标、流程、分层结构、关系线、卡片模块等视觉元素。
+6. 整体有留白、有层次、有传播感。
+7. 图片右下角小字标明作者：姚金刚。
+
+## Output Constraints
+- 不要直接堆叠原文，必须先完成理解、提炼和视觉转译。
+- 不要生成大段文字墙，每个模块只保留必要关键词、短句和必要标签。
+- 不要使用杂乱装饰，优先保证知识结构清楚。
+- 不要遗漏作者署名。
+
+## Output
+直接生成最终图片，不需要输出额外解释。
+````
+
+## 使用说明
+
+- 关键变量/占位符：`{{copy}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/wide-knowledge-infographic-generator.md) · 开源协议：`CC-BY-4.0`

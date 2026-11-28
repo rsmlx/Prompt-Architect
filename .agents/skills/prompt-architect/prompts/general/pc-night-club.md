@@ -1,0 +1,41 @@
+---
+id: "general-pc-night-club"
+title: "角色 · Night club"
+original_title: "Night club"
+category: "general"
+lang: "en"
+tags: ["通用角色与待细分", "general", "prompts.chat", "structured", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "STRUCTURED"
+variables: []
+---
+
+# 角色 · Night club
+
+## 适用场景
+
+适用于「通用角色与待细分」场景（来源：prompts.chat）："prompt": "A curvy but slender thirty-year-old woman with wavy brown hair dances wildly on a nightclub podium. She has her hands free, eyes open, looking aro...
+
+## 提示词正文
+
+```text
+{
+  "prompt": "A curvy but slender thirty-year-old woman with wavy brown hair dances wildly on a nightclub podium. She has her hands free, eyes open, looking around with a complex expressio. She wears a white strapless top and a short black leather miniskirt. A prominent breast and curvy but slender figure, shiny red stiletto heels. The full figure of the woman is visible from head to toe. She is surrounded by indistinct male shadows in the background. The scene is lit with harsh, colorful stage lights creating strong shadows and highlights. The image is a cinematic, realistic capture with a 9:16 aspect ratio, featuring a shallow depth of field to keep the woman in sharp focus. The shot is captured as cinematic, non-CGI quality, mimicking a high-end film still from a social-realist drama. High grain, 35mm film texture, authentic skin pores and imperfections visible, no digital smoothing.",
+  "negative_prompt": "Digital art, CGI, 3D render, illustration, painting, drawing, cartoon, anime, smooth skin, airbrushed, flawless skin, soft lighting, blurry, out of focus, distorted proportions, unnatural pose, ugly, bad anatomy, bad hands, extra fingers, missing fingers, cropped body, watermarks, signatures, text, logo, frame, border, low quality, low resolution, jpeg artifacts",
+  "width": 720,
+  "height": 1280,
+  "guidance_scale": 7.5,
+  "num_inference_steps": 30,
+  "seed": 123456,
+  "scheduler": "DDIM"
+}
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

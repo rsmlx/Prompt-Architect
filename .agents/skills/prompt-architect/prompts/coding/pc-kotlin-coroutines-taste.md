@@ -1,0 +1,52 @@
+---
+id: "coding-pc-kotlin-coroutines-taste"
+title: "编程 · Kotlin Coroutines taste"
+original_title: "Kotlin Coroutines taste"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT/dev"
+variables: []
+---
+
+# 编程 · Kotlin Coroutines taste
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：Kotlin Coroutines taste of an Android and JVM engineer who wants structured concurrency everywhere
+
+## 提示词正文
+
+```text
+# Kotlin Coroutines taste of an Android and JVM engineer who wants structured concurrency everywhere
+- Launch coroutines only from a scope tied to a lifecycle, such as `viewModelScope`, `lifecycleScope` or a scope owned by a service. Confidence: 0.95
+- Never use `GlobalScope`; if work must outlive a screen, hand it to an application-level scope or WorkManager. Confidence: 0.95
+- Make suspend functions main-safe: the function itself switches to `Dispatchers.IO` or `Default` with `withContext`, not the caller. Confidence: 0.90
+- Inject dispatchers through the constructor so tests can replace them with a `TestDispatcher`. Confidence: 0.90
+- Use `coroutineScope` for parallel work that should fail together, and `supervisorScope` only when children must fail independently. Confidence: 0.85
+- Never swallow `CancellationException`; rethrow it from every broad `catch` block. Confidence: 0.95
+- Prefer `async`/`await` only for real parallel decomposition, not as a replacement for a plain suspend call. Confidence: 0.80
+- Expose UI state as `StateFlow` and one-off events through a `Channel` or a state field that the UI consumes. Confidence: 0.80
+- Collect flows in the UI with `repeatOnLifecycle(Lifecycle.State.STARTED)` or `collectAsStateWithLifecycle`. Confidence: 0.90
+- Use `stateIn` with `SharingStarted.WhileSubscribed(5_000)` so upstream work stops when nobody is watching. Confidence: 0.80
+- Keep flows cold by default and convert to hot with `shareIn` or `stateIn` only at a clear boundary. Confidence: 0.80
+- Apply `flowOn` to move upstream work off the main thread instead of wrapping collectors in `withContext`. Confidence: 0.80
+- Wrap blocking Java APIs in `withContext(Dispatchers.IO)` and never call `runBlocking` in production code paths. Confidence: 0.90
+- Add timeouts to network and database calls with `withTimeout` or `withTimeoutOrNull`, not hand-rolled delays. Confidence: 0.75
+- Check `ensureActive()` or `yield()` inside long CPU loops so cancellation actually stops the work. Confidence: 0.80
+- Protect shared mutable state with a `Mutex` or confine it to a single coroutine, never a plain `synchronized` block around a suspend call. Confidence: 0.85
+- Install a `CoroutineExceptionHandler` at the root scope to log crashes, but handle expected errors with `Result` or sealed types. Confidence: 0.75
+- Test coroutines with `runTest` and virtual time, and test flows with Turbine. Confidence: 0.85
+- Name important coroutines with `CoroutineName` so logs and debugger output stay readable. Confidence: 0.65
+- Keep suspend functions free of `launch` side effects; a function that starts background work should say so in its name. Confidence: 0.75
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

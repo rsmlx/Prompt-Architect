@@ -1,15 +1,21 @@
 ---
-id: coding-code-review
-title: 代码审查（按风险分级）
-category: coding
-tags: [代码审查, code review, PR, bug, 安全, 架构, coding]
-model: 通用
+id: "coding-code-review"
+title: "代码审查（按风险分级）"
+original_title: "代码审查（按风险分级）"
+category: "coding"
+lang: "zh"
+tags: ["编程开发", "coding", "代码审查", "code review", "PR", "bug", "安全", "架构", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "coding"
 variables:
-  - name: scope
-    desc: 审查范围（如 PR diff、目录路径或指定文件）
+  - name: "scope"
+    desc: "审查范围（如 PR diff、目录路径或指定文件）"
     required: true
-  - name: focus
-    desc: 重点关注维度（如正确性、边界条件、安全、性能）
+  - name: "focus"
+    desc: "重点关注维度（如正确性、边界条件、安全、性能）"
     required: false
 ---
 
@@ -34,6 +40,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{scope}}`
-- 可选变量：`{{focus}}`
-- 可选补充：适合在提交 PR 前或接手陌生模块时先跑一遍只读审查。
+- 关键变量/占位符：`{{scope}}`、`{{focus}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

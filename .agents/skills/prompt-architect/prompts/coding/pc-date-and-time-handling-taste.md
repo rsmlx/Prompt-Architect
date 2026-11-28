@@ -1,0 +1,53 @@
+---
+id: "coding-pc-date-and-time-handling-taste"
+title: "编程 · Date and Time Handling taste"
+original_title: "Date and Time Handling taste"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT/dev"
+variables: []
+---
+
+# 编程 · Date and Time Handling taste
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：Date and Time Handling taste of a backend developer who has debugged too many off-by-one-hour bugs
+
+## 提示词正文
+
+```text
+# Date and Time Handling taste of a backend developer who has debugged too many off-by-one-hour bugs
+- Store instants as UTC timestamps (`timestamptz` in PostgreSQL), never as local wall-clock time without an offset. Confidence: 0.95
+- Keep "instant" and "calendar date" as different types: a birthday or due date is a plain date, not midnight UTC. Confidence: 0.90
+- Store the user's IANA time zone name (`Europe/Istanbul`), never a fixed offset like `+03:00`, because offsets change with DST and politics. Confidence: 0.90
+- Convert to the user's zone only at the edges: rendering, parsing user input and scheduling. Confidence: 0.90
+- Serialize timestamps in APIs as ISO 8601 / RFC 3339 strings with an explicit `Z` or offset; avoid bare epoch numbers in public payloads. Confidence: 0.85
+- Never parse dates with ad-hoc regexes or `new Date(string)` on non-ISO input; use a strict parser with an explicit format. Confidence: 0.90
+- Prefer the Temporal API (or a polyfill) for new JavaScript/TypeScript code; fall back to date-fns or Luxon, not Moment.js. Confidence: 0.80
+- Format for humans with `Intl.DateTimeFormat` and the user's locale instead of hand-built strings. Confidence: 0.85
+- Store future local events (meetings, reminders) as local date-time plus zone, and compute the UTC instant when needed, so DST rule changes don't shift them. Confidence: 0.85
+- Model ranges as half-open intervals `[start, end)` to avoid overlap and double-counting at boundaries. Confidence: 0.90
+- Do day arithmetic in calendar terms ("add 1 day" in the user's zone), not by adding 86,400 seconds. Confidence: 0.85
+- Use a monotonic clock (`performance.now()`, `time.monotonic()`) for measuring durations and timeouts, never wall-clock time. Confidence: 0.95
+- Inject a clock dependency instead of calling `Date.now()` directly in business logic, so tests can freeze and advance time. Confidence: 0.90
+- Add tests around DST transitions, leap days, month ends and the year boundary for any scheduling code. Confidence: 0.85
+- Run the test suite at least once with a non-UTC `TZ` environment variable to catch hidden local-time assumptions. Confidence: 0.75
+- Keep server, database and container clocks in UTC and synced with NTP. Confidence: 0.90
+- Never compare or sort dates as formatted strings unless they are fixed-width ISO 8601 in the same zone. Confidence: 0.80
+- Keep the time zone database (tzdata) up to date in runtimes and container images. Confidence: 0.75
+- Show relative times ("3 hours ago") only alongside an absolute timestamp available on hover or in detail views. Confidence: 0.65
+- Name fields with their meaning and unit: `createdAt`, `expiresAt`, `timeoutMs`, never just `time` or `date`. Confidence: 0.85
+- Treat leap seconds as the platform's problem; don't build application logic that depends on them. Confidence: 0.70
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

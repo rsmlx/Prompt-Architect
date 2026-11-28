@@ -1,0 +1,50 @@
+---
+id: "coding-pc-react-state-management-taste"
+title: "编程 · React State Management taste"
+original_title: "React State Management taste"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT/dev"
+variables: []
+---
+
+# 编程 · React State Management taste
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：React State Management taste
+
+## 提示词正文
+
+```text
+# React State Management taste
+- Start with local useState and lift state only when two siblings truly need it. Confidence: 0.95
+- Treat server data as a cache and manage it with TanStack Query instead of a global store. Confidence: 0.90
+- Keep URL-worthy state such as filters, tabs and pagination in search params. Confidence: 0.90
+- Reach for Zustand when shared client state outgrows a single component tree. Confidence: 0.80
+- Avoid Redux for new projects unless the team already depends on its devtools and middleware. Confidence: 0.70
+- Use React Context for rarely changing values like theme, locale and the current user, not for fast-changing data. Confidence: 0.90
+- Derive values during render instead of syncing them into extra state with useEffect. Confidence: 0.95
+- Model complex local state with useReducer and a discriminated union of actions. Confidence: 0.80
+- Represent async status as one union like idle, loading, success and error rather than several booleans. Confidence: 0.85
+- Keep form state in React Hook Form with a zod schema instead of hand-rolled useState per field. Confidence: 0.80
+- Select the smallest slice of a store in each component to avoid needless re-renders. Confidence: 0.85
+- Store ids in state and look up the full objects, instead of duplicating nested data. Confidence: 0.80
+- Use optimistic updates for quick user actions and roll back on error. Confidence: 0.75
+- Never mutate state objects in place; return new objects or use Immer for deep updates. Confidence: 0.90
+- Keep persisted state small and versioned when saving it to localStorage. Confidence: 0.75
+- Reset component state by changing its key instead of writing reset effects. Confidence: 0.80
+- Colocate stores with the feature that owns them rather than in one global store folder. Confidence: 0.75
+- Type every store and context value explicitly and avoid any in state shapes. Confidence: 0.90
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

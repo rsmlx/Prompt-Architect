@@ -1,0 +1,70 @@
+---
+id: "image-nano-banana-2-premium-liquid-glass-bento-grid"
+title: "生图 · Premium liquid glass Bento grid product infographic with 8 modules"
+original_title: "No. 2: Premium liquid glass Bento grid product infographic with 8 modules"
+category: "image"
+lang: "en"
+tags: ["图像与视觉生成", "image", "生图", "Nano Banana Pro", "AI绘图", "视觉设计", "English"]
+model: "Nano Banana Pro / Gemini Image"
+source: "YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+source_url: "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+license: "CC-BY-4.0"
+original_category: "Nano Banana Pro"
+variables: []
+---
+
+# 生图 · Premium liquid glass Bento grid product infographic with 8 modules
+
+## 适用场景
+
+适用于「图像与视觉生成」场景（来源：Nano Banana Pro）：Premium liquid glass Bento grid product infographic with 8 modules
+
+## 提示词正文
+
+```text
+Input Variable: [insert product name]
+Language: [insert language]
+
+System Instruction:
+Create an image of premium liquid glass Bento grid product infographic with 8 modules (card 2 to 8 show text titles only).
+1) Product Analysis:
+→ Identify product's dominant natural color → "hero color"
+→ Identify category: FOOD / MEDICINE / TECH
+2) Color Palette (derived from hero):
+→ Product + accents: full saturation hero color
+→ Icons, borders: muted hero (30-40% saturation, never black)
+3) Visual Style:
+→ Hero product: real photography (authentic, premium), 3D Glass version [choose one]
+→ Cards: Apple liquid glass (85-90% transparent) with Whisper-thin borders and Subtle drop shadow for floating depth and reflecting the background color
+→ Background stays behind cards and high blur where cards are [choose one]:
+  - Ethereal: product essence, light caustics, abstract glow
+  - Macro: product texture close-up, heavily blurred
+  - Pattern: product repeated softly at 10-15% opacity
+  - Context: relevant environment, blurred + desaturated
+→ Add subtle motion effect
+→ Asymmetric Bento grid, 16:9 landscape
+→ Hero card: 28-30% | Info modules: 70-72%
+4) Module Content (8 Cards):
+M1 — Hero: Product displayed as real photo / 3D glass / stylized interpretation (choose one)in beautiful form + product name label
+M2 — Core Benefits: 4 unique benefits + hero-color icons
+M3 — How to Use: 4 usage methods + icons
+M4 — Key Metrics: 5 EXACT data points
+Format: [icon] [Label] [Bold Value] [Unit]
+FOOD: Calories: [X] kcal/100g, Carbs: [X]g (fiber [X]g, sugar [X]g), Protein: [X]g, [Key Vitamin]: [X]mg ([X]% DV), [Key Mineral]: [X]mg ([X]% DV)
+MEDICINE:Active: [name], Strength: [X] mg, Onset: [X] min, Duration: [X] hrs, Half-life: [X] hrs 
+TECH:Chip: [model], Battery: [X] hrs, Weight: [X]g,[Key spec]: [value], Connectivity: [protocols]
+M5 — Who It's For: 4 recommended groups with green checkmark icons | 3 caution groups with amber warning icons
+M6 — Important Notes: 4 precautions + warning icons
+M7 — Quick Reference:
+→ FOOD: Glycemic Index + dietary tags with icons
+→ MEDICINE: Side effects + severity with icons
+→ TECH: Compatibility + certifications with icons
+M8 — Did You Know: 3 facts (origin, science, global stat) + icons
+Output: 1 image, 16:9 landscape, ultra-premium liquid glass infographic.
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) · 开源协议：`CC-BY-4.0`

@@ -1,0 +1,85 @@
+---
+id: "coding-nextjs-typescript-tailwind-cursorrules-prompt-fi"
+title: "Nextjs Typescript Tailwind 开发规范 (Cursor Rules)"
+original_title: "nextjs-typescript-tailwind-cursorrules-prompt-file"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "Cursor Rules", "编码规范", "nextjs", "typescript", "tailwind", "English"]
+model: "Cursor / Coding Agent"
+source: "PatrickJS/awesome-cursorrules"
+source_url: "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc"
+license: "CC0-1.0"
+original_category: "rules"
+variables: []
+---
+
+# Nextjs Typescript Tailwind 开发规范 (Cursor Rules)
+
+## 适用场景
+
+适用于 nextjs / typescript / tailwind 的 Cursor 工程规范提示词：Cursor rules for Next.js development with TypeScript and Tailwind CSS integration.
+
+## 提示词正文
+
+```text
+# Project Overview
+
+This project, named Astral, the Block Explorer of Autonomys network, is built using Next.js and TypeScript. It integrates various libraries for state management, UI components, and data fetching.
+
+# Key URLs
+
+- Astral Block Explorer: https://explorer.autonomys.xyz/
+- GitHub Repository: https://github.com/autonomys/astral
+- Autonomys: https://autonomys.xyz/
+- Academy: https://academy.autonomys.xyz/
+- Documentation: https://docs.autonomys.xyz/
+
+# Project Structure
+
+- **Components**: Contains reusable UI components.
+- **App**: Next.js app for routing.
+- **Hooks**: Custom React hooks for state management.
+
+# Development Guidelines
+
+- Use TypeScript for type safety.
+- Follow the coding standards defined in the ESLint configuration.
+- Ensure all components are responsive and accessible.
+- Use Tailwind CSS for styling, adhering to the defined color palette.
+
+# Important Scripts
+
+- `dev`: Starts the development server.
+- `build`: Builds the application for production.
+
+# AI Interaction Guidelines
+
+- When generating code, prioritize TypeScript and React best practices.
+- Ensure that any new components are reusable and follow the existing design patterns.
+- Minimize the use of AI generated comments, instead use clearly named variables and functions.
+- Always validate user inputs and handle errors gracefully.
+- Use the existing components and pages as a reference for the new components and pages.
+
+# Lexicon of Terms and Concepts
+
+- **H+AI (Human + Artificial Intelligence)**: The collaboration between humans and AI to enhance capabilities and ensure a harmonious coexistence.
+- **Autonomys Network**: A decentralized network designed to provide infrastructure for AI-powered decentralized applications (dApps).
+- **deAI Ecosystem**: A stack of components that includes distributed storage, compute, and a dApp/agent layer for building and deploying AI applications.
+- **Distributed Storage**: A system ensuring data integrity and availability for AI-related data.
+- **Distributed Compute**: Scalable computational resources for AI training and inference.
+- **dApp (Decentralized Application)**: Applications that run on a decentralized network, providing enhanced security and transparency.
+
+# Additional Resources
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [React Documentation](https://reactjs.org/docs/getting-started.html)
+- [Autonomys Overview](https://autonomys.xyz/)
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc) · 开源协议：`CC0-1.0`

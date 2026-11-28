@@ -1,24 +1,30 @@
 ---
-id: video-shot-sequence
-title: 分镜脚本与视频生成提示词
-category: video
-tags: [视频, 分镜, 脚本, 运镜, video, storyboard, Sora]
-model: 通用
+id: "video-shot-sequence"
+title: "分镜脚本与视频生成提示词"
+original_title: "分镜脚本与视频生成提示词"
+category: "video"
+lang: "zh"
+tags: ["视频与分镜脚本", "video", "视频", "分镜", "脚本", "运镜", "storyboard", "Sora", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "video"
 variables:
-  - name: story
-    desc: 核心剧情、产品展示主线或镜头目标
+  - name: "story"
+    desc: "核心剧情、产品展示主线或镜头目标"
     required: true
-  - name: duration
-    desc: 总时长（如 15s）
+  - name: "duration"
+    desc: "总时长（如 15s）"
     required: true
-  - name: visual_anchor
-    desc: 贯穿全片的视觉锚点（主角、道具、场景或色调）
+  - name: "visual_anchor"
+    desc: "贯穿全片的视觉锚点（主角、道具、场景或色调）"
     required: false
-  - name: aspect_ratio
-    desc: 画幅比例（如 16:9 或 9:16）
+  - name: "aspect_ratio"
+    desc: "画幅比例（如 16:9 或 9:16）"
     required: false
-  - name: audio_notes
-    desc: 配音、对白、环境音或静音要求
+  - name: "audio_notes"
+    desc: "配音、对白、环境音或静音要求"
     required: false
 ---
 
@@ -46,6 +52,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{story}}`、`{{duration}}`
-- 可选变量：`{{visual_anchor}}`、`{{aspect_ratio}}`、`{{audio_notes}}`
-- 可选补充：若基于已有素材剪辑而非纯生成，可在 `{{story}}` 中附上待保留的关键片段说明。
+- 关键变量/占位符：`{{story}}`、`{{duration}}`、`{{visual_anchor}}`、`{{aspect_ratio}}`、`{{audio_notes}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

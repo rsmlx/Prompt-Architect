@@ -1,0 +1,52 @@
+---
+id: "coding-pc-realtime-websocket-taste"
+title: "编程 · Realtime WebSocket taste"
+original_title: "Realtime WebSocket taste"
+category: "coding"
+lang: "en"
+tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "TEXT/dev"
+variables: []
+---
+
+# 编程 · Realtime WebSocket taste
+
+## 适用场景
+
+适用于「编程开发」场景（来源：prompts.chat）：Realtime WebSocket taste of a realtime systems engineer
+
+## 提示词正文
+
+```text
+# Realtime WebSocket taste of a realtime systems engineer
+- Use plain WebSockets or a thin library like ws for simple cases, and reach for Socket.IO only when you need its fallbacks and rooms. Confidence: 0.75
+- Prefer Server-Sent Events when updates only flow from server to client. Confidence: 0.85
+- Authenticate during the handshake with a short-lived token, never by trusting a user ID sent in a later message. Confidence: 0.95
+- Check the Origin header on upgrade requests to block cross-site WebSocket hijacking. Confidence: 0.90
+- Define every message as a typed envelope with a type, a version and a payload, validated with a schema on both ends. Confidence: 0.90
+- Send heartbeats with ping and pong and close connections that miss them, since proxies drop idle sockets silently. Confidence: 0.90
+- Reconnect on the client with exponential backoff and jitter so a server restart does not cause a thundering herd. Confidence: 0.95
+- Give each message a sequence number so clients can resume from the last one they saw after reconnecting. Confidence: 0.85
+- Treat the socket as a notification channel and keep the database as the source of truth that clients can refetch. Confidence: 0.85
+- Fan out across server instances with Redis pub/sub, NATS or a managed service instead of in-memory broadcast. Confidence: 0.90
+- Keep connection servers stateless apart from the open sockets, so any instance can be drained and replaced. Confidence: 0.80
+- Drain connections gracefully on deploy by telling clients to reconnect before shutting down. Confidence: 0.85
+- Apply backpressure: watch the send buffer and drop or coalesce updates for slow clients instead of buffering forever. Confidence: 0.85
+- Rate limit incoming messages per connection and cap message size. Confidence: 0.90
+- Authorize every subscription to a room or channel on the server, not just the initial connection. Confidence: 0.95
+- Batch or throttle high-frequency updates like cursor positions to a fixed tick rate. Confidence: 0.80
+- Configure load balancer idle timeouts and sticky sessions deliberately when the transport needs them. Confidence: 0.80
+- Track open connections, messages per second, reconnect rate and delivery latency as first-class metrics. Confidence: 0.85
+- Use CRDTs like Yjs or Automerge for collaborative editing instead of inventing your own conflict resolution. Confidence: 0.80
+- Load test with realistic connection counts using k6 or Artillery before launch. Confidence: 0.80
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

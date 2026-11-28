@@ -1,21 +1,27 @@
 ---
-id: research-evidence-synthesis
-title: 多源资料调研与对比综述
-category: research
-tags: [调研, 文献综述, 对比分析, research, synthesis, citation]
-model: 通用
+id: "research-evidence-synthesis"
+title: "多源资料调研与对比综述"
+original_title: "多源资料调研与对比综述"
+category: "research"
+lang: "zh"
+tags: ["调研与学术研究", "research", "调研", "文献综述", "对比分析", "synthesis", "citation", "中文"]
+model: "通用"
+source: "promptbetter (built-in)"
+source_url: ""
+license: "Apache-2.0"
+original_category: "research"
 variables:
-  - name: topic
-    desc: 研究问题或调研主题
+  - name: "topic"
+    desc: "研究问题或调研主题"
     required: true
-  - name: time_range
-    desc: 时间窗口（如 2023-2026）
+  - name: "time_range"
+    desc: "时间窗口（如 2023-2026）"
     required: false
-  - name: sources
-    desc: 可用资料范围（如用户提供文档、论文或网页）
+  - name: "sources"
+    desc: "可用资料范围（如用户提供文档、论文或网页）"
     required: false
-  - name: output_format
-    desc: 期望输出形式（如对比表 + 结论摘要）
+  - name: "output_format"
+    desc: "期望输出形式（如对比表 + 结论摘要）"
     required: false
 ---
 
@@ -43,6 +49,6 @@ variables:
 
 ## 使用说明
 
-- 必填变量：`{{topic}}`
-- 可选变量：`{{time_range}}`、`{{sources}}`、`{{output_format}}`
-- 可选补充：技术选型、竞品比较或学术文献综述均可直接套用。
+- 关键变量/占位符：`{{topic}}`、`{{time_range}}`、`{{sources}}`、`{{output_format}}`
+- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

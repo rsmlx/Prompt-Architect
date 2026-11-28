@@ -1,0 +1,95 @@
+---
+id: "image-pc-alpine-freefall"
+title: "生图 · Alpine Freefall"
+original_title: "Alpine Freefall"
+category: "image"
+lang: "en"
+tags: ["图像与视觉生成", "image", "prompts.chat", "structured", "English"]
+model: "通用"
+source: "f/prompts.chat"
+source_url: "https://github.com/f/prompts.chat"
+license: "CC0-1.0"
+original_category: "STRUCTURED"
+variables: []
+---
+
+# 生图 · Alpine Freefall
+
+## 适用场景
+
+适用于「图像与视觉生成」场景（来源：prompts.chat）："title": "Alpine Freefall",
+
+## 提示词正文
+
+```text
+{
+  "title": "Alpine Freefall",
+  "description": "A high-octane, wide-angle action shot capturing the exhilarating rush of a freestyle skier mid-descent on a steep mountain peak.",
+  "prompt": "You will perform an image edit using the person from the provided photo as the main subject. Preserve her core likeness. Create a hyper-realistic GoPro selfie-style image of Subject 1 speeding down a high-altitude ski slope. The image should feature the signature fisheye distortion, capturing the curvature of the horizon and the intense speed of the descent, with the subject holding the camera pole to frame herself against the dropping vertical drop.",
+  "details": {
+    "year": "2024",
+    "genre": "GoPro",
+    "location": "A jagged, snow-covered mountain ridge in the French Alps with a clear blue sky overhead.",
+    "lighting": [
+      "Bright, harsh sunlight",
+      "Lens flare artifacts",
+      "High contrast"
+    ],
+    "camera_angle": "Selfie-stick POV with wide-angle fisheye distortion.",
+    "emotion": [
+      "Exhilarated",
+      "Fearless",
+      "Wild"
+    ],
+    "color_palette": [
+      "Blinding white",
+      "Deep azure",
+      "Stark black",
+      "Skin tones"
+    ],
+    "atmosphere": [
+      "Adrenaline-fueled",
+      "Fast-paced",
+      "Crisp",
+      "Windy"
+    ],
+    "environmental_elements": "Kicked-up powder snow spraying towards the lens, motion blur on the edges, water droplets on the camera glass.",
+    "subject1": {
+      "costume": "black mini skirt, white crop top, leather fingerless gloves",
+      "subject_expression": "Wide-mouthed shout of excitement, eyes wide with the thrill.",
+      "subject_action": "ski"
+    },
+    "negative_prompt": {
+      "exclude_visuals": [
+        "studio lighting",
+        "calm",
+        "static pose",
+        "indoor settings",
+        "trees"
+      ],
+      "exclude_styles": [
+        "oil painting",
+        "sketch",
+        "warm vintage",
+        "soft focus"
+      ],
+      "exclude_colors": [
+        "sepia",
+        "muted tones",
+        "pastel"
+      ],
+      "exclude_objects": [
+        "ski lift",
+        "crowd",
+        "buildings"
+      ]
+    }
+  }
+}
+```
+
+## 使用说明
+
+- 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
+- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`
