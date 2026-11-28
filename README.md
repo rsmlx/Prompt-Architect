@@ -1,4 +1,4 @@
-# promptbetter
+# Prompt-Architect
 
 一个纯 Markdown、零依赖的个人提示词汇总库与总控 Agent Skill（[`prompt-architect`](.agents/skills/prompt-architect/SKILL.md)）。现已从 GitHub 高星开源仓库与官方工程指南中汇总收录 **2,399 条高质量提示词**（覆盖英文原版 `2,095` 条、中文原版 `292` 条、中英双语 `12` 条），按 **16 个一级大类 + 54 个二级子类**精细归档，保留原版正文并补充中文标题、适用场景与双语检索标签，方便智能体接入后快速检索与调用。
 
