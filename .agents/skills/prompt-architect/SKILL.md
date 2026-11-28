@@ -1,91 +1,69 @@
 ---
 name: prompt-architect
-description: Master prompt library skill managing 2,399 categorized reusable prompts across 16 domains. Use whenever the user wants to search, browse, call, adapt, organize, or add prompts in the library, or write/improve an AI prompt or agent instruction. 汇总并管理全库 2,399 条分类提示词，支持高频直达、两级索引检索、套用改写、新增收录与定制编写。
+description: Cognitive framework and prompt extension skill for strong agents (Codex, Claude Code, Antigravity). Recognizes user intent, retrieves the matching domain framework across 16 categories and 6 engineering standards, enriches missing context, adapts constraints, and executes or drafts high-precision outputs. 面向 Codex/Claude 等强智能体的提示词框架扩展技能：识别需求→检索 16 类领域框架与 6 份工程规范→思考补充与适配→按框架高质量执行或输出提示词。
 ---
 
-# Prompt Architect（总提示词库管理与调用技能）
+# Prompt Architect（强智能体提示词框架扩展技能）
 
-本 Skill 统一管理仓库内 **2,399 条已分类、去重、核验开源协议的高质量提示词**（覆盖 `16` 个一级大类、`54` 个二级子类；保留英文/中文原版正文，统一配备中文标题、适用场景与双语检索标签）。
+本 Skill 为 **Codex / Claude Code / Antigravity** 提供“**框架优先、案例按需、先思后行**”的扩展工作流：从 **2,399** 条开源提示词中提炼出 **16 份领域执行框架**（保留 **186 条精选原版案例**作为参考），并内置 **6 份跨领域工程规范**。
 
-## 一、高频王牌提示词直达表（Quick-Call Top Picks）
+## 一、核心四步执行闭环（Core 4-Stage Loop）
 
-命中以下高频场景时，**跳过翻找目录，直接读取对应文件**并在替换变量后交付或执行：
+接到任何开发、分析、写作、研究、规划或多媒体任务时，按以下 4 步推进：
 
-| 场景关键词 | 提示词名称 | 直达文件 | 语言 |
-| --- | --- | --- | --- |
-| 代码审查 / PR Review | 代码审查（按风险分级） | [coding/code-review.md](prompts/coding/code-review.md) | `zh` |
-| 全栈深度 Code Review | Code Review Excellence | [coding/code-review-excellence-prompt.md](prompts/coding/code-review-excellence-prompt.md) | `zh` |
-| Bug 排查与修复 | Bug 修复 | [coding/dev-bug-fix-prompt.md](prompts/coding/dev-bug-fix-prompt.md) | `zh` |
-| 功能实现 / Vibe Coding | 代码实现 | [coding/dev-implementation-prompt.md](prompts/coding/dev-implementation-prompt.md) | `zh` |
-| 陌生仓库探索与 ADR | Claude Code 架构探索与 ADR | [coding/claude-code-discover-architecture-decision-recor.md](prompts/coding/claude-code-discover-architecture-decision-recor.md) | `en` |
-| TDD 测试驱动开发 | Claude Code TDD 工作流 | [coding/claude-code-test-driven-development-workflow.md](prompts/coding/claude-code-test-driven-development-workflow.md) | `en` |
-| Next.js / TypeScript 规范 | Next.js TypeScript Cursor Rules | [cursor-rules/nextjs-typescript-cursorrules-prompt-file.md](prompts/cursor-rules/nextjs-typescript-cursorrules-prompt-file.md) | `en` |
-| Python FastAPI 规范 | Python FastAPI Cursor Rules | [cursor-rules/python-fastapi-best-practices-cursorrules-prompt.md](prompts/cursor-rules/python-fastapi-best-practices-cursorrules-prompt.md) | `en` |
-| 文本润色与结构改写 | 文本润色与结构改写 | [writing/rewrite-and-polish.md](prompts/writing/rewrite-and-polish.md) | `zh` |
-| 周报 / 工作复盘 | 周报撰写 | [writing/doc-weekly-report-prompt.md](prompts/writing/doc-weekly-report-prompt.md) | `zh` |
-| 英文文章润色 | 优化写作 (Improve Writing) | [writing/fabric-improve-writing.md](prompts/writing/fabric-improve-writing.md) | `en` |
-| 提取核心洞见 / 长文精华 | 提取核心洞见 (Extract Wisdom) | [extraction/fabric-extract-wisdom.md](prompts/extraction/fabric-extract-wisdom.md) | `en` |
-| 长文档结构化信息抽取 | Gemini 结构化上下文抽取 | [extraction/google-gemini-structured-context-extraction.md](prompts/extraction/google-gemini-structured-context-extraction.md) | `en` |
-| 论点逻辑与谬误分析 | 分析论断 (Analyze Claims) | [thinking/fabric-analyze-claims.md](prompts/thinking/fabric-analyze-claims.md) | `en` |
-| 红队思维与反脆弱推演 | 红队思维推演 (Red Team) | [thinking/fabric-t-red-team-thinking.md](prompts/thinking/fabric-t-red-team-thinking.md) | `en` |
-| 仓库持续维护助手 | 仓库持续维护 Agent | [agent/repo-maintenance-agent.md](prompts/agent/repo-maintenance-agent.md) | `zh` |
-| 多角色分工与交接 | 规划-实现-审查多角色协作 | [multi-agent/plan-implement-review.md](prompts/multi-agent/plan-implement-review.md) | `zh` |
-| 多源调研与证据综述 | 多源资料调研与对比综述 | [research/evidence-synthesis.md](prompts/research/evidence-synthesis.md) | `zh` |
-| 学位论文大纲与撰写 | 论文写作：大纲审核 · 理工科 | [research/paper-write-prompt-1.md](prompts/research/paper-write-prompt-1.md) | `zh` |
-| 指标计算与异常诊断 | 数据指标计算与异常诊断 | [data-analysis/metric-diagnostic.md](prompts/data-analysis/metric-diagnostic.md) | `zh` |
-| Mermaid / Draw.io 图表 | 生成 Mermaid 图表 | [data-analysis/fabric-create-mermaid-visualization.md](prompts/data-analysis/fabric-create-mermaid-visualization.md) | `en` |
-| 需求分析与 PRD 文档 | 生成 PRD (Create PRD) | [product/fabric-create-prd.md](prompts/product/fabric-create-prd.md) | `en` |
-| 小红书爆款图文 | 小红书爆款图文专家 | [marketing/xiaohongshu-graphic-expert.md](prompts/marketing/xiaohongshu-graphic-expert.md) | `zh` |
-| 费曼学习法 / 英文翻译 | 费曼讲解器 | [learning/feynman-explainer.md](prompts/learning/feynman-explainer.md) | `zh` |
-| XML 结构化提示词模板 | Anthropic XML 结构化任务模板 | [meta-prompt/anthropic-xml-structured-task-thinking-pattern.md](prompts/meta-prompt/anthropic-xml-structured-task-thinking-pattern.md) | `en` |
-| LangGPT 角色框架模板 | LangGPT Role 标准模板 | [meta-prompt/langgpt-tpl-role-md.md](prompts/meta-prompt/langgpt-tpl-role-md.md) | `zh-en` |
-| 结构化生图 / 信息图 | 结构化生图提示词模板 | [image/visual-brief.md](prompts/image/visual-brief.md) | `en` |
-| 分镜与视频生成提示词 | 分镜脚本与视频生成提示词 | [video/shot-sequence.md](prompts/video/shot-sequence.md) | `zh` |
-| 健康与日常计划 | 健身计划教练 | [lifestyle/fitness-coach.md](prompts/lifestyle/fitness-coach.md) | `zh` |
+### Step 1 · 识别需求（Recognize & Scope）
+- 判别交付模式：**模式 A（直接执行产出）**——用户让你做任务（如修 Bug、写周报、做调研、生成图表）；**模式 B（交付提示词）**——用户明确要一条可复制/可复用的 Prompt 或 Skill。
+- 定位 **1 个主领域**（见下方 16 类路由表）；跨领域复杂任务最多叠加 **1 个辅领域框架**或 **1–2 份跨领域规范**。
 
-## 二、16 大分类总览与快速路由表
+### Step 2 · 检索框架（Retrieve Framework）
+- **优先读取提炼框架**：只读取命中的 1 份 [`frameworks/<category>.md`](frameworks/INDEX.md)（按需搭配 [`frameworks/standards/*.md`](frameworks/INDEX.md)），不要一次加载所有文件。
+- **按需查阅原版案例**：仅当需要现成细分模板（如某份周报版式、Draw.io XML 结构、特定技术栈 Cursor Rule 或某个行业话术）时，再从该框架末尾的「精选原版案例」表进入 [`examples/<category>/`](examples/INDEX.md) 读取 1–2 个原版案例。
 
-| 分类目录 | 中文名称 | 数量 | 主要二级子类 | 典型触发词 | 分类索引入口 |
-| --- | --- | ---: | --- | --- | --- |
-| `coding` | 编程开发与运维 | 364 | 前端界面 / 审查安全 / DevOps / 调试重构 | 代码、Bug、架构、Docker、SQL | [coding/INDEX.md](prompts/coding/INDEX.md) |
-| `cursor-rules` | 编码规范 (Cursor Rules) | 250 | 前端全栈 / 后端语言 / AI工程 / 移动端 | Cursor、Next.js、FastAPI、Rust | [cursor-rules/INDEX.md](prompts/cursor-rules/INDEX.md) |
-| `writing` | 写作与文本改写 | 109 | 公文文档 / 通用写作 / 故事诗歌 / 润色纠错 | 润色、改写、周报、演讲、邮件 | [writing/INDEX.md](prompts/writing/INDEX.md) |
-| `extraction` | 信息提取与总结 | 90 | 结构化解析 / 安全情报 / 洞见摘要 | 总结、提炼、JSON抽取、会议纪要 | [extraction/INDEX.md](prompts/extraction/INDEX.md) |
-| `thinking` | 深度思考与决策分析 | 81 | 战略决策 / 红队风险 / 批判性思维 | 批判思维、辩论、安全威胁、哲学 | [thinking/INDEX.md](prompts/thinking/INDEX.md) |
-| `agent` | 单 Agent 与系统提示 | 16 | 开发运维 Agent / 领域助手 / 系统提示 | Agent、自动化、System Prompt | [agent/INDEX.md](prompts/agent/INDEX.md) |
-| `multi-agent` | 多 Agent 协作 | 4 | 多角色协同与交接编排 | 多智能体、分工协作、Swarm | [multi-agent/INDEX.md](prompts/multi-agent/INDEX.md) |
-| `research` | 调研与学术研究 | 71 | 学位论文全流程 / 文献综述 / 行业研究 | 论文、文献、调研、对比综述 | [research/INDEX.md](prompts/research/INDEX.md) |
-| `data-analysis` | 数据分析与图表可视化 | 46 | 流程图架构图 / SQL分析 / 指标科学计算 | SQL、指标异动、Mermaid、Draw.io | [data-analysis/INDEX.md](prompts/data-analysis/INDEX.md) |
-| `product` | 产品管理与效率办公 | 133 | 商业策划 / 需求项目管理 / 求职职场 | PRD、需求分析、简历、定价、面试 | [product/INDEX.md](prompts/product/INDEX.md) |
-| `marketing` | 营销与内容运营 | 77 | SEO/GEO增长 / 品牌转化 / 自媒体爆款 | 小红书、公众号、SEO、GEO、文案 | [marketing/INDEX.md](prompts/marketing/INDEX.md) |
-| `learning` | 学习辅导与双语翻译 | 121 | 学科导师 / 双语翻译 / 教学测评 | 翻译、英语、费曼、教案、学习 | [learning/INDEX.md](prompts/learning/INDEX.md) |
-| `meta-prompt` | 元提示词与提示工程 | 77 | LangGPT框架 / 元提示生成 / 官方范式 | 元提示词、LangGPT、CoT、Few-Shot | [meta-prompt/INDEX.md](prompts/meta-prompt/INDEX.md) |
-| `image` | 图像与视觉设计 | 534 | 摄影人像 / 概念场景 / 海报信息图 / 3D插画 | 生图、海报、摄影、信息图、3D | [image/INDEX.md](prompts/image/INDEX.md) |
-| `video` | 视频与分镜脚本 | 82 | 图生视频 / 分镜商业短片 / 视频分析 | 视频、分镜、Sora、图生视频、脚本 | [video/INDEX.md](prompts/video/INDEX.md) |
-| `lifestyle` | 生活服务、健康与创意娱乐 | 344 | 居家出行 / 健康饮食 / 趣味角色娱乐 | 健康、菜谱、旅行、游戏、生活 | [lifestyle/INDEX.md](prompts/lifestyle/INDEX.md) |
+### Step 3 · 思考、补充与适配修改（Think, Enrich & Adapt）
+**严禁机械照搬原始提示词！** 对照框架内的「思考、补充与适配清单」主动完成改造：
+1. **注入真实上下文**：从工作区文件（`package.json`、`pyproject.toml`、源码、日志、用户材料）中补全技术栈、目标受众、数据口径、文件边界与本地检查命令，替换空泛占位符。
+2. **升级聊天式指令**：在“直接执行模式”下，把原版案例里的“请贴出你的代码/数据”自动转为智能体直接读取文件、编辑改动与终端实测（参见 [`agent-context-engineering.md`](frameworks/standards/agent-context-engineering.md)）。
+3. **裁剪冗余与消解冲突**：删去情绪化废话与无关步骤；如发现影响结构的核心方向未定、关键条件硬冲突或高风险不可逆操作，先提 **1–3 个简洁澄清问题**并停下等待确认（该轮不附带草稿）；其余低影响细节采用框架最优默认项。
 
-> 完整总索引与全部来源许可清单见 [`prompts/INDEX.md`](prompts/INDEX.md)。
+### Step 4 · 按框架执行与自检交付（Execute & Verify）
+- **直接执行模式**：严格遵循适配后的框架步骤与反模式禁令完成任务，运行真实本地检查，并在交付前过一遍 [`eval-rubric-checklist.md`](frameworks/standards/eval-rubric-checklist.md) 五维门禁。
+- **输出提示词模式**：交付一份自包含、可直接复制的定制提示词代码块（明确 `{{variables}}` 及缺失值标记规则），绝不越权直接执行下游任务。
 
-## 三、四步检索与调用协议（Mode 1：默认优先）
+---
 
-1. **先查直达表**：用户需求直接匹配上方「高频王牌提示词直达表」时，直接读取该文件。
-2. **两级索引定位**：若直达表未覆盖，根据「16 大分类路由表」选定 1–2 个分类，读取对应 `prompts/<category>/INDEX.md`（超长分类已按 35 KB 分页为 `INDEX-2.md` 等，单次读取即可看完；也可直接用关键词在 `prompts/<category>/INDEX*.md` 或 `prompts/*/*.md` 的 `tags:` 中检索）。
-3. **按需加载卡片**：**只读取**命中的 1–3 个 `prompts/<category>/<slug>.md` 文件，不要批量读取无关文件。
-4. **变量替换与交付**：
-   - 将对话中已知的参数填入 `{{var}}`、`【...】` 或 `[...]` 占位符，未提供的必填变量保留清晰标注。
-   - 若用户明确要「一条提示词」，交付整理好的可复制版本；若用户直接要求「执行该任务」，直接套用该提示词完成下游产出。
-   - 保留原版正文语言（`en` 或 `zh`）以维持指令遵循度；若用户要求中文/英文版本，在不丢失约束的前提下翻译或改写交付。
-   - 若有多个同等匹配的候选，简要列出 2–3 个供用户选择；无合适条目时进入 Mode 3。
+## 二、16 大领域提炼框架总路由表
 
-## 四、新增收录与再分类（Mode 2）
+| 分类目录 | 中文名称 | 典型触发信号 | 框架文档 | 精选原版案例 |
+| --- | --- | --- | --- | --- |
+| `coding` | 编程开发与运维 | 代码实现、Bug 排查、只读 Review、重构、TDD、日志/运维 | [frameworks/coding.md](frameworks/coding.md) | [examples/coding (20)](examples/coding/INDEX.md) |
+| `cursor-rules` | 编码规范 (Cursor Rules) | Next.js/React/Vue/FastAPI/Rust 等栈规则、`.mdc` 配置 | [frameworks/cursor-rules.md](frameworks/cursor-rules.md) | [examples/cursor-rules (14)](examples/cursor-rules/INDEX.md) |
+| `writing` | 写作与文本改写 | 周报/总结/介绍、润色改写、公众号文风提取与仿写、演讲稿 | [frameworks/writing.md](frameworks/writing.md) | [examples/writing (14)](examples/writing/INDEX.md) |
+| `extraction` | 信息提取与总结 | 长文/会议/论文/Git Diff 摘要、洞见提炼、JSON/表格抽取 | [frameworks/extraction.md](frameworks/extraction.md) | [examples/extraction (10)](examples/extraction/INDEX.md) |
+| `thinking` | 深度思考与决策分析 | 论断检验、逻辑谬误扫描、红队推演、风险威胁建模、DSRP | [frameworks/thinking.md](frameworks/thinking.md) | [examples/thinking (12)](examples/thinking/INDEX.md) |
+| `agent` | 单 Agent 与系统提示 | 持续维护助手、Agent 工作流周期、权限边界与工具型 Skill | [frameworks/agent.md](frameworks/agent.md) | [examples/agent (8)](examples/agent/INDEX.md) |
+| `multi-agent` | 多 Agent 协作 | 多角色分工（规划/实现/审查）、编辑边界隔离与交接仲裁 | [frameworks/multi-agent.md](frameworks/multi-agent.md) | [examples/multi-agent (3)](examples/multi-agent/INDEX.md) |
+| `research` | 调研与学术研究 | 循证对比综述、技术选型调研、学位论文大纲/章节/防 AIGC | [frameworks/research.md](frameworks/research.md) | [examples/research (12)](examples/research/INDEX.md) |
+| `data-analysis` | 数据分析与图表可视化 | 指标异动诊断、SQL/PG 优化、Mermaid/Draw.io/Excalidraw 图 | [frameworks/data-analysis.md](frameworks/data-analysis.md) | [examples/data-analysis (11)](examples/data-analysis/INDEX.md) |
+| `product` | 产品管理与效率办公 | 需求拆解、PRD/User Story、竞品分析、BP 评估、简历面试 | [frameworks/product.md](frameworks/product.md) | [examples/product (15)](examples/product/INDEX.md) |
+| `marketing` | 营销与内容运营 | 卖点提炼、小红书/抖音/B站爆款策划、SEO 与 GEO 引用优化 | [frameworks/marketing.md](frameworks/marketing.md) | [examples/marketing (11)](examples/marketing/INDEX.md) |
+| `learning` | 学习辅导与双语翻译 | 费曼精讲、苏格拉底追问、康奈尔/SQ3R、测验闪卡、翻译润色 | [frameworks/learning.md](frameworks/learning.md) | [examples/learning (14)](examples/learning/INDEX.md) |
+| `meta-prompt` | 元提示词与提示工程 | 编写/优化 Prompt、文章/图片逆向反编译、LangGPT、Skill 创建 | [frameworks/meta-prompt.md](frameworks/meta-prompt.md) | [examples/meta-prompt (13)](examples/meta-prompt/INDEX.md) |
+| `image` | 图像与视觉设计 | 生图提示词、摄影/Bento 信息图、配色 UI 评审、Draw.io 配图 | [frameworks/image.md](frameworks/image.md) | [examples/image (12)](examples/image/INDEX.md) |
+| `video` | 视频与分镜脚本 | 分镜时间轴、视觉锚点、图生视频动画、口播 3 秒钩子脚本 | [frameworks/video.md](frameworks/video.md) | [examples/video (9)](examples/video/INDEX.md) |
+| `lifestyle` | 生活服务、健康与创意娱乐 | 健身饮食、菜谱排程、旅行规划、法律条款解读、装修、影评 | [frameworks/lifestyle.md](frameworks/lifestyle.md) | [examples/lifestyle (8)](examples/lifestyle/INDEX.md) |
 
-1. 读取 [`prompts/_TEMPLATE.md`](prompts/_TEMPLATE.md) 与 [`prompts/INDEX.md`](prompts/INDEX.md)。
-2. 在 `prompts/<category>/<slug>.md` 创建或移动卡片，完整填写 `id`、`title`、`original_title`、`category`、`subcategory`、`lang`、`tags`、`model`、`source`、`source_url`、`license`、`variables`。若正文含 ``` 代码块，外层使用 ````text`（或更多反引号）。
-3. 同步更新目标分类的 `prompts/<category>/INDEX.md`（按二级子类分组）与 [`prompts/INDEX.md`](prompts/INDEX.md) 计数；若修改了高频直达条目或大类计数，一并更新本文件。
+## 三、6 份跨领域经典框架与强智能体规范
 
-## 五、无匹配时的定制编写与改写（Mode 3）
+| 规范文档 | 核心适用场景 | 路径 |
+| --- | --- | --- |
+| 经典提示词框架选型 | CO-STAR / RTF / RISEN / CRISPE / LangGPT / Fabric / XML 对比与骨架 | [prompt-frameworks.md](frameworks/standards/prompt-frameworks.md) |
+| 强智能体上下文工程 | 先读后改、渐进披露、范围边界与聊天提示词向工具动作升级 | [agent-context-engineering.md](frameworks/standards/agent-context-engineering.md) |
+| 推理与防幻觉验证 | CoT / ToT / ReAct / Red-Teaming、四层证据区分与禁止编造引文 | [reasoning-verification.md](frameworks/standards/reasoning-verification.md) |
+| 结构化输出契约 | JSON Schema、表格卫生、Mermaid / Draw.io XML / Excalidraw 严格规范 | [structured-output-spec.md](frameworks/standards/structured-output-spec.md) |
+| 交付前五维自检门禁 | 目标对齐、事实保真、约束自洽、去冗余、可验证性快速核对卡 | [eval-rubric-checklist.md](frameworks/standards/eval-rubric-checklist.md) |
+| Skill 与规则编写规范 | 编写 `SKILL.md`、`AGENTS.md`、`.cursorrules` 及 Prompt↔Skill 互转 | [skill-and-rules-authoring.md](frameworks/standards/skill-and-rules-authoring.md) |
 
-1. **先判断直接起草还是澄清**：需求明确或用户要求跳过追问时直接起草；仅当关键方向未定（受众、角色拆分、单次 vs 持续维护）、核心信息缺失或需求存在明显冲突时，提出 1–3 个简洁问题并等待回复（该轮不附带占位提示词）。
-2. **按需读取领域指南**：仅读取对应领域的 `references/*.md`：
-   [Writing](references/writing.md) · [Image](references/image.md) · [Video](references/video.md) · [Coding](references/coding.md) · [Agent](references/agent.md) · [Multi-agent](references/multi-agent.md) · [Research](references/research.md) · [Data analysis](references/data-analysis.md)
-3. **输出与沉淀**：返回一条清晰可复制的主提示词，并询问是否通过 Mode 2 收录进提示词库。
+## 四、扩展与沉淀（Add & Refine）
+
+- **补充新案例**：按 [`examples/_TEMPLATE.md`](examples/_TEMPLATE.md) 存入 `examples/<category>/<slug>.md`，并更新该类 `examples/<category>/INDEX.md` 与 [`examples/INDEX.md`](examples/INDEX.md)。
+- **提炼新规则**：若某类反复出现高价值方法论或新反模式，直接沉淀回对应的 `frameworks/<category>.md`；设计跨领域通用新模板时，按需参考 [`references/`](references/writing.md) 下的原始领域指南。
