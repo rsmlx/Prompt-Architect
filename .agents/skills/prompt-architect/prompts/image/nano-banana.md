@@ -3,8 +3,9 @@ id: "image-nano-banana"
 title: "50个 Nano Banana 创意提示词"
 original_title: "50个 Nano Banana 创意提示词"
 category: "image"
+subcategory: "摄影写实与人像"
 lang: "zh"
-tags: ["图像与视觉生成", "image", "Nano Banana", "图像提示词", "创意合集", "中文"]
+tags: ["图像与视觉设计", "image", "摄影写实与人像", "Nano Banana", "图像提示词", "创意合集", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/nano-banana.md"
@@ -240,5 +241,5 @@ T-1000终结者风格的液态金属香蕉，正在熔化并渗入微芯片中�
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 摄影写实与人像 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/nano-banana.md) · 开源协议：`CC-BY-4.0`

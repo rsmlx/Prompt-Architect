@@ -3,8 +3,9 @@ id: "meta-prompt-langgpt-139cc9c6"
 title: "小红书风控和增长官"
 original_title: "小红书风控和增长官"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "LangGPT", "结构化提示词", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "LangGPT", "结构化提示词", "中文"]
 model: "通用"
 source: "langgptai/LangGPT"
 source_url: "https://github.com/langgptai/LangGPT/blob/main/Prompts/小红书风控和增长官.md"
@@ -134,5 +135,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{文案}}`、`{{图片}}`、`{{视频}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh`
 - 收录来源：[langgptai/LangGPT](https://github.com/langgptai/LangGPT/blob/main/Prompts/小红书风控和增长官.md) · 开源协议：`Apache-2.0`

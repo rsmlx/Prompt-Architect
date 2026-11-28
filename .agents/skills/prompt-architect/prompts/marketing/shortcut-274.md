@@ -3,8 +3,9 @@ id: "marketing-shortcut-274"
 title: "文章转化为画面"
 original_title: "文章转化为画面"
 category: "marketing"
+subcategory: "品牌文案与课程转化"
 lang: "en"
-tags: ["营销与内容运营", "marketing", "社区贡献", "contribute", "教学育儿", "pedagogy", "English"]
+tags: ["营销与内容运营", "marketing", "品牌文案与课程转化", "社区贡献", "contribute", "教学育儿", "pedagogy", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ Assume you're an AI capable of converting textual information into concrete imag
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 品牌文案与课程转化 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

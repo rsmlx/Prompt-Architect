@@ -3,8 +3,9 @@ id: "video-pc-halloween-cat-squad-dance-party-vertica"
 title: "视频 · Halloween Cat Squad Dance Party (Vertical Video)"
 original_title: "Halloween Cat Squad Dance Party (Vertical Video)"
 category: "video"
+subcategory: "图生视频与动态镜头"
 lang: "en"
-tags: ["视频与分镜脚本", "video", "prompts.chat", "text", "English"]
+tags: ["视频与分镜脚本", "video", "图生视频与动态镜头", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -134,5 +135,5 @@ Maintain identical character appearances, costume designs, fur patterns, and pro
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 图生视频与动态镜头 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

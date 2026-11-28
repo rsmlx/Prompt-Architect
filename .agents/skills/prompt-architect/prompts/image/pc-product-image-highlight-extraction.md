@@ -3,8 +3,9 @@ id: "image-pc-product-image-highlight-extraction"
 title: "生图 · Product Image Highlight Extraction"
 original_title: "Product Image Highlight Extraction"
 category: "image"
+subcategory: "海报信息图与商业视觉"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "structured", "English"]
+tags: ["图像与视觉设计", "image", "海报信息图与商业视觉", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）："role": "Product Image Analyst",
+适用于「图像与视觉设计」场景（来源：prompts.chat）："role": "Product Image Analyst",
 
 ## 提示词正文
 
@@ -38,5 +39,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 海报信息图与商业视觉 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

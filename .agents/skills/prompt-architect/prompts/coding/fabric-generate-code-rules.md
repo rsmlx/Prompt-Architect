@@ -3,8 +3,9 @@ id: "coding-fabric-generate-code-rules"
 title: "生成代码规则 (Generate Code Rules)"
 original_title: "generate_code_rules"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "generate_code_rules", "generate-code-rules", "English"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "Fabric", "generate_code_rules", "generate-code-rules", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/generate_code_rules"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Compile best-practice coding rules and guardrails for AI-assisted development workflows from the provided content.
+适用于「编程开发与运维」场景（来源：Fabric）：Compile best-practice coding rules and guardrails for AI-assisted development workflows from the provided content.
 
 ## 提示词正文
 
@@ -38,5 +39,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/generate_code_rules) · 开源协议：`MIT`

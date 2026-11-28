@@ -3,8 +3,9 @@ id: "research-evidence-synthesis"
 title: "多源资料调研与对比综述"
 original_title: "多源资料调研与对比综述"
 category: "research"
+subcategory: "学位论文全流程"
 lang: "zh"
-tags: ["调研与学术研究", "research", "调研", "文献综述", "对比分析", "synthesis", "citation", "中文"]
+tags: ["调研与学术研究", "research", "学位论文全流程", "调研", "文献综述", "对比分析", "synthesis", "citation", "中文"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -50,5 +51,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{topic}}`、`{{time_range}}`、`{{sources}}`、`{{output_format}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 学位论文全流程 · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

@@ -3,8 +3,9 @@ id: "writing-medical-popular-science-article-generator"
 title: "医疗科普文章生成提示词"
 original_title: "医疗科普文章生成提示词"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "zh"
-tags: ["写作改写", "writing", "医疗科普", "写作", "合规", "中文"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "医疗科普", "写作", "合规", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/medical-popular-science-article-generator.md"
@@ -121,5 +122,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/medical-popular-science-article-generator.md) · 开源协议：`CC-BY-4.0`

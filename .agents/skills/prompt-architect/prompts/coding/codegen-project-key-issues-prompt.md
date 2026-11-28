@@ -3,8 +3,9 @@ id: "coding-codegen-project-key-issues-prompt"
 title: "代码生成·项目重点问题"
 original_title: "代码生成·项目重点问题"
 category: "coding"
+subcategory: "测试调试与重构"
 lang: "zh"
-tags: ["编程开发", "coding", "best-prompts", "codegen-project-key-issues", "中文"]
+tags: ["编程开发与运维", "coding", "测试调试与重构", "best-prompts", "codegen-project-key-issues", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/codegen-project-key-issues-prompt.md"
@@ -83,5 +84,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{项目信息_仓库路径}}`、`{{格式}}`、`{{项目信息}}`、`{{输出格式}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 测试调试与重构 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/codegen-project-key-issues-prompt.md) · 开源协议：`Apache-2.0`

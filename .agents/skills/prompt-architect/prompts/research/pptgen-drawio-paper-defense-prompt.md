@@ -3,8 +3,9 @@ id: "research-pptgen-drawio-paper-defense-prompt"
 title: "论文答辩 PPT 多页 Draw.io 生成"
 original_title: "论文答辩 PPT 多页 Draw.io 生成"
 category: "research"
+subcategory: "学位论文全流程"
 lang: "zh"
-tags: ["调研与学术研究", "research", "best-prompts", "pptgen-drawio-paper-defense", "中文"]
+tags: ["调研与学术研究", "research", "学位论文全流程", "best-prompts", "pptgen-drawio-paper-defense", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/pptgen-drawio-paper-defense-prompt.md"
@@ -167,5 +168,5 @@ xml
 ## 使用说明
 
 - 关键变量/占位符：`{{论文信息}}`、`{{配色偏好}}`、`{{论文题目}}`、`{{学科方向}}`、`{{答辩时长}}`、`{{论文结构_目录}}`、`{{各章核心内容}}`、`{{创新点_贡献}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 学位论文全流程 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/pptgen-drawio-paper-defense-prompt.md) · 开源协议：`Apache-2.0`

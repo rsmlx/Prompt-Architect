@@ -3,8 +3,9 @@ id: "image-pc-isometric-3d-weather-cityscapes-pbr-tex"
 title: "生图 · Isometric 3D Weather Cityscapes (PBR Textures)"
 original_title: "Isometric 3D Weather Cityscapes (PBR Textures)"
 category: "image"
+subcategory: "3D 渲染与角色设定"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "English"]
+tags: ["图像与视觉设计", "image", "3D 渲染与角色设定", "prompts.chat", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：Present a clear, 45° top-down isometric miniature 3D cartoon scene of ${city_name:İSTANBUL}, featuring its most iconic landmarks and architectural elements....
+适用于「图像与视觉设计」场景（来源：prompts.chat）：Present a clear, 45° top-down isometric miniature 3D cartoon scene of ${city_name:İSTANBUL}, featuring its most iconic landmarks and architectural elements....
 
 ## 提示词正文
 
@@ -33,5 +34,5 @@ Square 1080x1080 dimension.
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 3D 渲染与角色设定 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

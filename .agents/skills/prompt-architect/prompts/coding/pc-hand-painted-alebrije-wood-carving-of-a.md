@@ -3,8 +3,9 @@ id: "coding-pc-hand-painted-alebrije-wood-carving-of-a"
 title: "编程 · Hand-Painted Alebrije Wood Carving of a Leaping Jaguar"
 original_title: "Hand-Painted Alebrije Wood Carving of a Leaping Jaguar"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "text", "English"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）：A studio photograph of a hand-carved and hand-painted Oaxacan-style alebrije wood sculpture of a jaguar caught mid-leap, its front paws reaching forward and...
+适用于「编程开发与运维」场景（来源：prompts.chat）：A studio photograph of a hand-carved and hand-painted Oaxacan-style alebrije wood sculpture of a jaguar caught mid-leap, its front paws reaching forward and...
 
 ## 提示词正文
 
@@ -30,5 +31,5 @@ Render it like real handmade folk art: visible knife facets under the paint, sli
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

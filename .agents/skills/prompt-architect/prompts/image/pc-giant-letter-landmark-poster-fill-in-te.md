@@ -3,8 +3,9 @@ id: "image-pc-giant-letter-landmark-poster-fill-in-te"
 title: "生图 · Giant-Letter Landmark Poster: Fill-in Template That Merges Any Landmark Into One Oversized Typographic Letter (4:5)"
 original_title: "Giant-Letter Landmark Poster: Fill-in Template That Merges Any Landmark Into One Oversized Typographic Letter (4:5)"
 category: "image"
+subcategory: "海报信息图与商业视觉"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "text", "English"]
+tags: ["图像与视觉设计", "image", "海报信息图与商业视觉", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -32,7 +33,7 @@ variables:
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：Create an exceptionally sophisticated, contemporary architectural art poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+适用于「图像与视觉设计」场景（来源：prompts.chat）：Create an exceptionally sophisticated, contemporary architectural art poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
 
 ## 提示词正文
 
@@ -107,5 +108,5 @@ Avoid ordinary travel-poster layouts, decorative clutter, excessive colours and 
 ## 使用说明
 
 - 关键变量/占位符：`{{LANDMARK_NAME}}`、`{{CITY}}`、`{{COUNTRY}}`、`{{CITY_NAME}}`、`{{COUNTRY_NAME}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 海报信息图与商业视觉 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

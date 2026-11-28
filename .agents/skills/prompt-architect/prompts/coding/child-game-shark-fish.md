@@ -3,8 +3,9 @@ id: "coding-child-game-shark-fish"
 title: "儿童小游戏：鲨鱼抓小鱼"
 original_title: "儿童小游戏：鲨鱼抓小鱼"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "zh"
-tags: ["编程开发", "coding", "儿童游戏", "HTML5", "教育创作", "中文"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "儿童游戏", "HTML5", "教育创作", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/05-ai-education/children-games/child-game-shark-fish.md"
@@ -81,5 +82,5 @@ UI元素:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/05-ai-education/children-games/child-game-shark-fish.md) · 开源协议：`CC-BY-4.0`

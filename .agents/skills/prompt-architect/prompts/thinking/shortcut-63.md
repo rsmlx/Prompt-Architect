@@ -3,8 +3,9 @@ id: "thinking-shortcut-63"
 title: "辩手"
 original_title: "辩手"
 category: "thinking"
+subcategory: "批判性思维与论证检验"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "演讲表达", "speech", "思维心理", "mind", "English"]
+tags: ["深度思考与决策分析", "thinking", "批判性思维与论证检验", "演讲表达", "speech", "思维心理", "mind", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ I want you to act as a debater. I will provide you with some topics related to c
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 批判性思维与论证检验 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

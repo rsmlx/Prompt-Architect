@@ -3,8 +3,9 @@ id: "learning-shortcut-248"
 title: "雅思写作①"
 original_title: "雅思写作①"
 category: "learning"
+subcategory: "双语翻译与语言教练"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "社区贡献", "contribute", "教学育儿", "pedagogy", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "双语翻译与语言教练", "社区贡献", "contribute", "教学育儿", "pedagogy", "中文"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -63,5 +64,5 @@ Let's think step by step
 ## 使用说明
 
 - 关键变量/占位符：`{{不同的分数}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 双语翻译与语言教练 · 正文语言：`zh`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

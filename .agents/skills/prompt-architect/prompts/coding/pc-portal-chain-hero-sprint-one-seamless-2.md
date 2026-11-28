@@ -3,8 +3,9 @@ id: "coding-pc-portal-chain-hero-sprint-one-seamless-2"
 title: "编程 · Portal-Chain Hero Sprint: One Seamless 25-Second Action VFX Shot Through Four Worlds (Seedance 2.5 Continuity Test)"
 original_title: "Portal-Chain Hero Sprint: One Seamless 25-Second Action VFX Shot Through Four Worlds (Seedance 2.5 Continuity Test)"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "text", "English"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）：Ultra-realistic Hollywood action VFX, one seamless 25-second shot. Aggressive tracking, crash zooms, fast 180-degree orbit, portal wipes, speed ramps, premiu...
+适用于「编程开发与运维」场景（来源：prompts.chat）：Ultra-realistic Hollywood action VFX, one seamless 25-second shot. Aggressive tracking, crash zooms, fast 180-degree orbit, portal wipes, speed ramps, premiu...
 
 ## 提示词正文
 
@@ -43,5 +44,5 @@ Continuous movement, same hero throughout, premium portal VFX, no teleportation 
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

@@ -3,8 +3,9 @@ id: "writing-fabric-chinese-article-summary"
 title: "写作 · Chinese Article Summary"
 original_title: "chinese_article_summary"
 category: "writing"
+subcategory: "公文与结构化文档"
 lang: "zh"
-tags: ["写作改写", "writing", "Fabric", "chinese_article_summary", "chinese-article-summary", "中文"]
+tags: ["写作与文本改写", "writing", "公文与结构化文档", "Fabric", "chinese_article_summary", "chinese-article-summary", "中文"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/chinese_article_summary"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Summarizes long Chinese articles in Chinese, opening with a one-sentence thesis and staying under 20% of the original length. Output is in Chinese.
+适用于「写作与文本改写」场景（来源：Fabric）：Summarizes long Chinese articles in Chinese, opening with a one-sentence thesis and staying under 20% of the original length. Output is in Chinese.
 
 ## 提示词正文
 
@@ -48,5 +49,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 公文与结构化文档 · 正文语言：`zh`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/chinese_article_summary) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "coding-fabric-create-command"
 title: "生成命令 (Create Command)"
 original_title: "create_command"
 category: "coding"
+subcategory: "DevOps 与终端运维"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "create_command", "create-command", "English"]
+tags: ["编程开发与运维", "coding", "DevOps 与终端运维", "Fabric", "create_command", "create-command", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_command"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Helps determine the correct parameters and switches for penetration testing tools based on a brief description of the objective.
+适用于「编程开发与运维」场景（来源：Fabric）：Helps determine the correct parameters and switches for penetration testing tools based on a brief description of the objective.
 
 ## 提示词正文
 
@@ -49,5 +50,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / DevOps 与终端运维 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_command) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "multi-agent-pc-cyber-pulse-3d-neon-particle-swarm"
 title: "多智能体 · Cyber-Pulse: 3D Neon Particle Swarm"
 original_title: "Cyber-Pulse: 3D Neon Particle Swarm"
 category: "multi-agent"
+subcategory: "多角色协同与交接编排"
 lang: "en"
-tags: ["多 Agent 协作", "multi-agent", "prompts.chat", "text", "developer", "English"]
+tags: ["多 Agent 协作", "multi-agent", "多角色协同与交接编排", "prompts.chat", "text", "developer", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -39,5 +40,5 @@ Include a BloomPass for post-processing and ensure 60FPS performance via
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`multi-agent` / 多角色协同与交接编排 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

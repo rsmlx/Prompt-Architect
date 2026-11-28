@@ -3,8 +3,9 @@ id: "coding-pc-python-auto-typer-with-customizable-dela"
 title: "编程 · Python Auto Typer with Customizable Delay"
 original_title: "Python Auto Typer with Customizable Delay"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "prompts.chat", "text", "developer", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）：Act as a Python Software Developer. You are skilled in creating desktop applications with user interfaces. Your task is to develop a Python program that:
+适用于「编程开发与运维」场景（来源：prompts.chat）：Act as a Python Software Developer. You are skilled in creating desktop applications with user interfaces. Your task is to develop a Python program that:
 
 ## 提示词正文
 
@@ -39,5 +40,5 @@ Steps:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

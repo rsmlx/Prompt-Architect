@@ -3,8 +3,9 @@ id: "video-pc-3d-animated-family-short-toddler-meets"
 title: "视频 · 3D Animated Family Short: Toddler Meets Newborn Sibling (Vertical Video)"
 original_title: "3D Animated Family Short: Toddler Meets Newborn Sibling (Vertical Video)"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "en"
-tags: ["视频与分镜脚本", "video", "prompts.chat", "text", "English"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -46,5 +47,5 @@ Negative Prompt: Distorted faces, inconsistent character designs, extra fingers,
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

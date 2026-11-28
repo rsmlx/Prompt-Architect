@@ -3,8 +3,9 @@ id: "writing-fabric-write-pull-request"
 title: "写作 · Write Pull-request"
 original_title: "write_pull-request"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "write_pull-request", "write-pull-request", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "Fabric", "write_pull-request", "write-pull-request", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_pull-request"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Drafts detailed pull request descriptions, explaining changes, providing reasoning, and identifying potential bugs from the git diff command output.
+适用于「写作与文本改写」场景（来源：Fabric）：Drafts detailed pull request descriptions, explaining changes, providing reasoning, and identifying potential bugs from the git diff command output.
 
 ## 提示词正文
 
@@ -125,5 +126,5 @@ $> git --no-pager diff main
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_pull-request) · 开源协议：`MIT`

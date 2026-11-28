@@ -3,8 +3,9 @@ id: "thinking-peg-chain-of-thought-prompting"
 title: "提示工程范式 · Chain-of-Thought Prompting"
 original_title: "Chain-of-Thought Prompting"
 category: "thinking"
+subcategory: "战略规划与深度决策"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Prompt Engineering", "提示词工程", "Chain-of-Thought Prompting", "English"]
+tags: ["深度思考与决策分析", "thinking", "战略规划与深度决策", "Prompt Engineering", "提示词工程", "Chain-of-Thought Prompting", "English"]
 model: "通用"
 source: "dair-ai/Prompt-Engineering-Guide"
 source_url: "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-advanced-usage.md"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Prompt-Engineering-Guide）：Introduced in Wei et al. (2022), chain-of-thought (CoT) prompting enables complex reasoning capabilities through intermediate reasoning steps. You can combin...
+适用于「深度思考与决策分析」场景（来源：Prompt-Engineering-Guide）：Introduced in Wei et al. (2022), chain-of-thought (CoT) prompting enables complex reasoning capabilities through intermediate reasoning steps. You can combin...
 
 ## 提示词正文
 
@@ -41,5 +42,5 @@ A:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 战略规划与深度决策 · 正文语言：`en`
 - 收录来源：[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-advanced-usage.md) · 开源协议：`MIT`

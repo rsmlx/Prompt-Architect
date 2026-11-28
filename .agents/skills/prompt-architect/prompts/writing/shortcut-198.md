@@ -3,8 +3,9 @@ id: "writing-shortcut-198"
 title: "按关键词写故事"
 original_title: "按关键词写故事"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "zh-en"
-tags: ["写作改写", "writing", "社区贡献", "contribute", "文章写作", "article"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "社区贡献", "contribute", "文章写作", "article"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -42,5 +43,5 @@ improve (v. 改进): to make something better or more satisfactory
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`zh-en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

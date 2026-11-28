@@ -3,8 +3,9 @@ id: "video-shot-sequence"
 title: "分镜脚本与视频生成提示词"
 original_title: "分镜脚本与视频生成提示词"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "zh"
-tags: ["视频与分镜脚本", "video", "视频", "分镜", "脚本", "运镜", "storyboard", "Sora", "中文"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "视频", "分镜", "脚本", "运镜", "storyboard", "Sora", "中文"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -53,5 +54,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{story}}`、`{{duration}}`、`{{visual_anchor}}`、`{{aspect_ratio}}`、`{{audio_notes}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

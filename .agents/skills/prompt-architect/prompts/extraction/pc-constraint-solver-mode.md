@@ -3,8 +3,9 @@ id: "extraction-pc-constraint-solver-mode"
 title: "提取 · ⚙️ CONSTRAINT SOLVER MODE"
 original_title: "⚙️ CONSTRAINT SOLVER MODE"
 category: "extraction"
+subcategory: "结构化信息解析"
 lang: "en"
-tags: ["信息提取与总结", "extraction", "prompts.chat", "structured", "English"]
+tags: ["信息提取与总结", "extraction", "结构化信息解析", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -210,5 +211,5 @@ FAIL-SAFE (INITIALIZATION):
 ## 使用说明
 
 - 关键变量/占位符：`{{PROBLEM}}`、`{{VARIABLES}}`、`{{CONSTRAINTS}}`、`{{OBJECTIVE}}`、`{{POSSIBLE_SOLUTIONS}}`、`{{OPTIMAL_CHOICE}}`、`{{TRADE_OFFS}}`、`{{CONFIDENCE_LEVEL}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`extraction` / 结构化信息解析 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

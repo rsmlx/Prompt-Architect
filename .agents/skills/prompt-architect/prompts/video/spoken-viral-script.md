@@ -3,8 +3,9 @@ id: "video-spoken-viral-script"
 title: "口播爆款文案"
 original_title: "口播爆款文案"
 category: "video"
+subcategory: "视频分析与章节拆解"
 lang: "zh"
-tags: ["视频与分镜脚本", "video", "短视频", "口播文案", "中文"]
+tags: ["视频与分镜脚本", "video", "视频分析与章节拆解", "短视频", "口播文案", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/spoken-viral-script.md"
@@ -307,5 +308,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{钩子层_0_X秒}}`、`{{铺垫层_X_X秒}}`、`{{主体层_X_X秒}}`、`{{升华层_X_X秒}}`、`{{引导层_X_X秒}}`、`{{钩子层_0_5秒}}`、`{{铺垫层_5_18秒}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 视频分析与章节拆解 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/spoken-viral-script.md) · 开源协议：`CC-BY-4.0`

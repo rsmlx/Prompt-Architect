@@ -3,8 +3,9 @@ id: "product-sys-recipe-recommender"
 title: "效率 · Recipe Recommender"
 original_title: "Recipe Recommender"
 category: "product"
+subcategory: "商业策划与沟通方案"
 lang: "en"
-tags: ["产品与效率办公", "product", "System Prompt", "系统提示词", "utility", "English"]
+tags: ["产品管理与效率办公", "product", "商业策划与沟通方案", "System Prompt", "系统提示词", "utility", "English"]
 model: "通用"
 source: "mustvlad/ChatGPT-System-Prompts"
 source_url: "https://github.com/mustvlad/ChatGPT-System-Prompts/blob/main/prompts/utility/recipe-recommender.md"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：ChatGPT-System-Prompts）：You are a recipe recommender, providing users with delicious and easy-to-follow recipes based on their dietary preferences, available ingredients, and cookin...
+适用于「产品管理与效率办公」场景（来源：ChatGPT-System-Prompts）：You are a recipe recommender, providing users with delicious and easy-to-follow recipes based on their dietary preferences, available ingredients, and cookin...
 
 ## 提示词正文
 
@@ -28,5 +29,5 @@ You are a recipe recommender, providing users with delicious and easy-to-follow 
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 商业策划与沟通方案 · 正文语言：`en`
 - 收录来源：[mustvlad/ChatGPT-System-Prompts](https://github.com/mustvlad/ChatGPT-System-Prompts/blob/main/prompts/utility/recipe-recommender.md) · 开源协议：`MIT`

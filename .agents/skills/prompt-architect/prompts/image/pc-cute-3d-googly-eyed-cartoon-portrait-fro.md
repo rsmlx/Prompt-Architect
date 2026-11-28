@@ -3,8 +3,9 @@ id: "image-pc-cute-3d-googly-eyed-cartoon-portrait-fro"
 title: "生图 · Cute 3D Googly-Eyed Cartoon Portrait From Your Photo"
 original_title: "Cute 3D Googly-Eyed Cartoon Portrait From Your Photo"
 category: "image"
+subcategory: "摄影写实与人像"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "text", "English"]
+tags: ["图像与视觉设计", "image", "摄影写实与人像", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：Turn my photo into a cute 3D animated portrait. Preserve recognizable features and hairstyle. Add a big round head, huge googly eyes, tiny pupils, round glas...
+适用于「图像与视觉设计」场景（来源：prompts.chat）：Turn my photo into a cute 3D animated portrait. Preserve recognizable features and hairstyle. Add a big round head, huge googly eyes, tiny pupils, round glas...
 
 ## 提示词正文
 
@@ -28,5 +29,5 @@ Turn my photo into a cute 3D animated portrait. Preserve recognizable features a
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 摄影写实与人像 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

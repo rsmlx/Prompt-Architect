@@ -3,8 +3,9 @@ id: "product-workplace-content-expert"
 title: "职场干货内容专家"
 original_title: "职场干货内容专家"
 category: "product"
+subcategory: "求职面试与职场效率"
 lang: "zh"
-tags: ["产品与效率办公", "product", "职场干货", "内容创作", "中文"]
+tags: ["产品管理与效率办公", "product", "求职面试与职场效率", "职场干货", "内容创作", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/workplace-content-expert.md"
@@ -285,5 +286,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{标题}}`、`{{正文}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 求职面试与职场效率 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/workplace-content-expert.md) · 开源协议：`CC-BY-4.0`

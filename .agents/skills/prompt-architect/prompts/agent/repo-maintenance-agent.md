@@ -3,8 +3,9 @@ id: "agent-repo-maintenance-agent"
 title: "仓库持续维护 Agent"
 original_title: "仓库持续维护 Agent"
 category: "agent"
+subcategory: "开发与运维 Agent"
 lang: "zh"
-tags: ["单 Agent 工作流", "agent", "仓库维护", "持续迭代", "工程助手", "automation", "maintenance", "中文"]
+tags: ["单 Agent 与系统提示", "agent", "开发与运维 Agent", "单 Agent 工作流", "仓库维护", "持续迭代", "工程助手", "automation", "maintenance", "中文"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -47,5 +48,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{tech_stack}}`、`{{language}}`、`{{check_commands}}`、`{{permission_boundaries}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`agent` / 开发与运维 Agent · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

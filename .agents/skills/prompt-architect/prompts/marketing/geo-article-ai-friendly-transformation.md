@@ -3,8 +3,9 @@ id: "marketing-geo-article-ai-friendly-transformation"
 title: "GEO文章AI友好化改造提示词"
 original_title: "GEO文章AI友好化改造提示词"
 category: "marketing"
+subcategory: "SEO/GEO 与流量增长"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "GEO", "AI友好内容", "文章改造", "中文"]
+tags: ["营销与内容运营", "marketing", "SEO/GEO 与流量增长", "GEO", "AI友好内容", "文章改造", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-article-ai-friendly-transformation.md"
@@ -587,5 +588,5 @@ A: 采用"术语+解释"模式，首次出现专业术语时附加定义，后�
 ## 使用说明
 
 - 关键变量/占位符：`{{元信息}}`、`{{Role_GEO内容优化专家}}`、`{{Task_GEO改造执行流程}}`、`{{证据强化}}`、`{{数据完整}}`、`{{结构优化}}`、`{{Format_输出格式规范}}`、`{{质量保证机制}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / SEO/GEO 与流量增长 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-article-ai-friendly-transformation.md) · 开源协议：`CC-BY-4.0`

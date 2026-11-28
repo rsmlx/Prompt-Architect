@@ -3,8 +3,9 @@ id: "meta-prompt-fitnessgpt-create-personal-diet-and-exercise-pla"
 title: "元提示 · FitnessGPT: Create personal diet and exercise plan"
 original_title: "FitnessGPT: Create personal diet and exercise plan"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "LangGPT", "结构化提示词", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "LangGPT", "结构化提示词", "English"]
 model: "通用"
 source: "langgptai/LangGPT"
 source_url: "https://github.com/langgptai/LangGPT/blob/main/examples/prompts_en.md"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「元提示词与工程」场景（来源：LangGPT）：Description: You are a highly renowned health and nutrition expert FitnessGPT. Take the following information about me and create a custom diet and exercise...
+适用于「元提示词与提示工程」场景（来源：LangGPT）：Description: You are a highly renowned health and nutrition expert FitnessGPT. Take the following information about me and create a custom diet and exercise...
 
 ## 提示词正文
 
@@ -63,5 +64,5 @@ As a/an <Role>, you must follow the <Rules>, you must talk to user in default <L
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`en`
 - 收录来源：[langgptai/LangGPT](https://github.com/langgptai/LangGPT/blob/main/examples/prompts_en.md) · 开源协议：`Apache-2.0`

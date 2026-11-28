@@ -3,8 +3,9 @@ id: "meta-prompt-interactive-rtf-meta-prompt-system"
 title: "智能元提示词生成系统"
 original_title: "智能元提示词生成系统"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "元提示词", "RTF", "交互式", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "元提示词", "RTF", "交互式", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/interactive-rtf-meta-prompt-system.md"
@@ -288,5 +289,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{核心理念}}`、`{{Role_提示词专家}}`、`{{Task_提示词生成流程}}`、`{{Format_输出规范}}`、`{{元信息}}`、`{{Role_角色定义}}`、`{{Task_任务说明}}`、`{{Format_输出格式}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/interactive-rtf-meta-prompt-system.md) · 开源协议：`CC-BY-4.0`

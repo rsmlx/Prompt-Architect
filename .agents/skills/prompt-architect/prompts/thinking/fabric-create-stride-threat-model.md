@@ -3,8 +3,9 @@ id: "thinking-fabric-create-stride-threat-model"
 title: "生成STRIDE威胁威胁模型 (Create Stride Threat Model)"
 original_title: "create_stride_threat_model"
 category: "thinking"
+subcategory: "红队推演与风险分析"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Fabric", "create_stride_threat_model", "create-stride-threat-model", "English"]
+tags: ["深度思考与决策分析", "thinking", "红队推演与风险分析", "Fabric", "create_stride_threat_model", "create-stride-threat-model", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_stride_threat_model"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Fabric）：Create a STRIDE-based threat model for a system design, identifying assets, trust boundaries, data flows, and prioritizing threats with mitigations.
+适用于「深度思考与决策分析」场景（来源：Fabric）：Create a STRIDE-based threat model for a system design, identifying assets, trust boundaries, data flows, and prioritizing threats with mitigations.
 
 ## 提示词正文
 
@@ -93,5 +94,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 红队推演与风险分析 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_stride_threat_model) · 开源协议：`MIT`

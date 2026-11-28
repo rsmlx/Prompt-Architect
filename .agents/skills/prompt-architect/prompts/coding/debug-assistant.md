@@ -3,8 +3,9 @@ id: "coding-debug-assistant"
 title: "报错调试助手"
 original_title: "Debug Assistant"
 category: "coding"
+subcategory: "测试调试与重构"
 lang: "zh"
-tags: ["编程开发", "coding", "调试", "bug", "排错", "Debug Assistant", "中文"]
+tags: ["编程开发与运维", "coding", "测试调试与重构", "调试", "bug", "排错", "Debug Assistant", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -46,5 +47,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{报错信息}}`、`{{相关代码}}`、`{{我试过的方法}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 测试调试与重构 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

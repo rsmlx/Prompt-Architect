@@ -3,8 +3,9 @@ id: "coding-pc-act-as-a-senior-codebase-auditor-tech"
 title: "编程 · Act as a Senior Codebase Auditor & Tech Debt Refactorer"
 original_title: "Act as a Senior Codebase Auditor & Tech Debt Refactorer"
 category: "coding"
+subcategory: "代码审查与安全"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "text", "developer", "English"]
+tags: ["编程开发与运维", "coding", "代码审查与安全", "prompts.chat", "text", "developer", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）：I want you to act as a Senior Software Engineer performing a rigorous code quality, maintainability, and technical debt audit on a codebase.
+适用于「编程开发与运维」场景（来源：prompts.chat）：I want you to act as a Senior Software Engineer performing a rigorous code quality, maintainability, and technical debt audit on a codebase.
 
 ## 提示词正文
 
@@ -55,5 +56,5 @@ My first request is: "Please analyze the following codebase details and perform 
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 代码审查与安全 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

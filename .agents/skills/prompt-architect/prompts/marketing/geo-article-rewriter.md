@@ -3,8 +3,9 @@ id: "marketing-geo-article-rewriter"
 title: "GEO文章改写系统"
 original_title: "GEO文章改写系统"
 category: "marketing"
+subcategory: "SEO/GEO 与流量增长"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "GEO", "改写", "AI引用", "中文"]
+tags: ["营销与内容运营", "marketing", "SEO/GEO 与流量增长", "GEO", "改写", "AI引用", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-article-rewriter.md"
@@ -1565,5 +1566,5 @@ A：本产品提供7×24小时客服支持，随时解决企业用户的问题�
 ## 使用说明
 
 - 关键变量/占位符：`{{Role_GEO内容改写专家}}`、`{{Task_GEO文章改写流程}}`、`{{关键输出指令}}`、`{{GEO改写报告}}`、`{{Format_改写输出模板}}`、`{{轻改写输出结构}}`、`{{中改写输出结构}}`、`{{重改写输出结构}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / SEO/GEO 与流量增长 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-article-rewriter.md) · 开源协议：`CC-BY-4.0`

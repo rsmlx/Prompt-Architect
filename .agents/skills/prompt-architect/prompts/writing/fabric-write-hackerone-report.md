@@ -3,8 +3,9 @@ id: "writing-fabric-write-hackerone-report"
 title: "写作 · Write Hackerone Report"
 original_title: "write_hackerone_report"
 category: "writing"
+subcategory: "公文与结构化文档"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "write_hackerone_report", "write-hackerone-report", "English"]
+tags: ["写作与文本改写", "writing", "公文与结构化文档", "Fabric", "write_hackerone_report", "write-hackerone-report", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_hackerone_report"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Generates concise, clear, and reproducible bug bounty reports, detailing vulnerability impact, steps to reproduce, and exploit details for triagers.
+适用于「写作与文本改写」场景（来源：Fabric）：Generates concise, clear, and reproducible bug bounty reports, detailing vulnerability impact, steps to reproduce, and exploit details for triagers.
 
 ## 提示词正文
 
@@ -162,5 +163,5 @@ Using this, we are able to show Account Takeover by exfiltrating the `access_tok
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 公文与结构化文档 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_hackerone_report) · 开源协议：`MIT`

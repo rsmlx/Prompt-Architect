@@ -3,8 +3,9 @@ id: "image-wechat-article-image-generator-prompt"
 title: "公众号封面 Draw.io 生成"
 original_title: "公众号封面 Draw.io 生成"
 category: "image"
+subcategory: "海报信息图与商业视觉"
 lang: "zh"
-tags: ["图像与视觉生成", "image", "best-prompts", "wechat-article-image-generator", "中文"]
+tags: ["图像与视觉设计", "image", "海报信息图与商业视觉", "best-prompts", "wechat-article-image-generator", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/wechat-article-image-generator-prompt.md"
@@ -126,5 +127,5 @@ xml
 ## 使用说明
 
 - 关键变量/占位符：`{{配图需求}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 海报信息图与商业视觉 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/wechat-article-image-generator-prompt.md) · 开源协议：`Apache-2.0`

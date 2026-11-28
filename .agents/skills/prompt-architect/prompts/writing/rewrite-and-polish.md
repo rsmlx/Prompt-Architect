@@ -3,8 +3,9 @@ id: "writing-rewrite-and-polish"
 title: "文本润色与结构改写"
 original_title: "文本润色与结构改写"
 category: "writing"
+subcategory: "润色改写与纠错"
 lang: "zh"
-tags: ["写作改写", "writing", "写作", "润色", "改写", "排版", "rewrite", "polish", "中文"]
+tags: ["写作与文本改写", "writing", "润色改写与纠错", "写作改写", "写作", "润色", "改写", "排版", "rewrite", "polish"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -50,5 +51,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{source_text}}`、`{{audience}}`、`{{tone}}`、`{{constraints}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 润色改写与纠错 · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

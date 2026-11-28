@@ -3,8 +3,9 @@ id: "data-analysis-metric-diagnostic"
 title: "数据指标计算与异常诊断"
 original_title: "数据指标计算与异常诊断"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "zh"
-tags: ["数据分析与可视化", "data-analysis", "数据分析", "指标", "异动分析", "SQL", "BI", "metrics", "中文"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "指标诊断与科学计算", "数据分析与可视化", "数据分析", "指标", "异动分析", "SQL", "BI"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -51,5 +52,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{question}}`、`{{dataset}}`、`{{metrics}}`、`{{comparison_baseline}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

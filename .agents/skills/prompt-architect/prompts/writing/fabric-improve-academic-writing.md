@@ -3,8 +3,9 @@ id: "writing-fabric-improve-academic-writing"
 title: "优化学术写作 (Improve Academic Writing)"
 original_title: "improve_academic_writing"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "improve_academic_writing", "improve-academic-writing", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "Fabric", "improve_academic_writing", "improve-academic-writing", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/improve_academic_writing"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Refines text into clear, concise academic language while improving grammar, coherence, and clarity, with a list of changes.
+适用于「写作与文本改写」场景（来源：Fabric）：Refines text into clear, concise academic language while improving grammar, coherence, and clarity, with a list of changes.
 
 ## 提示词正文
 
@@ -51,5 +52,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/improve_academic_writing) · 开源协议：`MIT`

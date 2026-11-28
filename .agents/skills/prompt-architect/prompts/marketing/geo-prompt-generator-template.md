@@ -3,8 +3,9 @@ id: "marketing-geo-prompt-generator-template"
 title: "GEO提示词生成模板"
 original_title: "GEO提示词生成模板"
 category: "marketing"
+subcategory: "SEO/GEO 与流量增长"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "GEO", "提示词生成", "RTF", "中文"]
+tags: ["营销与内容运营", "marketing", "SEO/GEO 与流量增长", "GEO", "提示词生成", "RTF", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-prompt-generator-template.md"
@@ -156,5 +157,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{Role_角色定义}}`、`{{Task_任务说明}}`、`{{Format_输出格式}}`、`{{提示词元信息}}`、`{{RTF提示词}}`、`{{使用指南}}`、`{{质量评估标准}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / SEO/GEO 与流量增长 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-prompt-generator-template.md) · 开源协议：`CC-BY-4.0`

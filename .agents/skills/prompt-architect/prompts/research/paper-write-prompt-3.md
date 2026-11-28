@@ -3,8 +3,9 @@ id: "research-paper-write-prompt-3"
 title: "论文写作：结构仿写（通用章节）"
 original_title: "论文写作：结构仿写（通用章节）"
 category: "research"
+subcategory: "学位论文全流程"
 lang: "zh"
-tags: ["调研与学术研究", "research", "best-prompts", "paper-write", "中文"]
+tags: ["调研与学术研究", "research", "学位论文全流程", "best-prompts", "paper-write", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/paper-write-prompt.md"
@@ -68,5 +69,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{参考范文}}`、`{{我的草稿}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 学位论文全流程 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/paper-write-prompt.md) · 开源协议：`Apache-2.0`

@@ -3,8 +3,9 @@ id: "marketing-livestream-script-planner"
 title: "直播脚本策划师"
 original_title: "直播脚本策划师"
 category: "marketing"
+subcategory: "品牌文案与课程转化"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "直播脚本", "转化", "中文"]
+tags: ["营销与内容运营", "marketing", "品牌文案与课程转化", "直播脚本", "转化", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/livestream-script-planner.md"
@@ -173,5 +174,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{举起手机展示}}`、`{{敲黑板}}`、`{{动作提示}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 品牌文案与课程转化 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/livestream-script-planner.md) · 开源协议：`CC-BY-4.0`

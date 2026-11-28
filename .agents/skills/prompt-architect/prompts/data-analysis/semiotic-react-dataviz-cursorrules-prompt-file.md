@@ -3,8 +3,9 @@ id: "data-analysis-semiotic-react-dataviz-cursorrules-prompt-file"
 title: "Semiotic React Dataviz 开发规范 (Cursor Rules)"
 original_title: "semiotic-react-dataviz-cursorrules-prompt-file"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "en"
-tags: ["数据分析与可视化", "data-analysis", "Cursor Rules", "编码规范", "coding", "semiotic", "react", "dataviz", "English"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "Cursor Rules", "编码规范", "cursor-rules", "semiotic", "react", "dataviz", "English"]
 model: "Cursor / Coding Agent"
 source: "PatrickJS/awesome-cursorrules"
 source_url: "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc"
@@ -363,5 +364,5 @@ Network viz, geographic viz (choropleth, flow maps, distance cartograms), stream
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`en`
 - 收录来源：[PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc) · 开源协议：`CC0-1.0`

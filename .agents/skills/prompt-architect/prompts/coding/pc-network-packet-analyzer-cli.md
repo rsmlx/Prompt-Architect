@@ -3,8 +3,9 @@ id: "coding-pc-network-packet-analyzer-cli"
 title: "编程 · Network Packet Analyzer CLI"
 original_title: "Network Packet Analyzer CLI"
 category: "coding"
+subcategory: "DevOps 与终端运维"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "text", "English"]
+tags: ["编程开发与运维", "coding", "DevOps 与终端运维", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）：Create a command-line network packet analyzer in C using libpcap. Implement packet capture from network interfaces with filtering options. Add protocol analy...
+适用于「编程开发与运维」场景（来源：prompts.chat）：Create a command-line network packet analyzer in C using libpcap. Implement packet capture from network interfaces with filtering options. Add protocol analy...
 
 ## 提示词正文
 
@@ -28,5 +29,5 @@ Create a command-line network packet analyzer in C using libpcap. Implement pack
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / DevOps 与终端运维 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

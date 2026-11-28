@@ -3,8 +3,9 @@ id: "extraction-fabric-t-extract-panel-topics"
 title: "提取 · T Extract Panel Topics"
 original_title: "t_extract_panel_topics"
 category: "extraction"
+subcategory: "结构化信息解析"
 lang: "en"
-tags: ["信息提取与总结", "extraction", "Fabric", "t_extract_panel_topics", "t-extract-panel-topics", "English"]
+tags: ["信息提取与总结", "extraction", "结构化信息解析", "Fabric", "t_extract_panel_topics", "t-extract-panel-topics", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/t_extract_panel_topics"
@@ -47,5 +48,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`extraction` / 结构化信息解析 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/t_extract_panel_topics) · 开源协议：`MIT`

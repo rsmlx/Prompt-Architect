@@ -3,8 +3,9 @@ id: "video-fabric-create-video-chapters"
 title: "视频 · Create Video Chapters"
 original_title: "create_video_chapters"
 category: "video"
+subcategory: "视频分析与章节拆解"
 lang: "en"
-tags: ["视频与分镜脚本", "video", "Fabric", "create_video_chapters", "create-video-chapters", "English"]
+tags: ["视频与分镜脚本", "video", "视频分析与章节拆解", "Fabric", "create_video_chapters", "create-video-chapters", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_video_chapters"
@@ -91,5 +92,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 视频分析与章节拆解 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_video_chapters) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "coding-openai-delimiter-structured-json-extraction"
 title: "OpenAI 指南 · 分隔符与可控结构化输出 (JSON Schema)"
 original_title: "OpenAI Delimiter & Structured JSON Extraction"
 category: "coding"
+subcategory: "通用编程辅助"
 lang: "en"
-tags: ["编程开发", "coding", "官方指南", "Official", "OpenAI", "OpenAI Delimiter & Structured JSON Extraction", "English"]
+tags: ["编程开发与运维", "coding", "通用编程辅助", "官方指南", "Official", "OpenAI", "OpenAI Delimiter & Structured JSON Extraction", "English"]
 model: "通用"
 source: "OpenAI Prompt Engineering Guide"
 source_url: "https://platform.openai.com/docs/guides/prompt-engineering"
@@ -47,5 +48,5 @@ Rules:
 ## 使用说明
 
 - 关键变量/占位符：`{{json_schema}}`、`{{source_text}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 通用编程辅助 · 正文语言：`en`
 - 收录来源：[OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering) · 开源协议：`官方文档`

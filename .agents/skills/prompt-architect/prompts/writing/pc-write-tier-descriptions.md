@@ -3,8 +3,9 @@ id: "writing-pc-write-tier-descriptions"
 title: "写作 · Write Tier Descriptions"
 original_title: "Write Tier Descriptions"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "prompts.chat", "text", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：prompts.chat）：Write descriptions for three GitHub Sponsors tiers ($5, $25, $100) that offer increasing value and recognition to supporters.
+适用于「写作与文本改写」场景（来源：prompts.chat）：Write descriptions for three GitHub Sponsors tiers ($5, $25, $100) that offer increasing value and recognition to supporters.
 
 ## 提示词正文
 
@@ -28,5 +29,5 @@ Write descriptions for three GitHub Sponsors tiers ($5, $25, $100) that offer in
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

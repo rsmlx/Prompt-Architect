@@ -3,8 +3,9 @@ id: "data-analysis-excalidraw-diagram-generator-prompt"
 title: "Excalidraw 手绘图表生成器"
 original_title: "Excalidraw 手绘图表生成器"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "zh"
-tags: ["数据分析与可视化", "data-analysis", "best-prompts", "excalidraw-diagram-generator", "中文"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "best-prompts", "excalidraw-diagram-generator", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/excalidraw-diagram-generator-prompt.md"
@@ -185,5 +186,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{图表需求}}`、`{{内容信息}}`、`{{图类型}}`、`{{内容来源}}`、`{{核心要素}}`、`{{布局偏好}}`、`{{分组逻辑}}`、`{{颜色规则}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/excalidraw-diagram-generator-prompt.md) · 开源协议：`Apache-2.0`

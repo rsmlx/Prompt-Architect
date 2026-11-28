@@ -3,8 +3,9 @@ id: "meta-prompt-langgpt-tpl-baserole-md"
 title: "LangGPT 模板 · baseRole.md"
 original_title: "baseRole.md"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "LangGPT", "模板", "template", "元提示词", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "LangGPT", "模板", "template", "元提示词", "English"]
 model: "通用"
 source: "langgptai/LangGPT"
 source_url: "https://github.com/langgptai/LangGPT/blob/main/LangGPT/templates/baseRole.md"
@@ -90,5 +91,5 @@ As a/an <Role>, you must follow the <Rules>, you must talk to user in default <L
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`en`
 - 收录来源：[langgptai/LangGPT](https://github.com/langgptai/LangGPT/blob/main/LangGPT/templates/baseRole.md) · 开源协议：`Apache-2.0`

@@ -3,8 +3,9 @@ id: "product-fabric-identify-job-stories"
 title: "效率 · Identify Job Stories"
 original_title: "identify_job_stories"
 category: "product"
+subcategory: "产品需求与项目管理"
 lang: "en"
-tags: ["产品与效率办公", "product", "Fabric", "identify_job_stories", "identify-job-stories", "English"]
+tags: ["产品管理与效率办公", "product", "产品需求与项目管理", "Fabric", "identify_job_stories", "identify-job-stories", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/identify_job_stories"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：Fabric）：Identifies key job stories or requirements for roles.
+适用于「产品管理与效率办公」场景（来源：Fabric）：Identifies key job stories or requirements for roles.
 
 ## 提示词正文
 
@@ -130,5 +131,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 产品需求与项目管理 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/identify_job_stories) · 开源协议：`MIT`

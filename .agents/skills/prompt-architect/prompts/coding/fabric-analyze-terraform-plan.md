@@ -3,8 +3,9 @@ id: "coding-fabric-analyze-terraform-plan"
 title: "编程 · Analyze Terraform Plan"
 original_title: "analyze_terraform_plan"
 category: "coding"
+subcategory: "代码审查与安全"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "analyze_terraform_plan", "analyze-terraform-plan", "English"]
+tags: ["编程开发与运维", "coding", "代码审查与安全", "Fabric", "analyze_terraform_plan", "analyze-terraform-plan", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_terraform_plan"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Analyzes Terraform plan outputs to assess infrastructure changes, security risks, cost implications, and compliance considerations.
+适用于「编程开发与运维」场景（来源：Fabric）：Analyzes Terraform plan outputs to assess infrastructure changes, security risks, cost implications, and compliance considerations.
 
 ## 提示词正文
 
@@ -51,5 +52,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 代码审查与安全 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_terraform_plan) · 开源协议：`MIT`

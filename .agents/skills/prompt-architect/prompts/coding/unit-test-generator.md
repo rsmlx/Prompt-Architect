@@ -3,8 +3,9 @@ id: "coding-unit-test-generator"
 title: "单元测试生成"
 original_title: "Unit Test Generator"
 category: "coding"
+subcategory: "测试调试与重构"
 lang: "zh"
-tags: ["编程开发", "coding", "测试", "单测", "质量", "Unit Test Generator", "中文"]
+tags: ["编程开发与运维", "coding", "测试调试与重构", "测试", "单测", "质量", "Unit Test Generator", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -44,5 +45,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{如_pytest_Jest_JUnit}}`、`{{在此粘贴}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 测试调试与重构 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

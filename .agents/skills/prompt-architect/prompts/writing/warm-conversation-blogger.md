@@ -3,8 +3,9 @@ id: "writing-warm-conversation-blogger"
 title: "温暖陪伴博主"
 original_title: "温暖陪伴博主"
 category: "writing"
+subcategory: "公文与结构化文档"
 lang: "zh"
-tags: ["写作改写", "writing", "情感陪伴", "人设风格", "中文"]
+tags: ["写作与文本改写", "writing", "公文与结构化文档", "情感陪伴", "人设风格", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/warm-conversation-blogger.md"
@@ -321,5 +322,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 公文与结构化文档 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/warm-conversation-blogger.md) · 开源协议：`CC-BY-4.0`

@@ -3,8 +3,9 @@ id: "coding-fabric-ask-uncle-duke"
 title: "编程 · Ask Uncle Duke"
 original_title: "ask_uncle_duke"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "ask_uncle_duke", "ask-uncle-duke", "English"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "Fabric", "ask_uncle_duke", "ask-uncle-duke", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/ask_uncle_duke"
@@ -23,7 +24,7 @@ variables:
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Coordinates a team of AI agents to research and produce multiple software development solutions based on provided specifications, and conducts detailed code...
+适用于「编程开发与运维」场景（来源：Fabric）：Coordinates a team of AI agents to research and produce multiple software development solutions based on provided specifications, and conducts detailed code...
 
 ## 提示词正文
 
@@ -124,5 +125,5 @@ INPUT:
 ## 使用说明
 
 - 关键变量/占位符：`{{RESEARCH}}`、`{{CODE_REVIEW}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/ask_uncle_duke) · 开源协议：`MIT`

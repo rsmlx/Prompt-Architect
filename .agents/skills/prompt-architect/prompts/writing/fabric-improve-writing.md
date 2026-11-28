@@ -3,8 +3,9 @@ id: "writing-fabric-improve-writing"
 title: "优化写作 (Improve Writing)"
 original_title: "improve_writing"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "improve_writing", "improve-writing", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "Fabric", "improve_writing", "improve-writing", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/improve_writing"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Refines text by correcting grammar, enhancing style, improving clarity, and maintaining the original meaning. skills.
+适用于「写作与文本改写」场景（来源：Fabric）：Refines text by correcting grammar, enhancing style, improving clarity, and maintaining the original meaning. skills.
 
 ## 提示词正文
 
@@ -46,5 +47,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/improve_writing) · 开源协议：`MIT`

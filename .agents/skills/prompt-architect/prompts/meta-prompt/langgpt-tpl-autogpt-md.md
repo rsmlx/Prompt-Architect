@@ -3,8 +3,9 @@ id: "meta-prompt-langgpt-tpl-autogpt-md"
 title: "LangGPT 模板 · autoGPT.md"
 original_title: "autoGPT.md"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "LangGPT", "模板", "template", "元提示词", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "LangGPT", "模板", "template", "元提示词", "English"]
 model: "通用"
 source: "langgptai/LangGPT"
 source_url: "https://github.com/langgptai/LangGPT/blob/main/LangGPT/templates/autoGPT.md"
@@ -101,5 +102,5 @@ Response Format:
 ## 使用说明
 
 - 关键变量/占位符：`{{Role}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`en`
 - 收录来源：[langgptai/LangGPT](https://github.com/langgptai/LangGPT/blob/main/LangGPT/templates/autoGPT.md) · 开源协议：`Apache-2.0`

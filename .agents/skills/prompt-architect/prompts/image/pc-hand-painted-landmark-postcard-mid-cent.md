@@ -3,8 +3,9 @@ id: "image-pc-hand-painted-landmark-postcard-mid-cent"
 title: "生图 · Hand-Painted Landmark Postcard: Mid-Century Negative-Space Illustration (Wide Template)"
 original_title: "Hand-Painted Landmark Postcard: Mid-Century Negative-Space Illustration (Wide Template)"
 category: "image"
+subcategory: "概念场景与建筑空间"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "text", "English"]
+tags: ["图像与视觉设计", "image", "概念场景与建筑空间", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -29,7 +30,7 @@ variables:
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：A wide horizontal landscape hand-painted illustration of [LANDMARK NAME] in [CITY/COUNTRY] with strong emphasis on negative space and quiet composition.
+适用于「图像与视觉设计」场景（来源：prompts.chat）：A wide horizontal landscape hand-painted illustration of [LANDMARK NAME] in [CITY/COUNTRY] with strong emphasis on negative space and quiet composition.
 
 ## 提示词正文
 
@@ -62,5 +63,5 @@ No crowded composition, no full-bleed busy background, no photorealism, no gloss
 ## 使用说明
 
 - 关键变量/占位符：`{{LANDMARK_NAME}}`、`{{REGIONAL}}`、`{{CITY}}`、`{{DEFINING_CHARACTERISTICS}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 概念场景与建筑空间 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

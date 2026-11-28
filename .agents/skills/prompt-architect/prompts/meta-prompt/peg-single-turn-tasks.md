@@ -3,8 +3,9 @@ id: "meta-prompt-peg-single-turn-tasks"
 title: "提示工程范式 · Single-turn tasks"
 original_title: "Single-turn tasks"
 category: "meta-prompt"
+subcategory: "官方指南与经典范式"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "Prompt Engineering", "提示词工程", "Single-turn tasks", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "官方指南与经典范式", "Prompt Engineering", "提示词工程", "Single-turn tasks", "English"]
 model: "通用"
 source: "dair-ai/Prompt-Engineering-Guide"
 source_url: "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-chatgpt.md"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「元提示词与工程」场景（来源：Prompt-Engineering-Guide）：The chat format enables multi-turn conversations but it also supports single-turn tasks similar to what we used with `text-davinci-003`. This means we can us...
+适用于「元提示词与提示工程」场景（来源：Prompt-Engineering-Guide）：The chat format enables multi-turn conversations but it also supports single-turn tasks similar to what we used with `text-davinci-003`. This means we can us...
 
 ## 提示词正文
 
@@ -34,5 +35,5 @@ Answer:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 官方指南与经典范式 · 正文语言：`en`
 - 收录来源：[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-chatgpt.md) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "image-visual-brief"
 title: "结构化生图提示词模板"
 original_title: "结构化生图提示词模板"
 category: "image"
+subcategory: "摄影写实与人像"
 lang: "en"
-tags: ["图像与视觉生成", "image", "生图", "绘图", "视觉设计", "海报", "Midjourney", "photography", "English"]
+tags: ["图像与视觉设计", "image", "摄影写实与人像", "图像与视觉生成", "生图", "绘图", "视觉设计", "海报", "Midjourney", "photography"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -47,5 +48,5 @@ Aspect Ratio & Constraints: {{aspect_ratio}} (default 16:9); describe all elemen
 ## 使用说明
 
 - 关键变量/占位符：`{{subject}}`、`{{purpose}}`、`{{style}}`、`{{aspect_ratio}}`、`{{composition_notes}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 摄影写实与人像 · 正文语言：`en`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

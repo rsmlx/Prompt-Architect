@@ -3,8 +3,9 @@ id: "learning-memory-technique-coach"
 title: "世界记忆大师的记忆底层逻辑"
 original_title: "世界记忆大师的记忆底层逻辑"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "记忆术", "学习方法", "联想", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "记忆术", "学习方法", "联想", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/03-ai-learning/memory-technique-coach.md"
@@ -96,5 +97,5 @@ RTF框架，基于世界记忆大师三字诀"编故事"的极简个性化记忆
 ## 使用说明
 
 - 关键变量/占位符：`{{用户画像}}`、`{{超离奇记忆故事}}`、`{{关键记忆点}}`、`{{使用方法}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/03-ai-learning/memory-technique-coach.md) · 开源协议：`CC-BY-4.0`

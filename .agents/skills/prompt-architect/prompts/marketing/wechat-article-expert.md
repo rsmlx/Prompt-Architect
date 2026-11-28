@@ -3,8 +3,9 @@ id: "marketing-wechat-article-expert"
 title: "公众号写作专家"
 original_title: "公众号写作专家"
 category: "marketing"
+subcategory: "自媒体爆款与社媒运营"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "公众号", "长文写作", "中文"]
+tags: ["营销与内容运营", "marketing", "自媒体爆款与社媒运营", "公众号", "长文写作", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/wechat-article-expert.md"
@@ -558,5 +559,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{开头}}`、`{{第一部分_小标题}}`、`{{第二部分_小标题}}`、`{{第三部分_小标题}}`、`{{结尾}}`、`{{第一部分_婚姻_已经成了一场高门槛的消费}}`、`{{第二部分_结婚_可能让生活质量断崖式下跌}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 自媒体爆款与社媒运营 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/wechat-article-expert.md) · 开源协议：`CC-BY-4.0`

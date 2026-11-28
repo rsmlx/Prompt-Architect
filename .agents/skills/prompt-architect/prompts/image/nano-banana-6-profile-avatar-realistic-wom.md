@@ -3,8 +3,9 @@ id: "image-nano-banana-6-profile-avatar-realistic-wom"
 title: "生图 · Profile / Avatar - Realistic Woman Baseball Cap Prompt"
 original_title: "No. 6: Profile / Avatar - Realistic Woman Baseball Cap Prompt"
 category: "image"
+subcategory: "摄影写实与人像"
 lang: "en"
-tags: ["图像与视觉生成", "image", "生图", "Nano Banana Pro", "AI绘图", "视觉设计", "English"]
+tags: ["图像与视觉设计", "image", "摄影写实与人像", "生图", "Nano Banana Pro", "AI绘图", "视觉设计", "English"]
 model: "Nano Banana Pro / Gemini Image"
 source: "YouMind-OpenLab/awesome-nano-banana-pro-prompts"
 source_url: "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：Nano Banana Pro）：Profile / Avatar - Realistic Woman Baseball Cap Prompt
+适用于「图像与视觉设计」场景（来源：Nano Banana Pro）：Profile / Avatar - Realistic Woman Baseball Cap Prompt
 
 ## 提示词正文
 
@@ -31,5 +32,5 @@ Create a new image identical to the attached reference 100% realistic featuring 
 ## 使用说明
 
 - 关键变量/占位符：`{{logo}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 摄影写实与人像 · 正文语言：`en`
 - 收录来源：[YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) · 开源协议：`CC-BY-4.0`

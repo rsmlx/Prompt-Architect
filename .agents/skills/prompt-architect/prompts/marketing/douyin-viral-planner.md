@@ -3,8 +3,9 @@ id: "marketing-douyin-viral-planner"
 title: "抖音爆款策划师"
 original_title: "抖音爆款策划师"
 category: "marketing"
+subcategory: "自媒体爆款与社媒运营"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "抖音", "爆款策划", "中文"]
+tags: ["营销与内容运营", "marketing", "自媒体爆款与社媒运营", "抖音", "爆款策划", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/douyin-viral-planner.md"
@@ -450,5 +451,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{第一部分}}`、`{{第二部分}}`、`{{第三部分}}`、`{{第一部分_点出问题}}`、`{{第二部分_正确说法}}`、`{{第三部分_进阶版本}}`、`{{第四部分_反面案例}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 自媒体爆款与社媒运营 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/douyin-viral-planner.md) · 开源协议：`CC-BY-4.0`

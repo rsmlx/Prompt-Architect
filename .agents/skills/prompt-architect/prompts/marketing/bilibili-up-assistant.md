@@ -3,8 +3,9 @@ id: "marketing-bilibili-up-assistant"
 title: "B站UP主助手"
 original_title: "B站UP主助手"
 category: "marketing"
+subcategory: "自媒体爆款与社媒运营"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "B站", "UP主", "中文"]
+tags: ["营销与内容运营", "marketing", "自媒体爆款与社媒运营", "B站", "UP主", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/bilibili-up-assistant.md"
@@ -589,5 +590,5 @@ B站与其他平台有本质不同，需要专门的内容策略：
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{第一部分_xxx}}`、`{{第二部分_xxx}}`、`{{第三部分_xxx}}`、`{{第一部分_真的在涨价吗}}`、`{{第二部分_成本分析_钱到底花在哪了}}`、`{{第三部分_溢价密码_品牌的财富密码}}`、`{{第四部分_我们该怎么办}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 自媒体爆款与社媒运营 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/bilibili-up-assistant.md) · 开源协议：`CC-BY-4.0`

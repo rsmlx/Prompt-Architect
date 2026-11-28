@@ -3,8 +3,9 @@ id: "learning-fabric-create-conceptmap"
 title: "生成概念图 (Create Conceptmap)"
 original_title: "create_conceptmap"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "Fabric", "create_conceptmap", "create-conceptmap", "English"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "Fabric", "create_conceptmap", "create-conceptmap", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_conceptmap"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：Fabric）：Transforms unstructured text or markdown content into an interactive HTML concept map using Vis.js by extracting key concepts and their logical relationships.
+适用于「学习辅导与双语翻译」场景（来源：Fabric）：Transforms unstructured text or markdown content into an interactive HTML concept map using Vis.js by extracting key concepts and their logical relationships.
 
 ## 提示词正文
 
@@ -184,5 +185,5 @@ INPUT:
 ## 使用说明
 
 - 关键变量/占位符：`{{TEMA_DETECTADO_DO_ARQUIVO}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_conceptmap) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "learning-personalized-habit-formation-planner"
 title: "个性化习惯养成计划"
 original_title: "个性化习惯养成计划"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "习惯养成", "福格行为模型", "学习", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "习惯养成", "福格行为模型", "学习", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/03-ai-learning/personalized-habit-formation-planner.md"
@@ -318,5 +319,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/03-ai-learning/personalized-habit-formation-planner.md) · 开源协议：`CC-BY-4.0`

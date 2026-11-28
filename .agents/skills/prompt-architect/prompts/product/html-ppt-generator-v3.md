@@ -3,8 +3,9 @@ id: "product-html-ppt-generator-v3"
 title: "网页PPT生成器 V3.0"
 original_title: "网页PPT生成器 V3.0"
 category: "product"
+subcategory: "商业策划与沟通方案"
 lang: "zh-en"
-tags: ["产品与效率办公", "product", "PPT", "HTML", "图片素材"]
+tags: ["产品管理与效率办公", "product", "商业策划与沟通方案", "PPT", "HTML", "图片素材"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/02-ai-work/html-ppt-generator-v3.md"
@@ -918,5 +919,5 @@ AI 将自动完成：内容分析 → 图片清点与匹配 → 结构规划 →
 ## 使用说明
 
 - 关键变量/占位符：`{{PPT标题}}`、`{{主色}}`、`{{主色浅变体}}`、`{{主色深变体}}`、`{{点缀色}}`、`{{最后索引}}`、`{{页码}}`、`{{位置}}`
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 商业策划与沟通方案 · 正文语言：`zh-en`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/02-ai-work/html-ppt-generator-v3.md) · 开源协议：`CC-BY-4.0`

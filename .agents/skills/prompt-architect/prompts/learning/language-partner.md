@@ -3,8 +3,9 @@ id: "learning-language-partner"
 title: "语言学习陪练"
 original_title: "Language Partner"
 category: "learning"
+subcategory: "双语翻译与语言教练"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "外语", "口语", "英语", "Language Partner", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "双语翻译与语言教练", "外语", "口语", "英语", "Language Partner", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -44,5 +45,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写语言}}`、`{{填写水平}}`、`{{填写话题}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 双语翻译与语言教练 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

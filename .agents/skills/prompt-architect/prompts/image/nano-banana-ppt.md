@@ -3,8 +3,9 @@ id: "image-nano-banana-ppt"
 title: "Nano Banana PPT 场景提示词合集"
 original_title: "Nano Banana PPT 场景提示词合集"
 category: "image"
+subcategory: "3D 渲染与角色设定"
 lang: "zh-en"
-tags: ["图像与视觉生成", "image", "Nano Banana", "PPT", "图像提示词", "场景合集"]
+tags: ["图像与视觉设计", "image", "3D 渲染与角色设定", "Nano Banana", "PPT", "图像提示词", "场景合集"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/nano-banana-ppt.md"
@@ -100,5 +101,5 @@ Marketing campaign slide, Neo-Brutalism influence, vibrant colliding colors (ele
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 3D 渲染与角色设定 · 正文语言：`zh-en`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/nano-banana-ppt.md) · 开源协议：`CC-BY-4.0`

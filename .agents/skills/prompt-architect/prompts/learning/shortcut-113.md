@@ -3,8 +3,9 @@ id: "learning-shortcut-113"
 title: "语言识别器"
 original_title: "语言识别器"
 category: "learning"
+subcategory: "双语翻译与语言教练"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "语言学习", "language", "English"]
+tags: ["学习辅导与双语翻译", "learning", "双语翻译与语言教练", "语言学习", "language", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ I want you act as a language detector. I will type a sentence in any language an
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 双语翻译与语言教练 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

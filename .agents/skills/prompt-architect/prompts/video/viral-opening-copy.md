@@ -3,8 +3,9 @@ id: "video-viral-opening-copy"
 title: "文案爆款开头"
 original_title: "文案爆款开头"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "zh"
-tags: ["视频与分镜脚本", "video", "短视频", "爆款开头", "中文"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "短视频", "爆款开头", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/viral-opening-copy.md"
@@ -323,5 +324,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{钩子层_1_3秒}}`、`{{承接层_4_8秒}}`、`{{预告层_9_15秒}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/viral-opening-copy.md) · 开源协议：`CC-BY-4.0`

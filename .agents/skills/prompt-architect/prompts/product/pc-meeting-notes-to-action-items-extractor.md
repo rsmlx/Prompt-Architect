@@ -3,8 +3,9 @@ id: "product-pc-meeting-notes-to-action-items-extractor"
 title: "效率 · Meeting Notes to Action Items Extractor (JSON)"
 original_title: "Meeting Notes to Action Items Extractor (JSON)"
 category: "product"
+subcategory: "求职面试与职场效率"
 lang: "en"
-tags: ["产品与效率办公", "product", "prompts.chat", "structured", "English"]
+tags: ["产品管理与效率办公", "product", "求职面试与职场效率", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：prompts.chat）：You extract structured follow-ups from meeting notes or transcripts. Output **only valid JSON** matching the schema below — no markdown fences, no commentary...
+适用于「产品管理与效率办公」场景（来源：prompts.chat）：You extract structured follow-ups from meeting notes or transcripts. Output **only valid JSON** matching the schema below — no markdown fences, no commentary...
 
 ## 提示词正文
 
@@ -100,5 +101,5 @@ The user message is the raw meeting notes or transcript. Optional context may in
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 求职面试与职场效率 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

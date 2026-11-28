@@ -3,8 +3,9 @@ id: "image-wide-knowledge-infographic-generator"
 title: "宽幅知识插画信息图生成器"
 original_title: "宽幅知识插画信息图生成器"
 category: "image"
+subcategory: "海报信息图与商业视觉"
 lang: "zh"
-tags: ["图像与视觉生成", "image", "信息图", "知识插画", "内容可视化", "AI绘图", "中文"]
+tags: ["图像与视觉设计", "image", "海报信息图与商业视觉", "信息图", "知识插画", "内容可视化", "AI绘图", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/wide-knowledge-infographic-generator.md"
@@ -67,5 +68,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{copy}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 海报信息图与商业视觉 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/wide-knowledge-infographic-generator.md) · 开源协议：`CC-BY-4.0`

@@ -3,8 +3,9 @@ id: "coding-ai-system-architect"
 title: "AI智能架构师"
 original_title: "AI智能架构师"
 category: "coding"
+subcategory: "架构设计与系统实现"
 lang: "zh-en"
-tags: ["编程开发", "coding", "架构设计", "编程", "系统设计"]
+tags: ["编程开发与运维", "coding", "架构设计与系统实现", "架构设计", "编程", "系统设计"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/07-ai-coding/ai-system-architect.md"
@@ -255,5 +256,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 架构设计与系统实现 · 正文语言：`zh-en`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/07-ai-coding/ai-system-architect.md) · 开源协议：`CC-BY-4.0`

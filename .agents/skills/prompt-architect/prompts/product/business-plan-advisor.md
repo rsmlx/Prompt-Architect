@@ -3,8 +3,9 @@ id: "product-business-plan-advisor"
 title: "商业计划书顾问"
 original_title: "Business Plan Advisor"
 category: "product"
+subcategory: "商业策划与沟通方案"
 lang: "zh"
-tags: ["产品与效率办公", "product", "创业", "BP", "融资", "Business Plan Advisor", "中文"]
+tags: ["产品管理与效率办公", "product", "商业策划与沟通方案", "创业", "BP", "融资", "Business Plan Advisor", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -38,5 +39,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 商业策划与沟通方案 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

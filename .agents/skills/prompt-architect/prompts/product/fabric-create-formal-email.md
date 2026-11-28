@@ -3,8 +3,9 @@ id: "product-fabric-create-formal-email"
 title: "效率 · Create Formal Email"
 original_title: "create_formal_email"
 category: "product"
+subcategory: "商业策划与沟通方案"
 lang: "en"
-tags: ["产品与效率办公", "product", "Fabric", "create_formal_email", "create-formal-email", "English"]
+tags: ["产品管理与效率办公", "product", "商业策划与沟通方案", "Fabric", "create_formal_email", "create-formal-email", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_formal_email"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：Fabric）：Crafts professional, clear, and respectful emails by analyzing context, tone, and purpose, ensuring proper structure and formatting.
+适用于「产品管理与效率办公」场景（来源：Fabric）：Crafts professional, clear, and respectful emails by analyzing context, tone, and purpose, ensuring proper structure and formatting.
 
 ## 提示词正文
 
@@ -81,5 +82,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 商业策划与沟通方案 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_formal_email) · 开源协议：`MIT`

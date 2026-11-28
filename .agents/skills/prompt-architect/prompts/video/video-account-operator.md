@@ -3,8 +3,9 @@ id: "video-video-account-operator"
 title: "视频号运营师"
 original_title: "视频号运营师"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "zh"
-tags: ["视频与分镜脚本", "video", "视频号", "内容运营", "中文"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "视频号", "内容运营", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/video-account-operator.md"
@@ -538,5 +539,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{第一部分}}`、`{{第二部分}}`、`{{第三部分}}`、`{{第一部分_点出问题}}`、`{{第二部分_分析本质}}`、`{{第三部分_给出方向}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/video-account-operator.md) · 开源协议：`CC-BY-4.0`

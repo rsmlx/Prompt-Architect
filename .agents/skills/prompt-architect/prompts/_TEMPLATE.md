@@ -3,8 +3,9 @@ id: "<category>-<slug>"
 title: "<中文或双语提示词名称>"
 original_title: "<Original Title>"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "zh"
-tags: ["分类中文", "category", "关键词1", "english-tag"]
+tags: ["分类中文", "category", "二级子类", "关键词1", "english-tag"]
 model: "通用"
 source: "custom"
 source_url: ""
@@ -33,5 +34,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{input}}`
-- 正文语言：`zh`（或 `en` / `zh-en`；英文原版保留正文以确保遵循度，可按需由智能体改写为中文）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`zh`（英文原版保留正文以确保遵循度，可按需由智能体改写为中文）。
 - 收录来源：`custom` · 开源协议：`Apache-2.0`

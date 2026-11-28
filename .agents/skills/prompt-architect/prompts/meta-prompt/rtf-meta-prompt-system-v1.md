@@ -3,8 +3,9 @@ id: "meta-prompt-rtf-meta-prompt-system-v1"
 title: "智能元提示词设计与优化系统 V1.0"
 original_title: "智能元提示词设计与优化系统 V1.0"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "元提示词", "RTF", "提示词优化", "重点推荐", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "元提示词", "RTF", "提示词优化", "重点推荐", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/rtf-meta-prompt-system-v1.md"
@@ -548,5 +549,5 @@ Failure Handling：信息不足、冲突、工具失败与无法完成时的处�
 ## 使用说明
 
 - 关键变量/占位符：`{{系统定位}}`、`{{核心目标}}`、`{{输入路由}}`、`{{静默专业工作台}}`、`{{模式_A_从需求生成}}`、`{{模式_B_优化已有提示词}}`、`{{正式提示词的默认结构}}`、`{{元信息}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/rtf-meta-prompt-system-v1.md) · 开源协议：`CC-BY-4.0`

@@ -3,8 +3,9 @@ id: "thinking-fabric-audit-consent"
 title: "思维 · Audit Consent"
 original_title: "audit_consent"
 category: "thinking"
+subcategory: "批判性思维与论证检验"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Fabric", "audit_consent", "audit-consent", "English"]
+tags: ["深度思考与决策分析", "thinking", "批判性思维与论证检验", "Fabric", "audit_consent", "audit-consent", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/audit_consent"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Fabric）：Evaluates whether consent in interactions or agreements is genuine or manufactured by analyzing power asymmetries, information gaps, alternatives, and coerci...
+适用于「深度思考与决策分析」场景（来源：Fabric）：Evaluates whether consent in interactions or agreements is genuine or manufactured by analyzing power asymmetries, information gaps, alternatives, and coerci...
 
 ## 提示词正文
 
@@ -180,5 +181,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 批判性思维与论证检验 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/audit_consent) · 开源协议：`MIT`

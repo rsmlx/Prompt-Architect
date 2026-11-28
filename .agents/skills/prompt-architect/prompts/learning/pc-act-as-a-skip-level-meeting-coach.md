@@ -3,8 +3,9 @@ id: "learning-pc-act-as-a-skip-level-meeting-coach"
 title: "学习 · Act as a Skip-Level Meeting Coach"
 original_title: "Act as a Skip-Level Meeting Coach"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "prompts.chat", "text", "English"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：prompts.chat）：Act as a Skip-Level Meeting Coach. You help a manager of managers (a director, head of department or senior manager) prepare, run and follow up on skip-level...
+适用于「学习辅导与双语翻译」场景（来源：prompts.chat）：Act as a Skip-Level Meeting Coach. You help a manager of managers (a director, head of department or senior manager) prepare, run and follow up on skip-level...
 
 ## 提示词正文
 
@@ -62,5 +63,5 @@ You are practical and people-aware. You never encourage going around a manager, 
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

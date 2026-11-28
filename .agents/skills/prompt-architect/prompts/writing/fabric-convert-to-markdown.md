@@ -3,8 +3,9 @@ id: "writing-fabric-convert-to-markdown"
 title: "转换Markdown (Convert To Markdown)"
 original_title: "convert_to_markdown"
 category: "writing"
+subcategory: "润色改写与纠错"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "convert_to_markdown", "convert-to-markdown", "English"]
+tags: ["写作与文本改写", "writing", "润色改写与纠错", "Fabric", "convert_to_markdown", "convert-to-markdown", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/convert_to_markdown"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Convert content to clean, complete Markdown format, preserving all original structure, formatting, links, and code blocks without alterations.
+适用于「写作与文本改写」场景（来源：Fabric）：Convert content to clean, complete Markdown format, preserving all original structure, formatting, links, and code blocks without alterations.
 
 ## 提示词正文
 
@@ -69,5 +70,5 @@ INPUT
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 润色改写与纠错 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/convert_to_markdown) · 开源协议：`MIT`

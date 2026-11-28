@@ -3,8 +3,9 @@ id: "video-pc-some-silly-moves-hand-drawn-anime-phone"
 title: "视频 · Some Silly Moves: Hand-Drawn Anime Phone-Cam Comedy of Two Friends (30s Video)"
 original_title: "Some Silly Moves: Hand-Drawn Anime Phone-Cam Comedy of Two Friends (30s Video)"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "en"
-tags: ["视频与分镜脚本", "video", "prompts.chat", "text", "English"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -58,5 +59,5 @@ Style reference used for the character images (Midjourney blend): --sref 1448908
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

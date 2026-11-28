@@ -3,8 +3,9 @@ id: "coding-claude-code-discover-architecture-decision-recor"
 title: "Claude Code 工作流 · 代码库探索与架构决策 (Discover & ADR)"
 original_title: "Claude Code Discover & Architecture Decision Record"
 category: "coding"
+subcategory: "测试调试与重构"
 lang: "en"
-tags: ["编程开发", "coding", "官方指南", "Official", "Anthropic", "Claude Code Discover & Architecture Decision Record", "English"]
+tags: ["编程开发与运维", "coding", "测试调试与重构", "官方指南", "Official", "Anthropic", "Claude Code Discover & Architecture Decision Record", "English"]
 model: "通用"
 source: "Anthropic Claude Code Guide"
 source_url: "https://docs.anthropic.com/en/docs/claude-code/overview"
@@ -42,5 +43,5 @@ Do not modify source files until the design choice is confirmed.
 ## 使用说明
 
 - 关键变量/占位符：`{{repo_scope}}`、`{{feature_or_problem}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 测试调试与重构 · 正文语言：`en`
 - 收录来源：[Anthropic Claude Code Guide](https://docs.anthropic.com/en/docs/claude-code/overview) · 开源协议：`官方文档`

@@ -3,8 +3,9 @@ id: "writing-fabric-create-story-explanation"
 title: "写作 · Create Story Explanation"
 original_title: "create_story_explanation"
 category: "writing"
+subcategory: "故事诗歌与创意表达"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "create_story_explanation", "create-story-explanation", "English"]
+tags: ["写作与文本改写", "writing", "故事诗歌与创意表达", "Fabric", "create_story_explanation", "create-story-explanation", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_story_explanation"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Summarizes complex content in a clear, approachable story format that makes the concepts easy to understand.
+适用于「写作与文本改写」场景（来源：Fabric）：Summarizes complex content in a clear, approachable story format that makes the concepts easy to understand.
 
 ## 提示词正文
 
@@ -101,5 +102,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 故事诗歌与创意表达 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_story_explanation) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "thinking-fabric-detect-silent-victims"
 title: "思维 · Detect Silent Victims"
 original_title: "detect_silent_victims"
 category: "thinking"
+subcategory: "战略规划与深度决策"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Fabric", "detect_silent_victims", "detect-silent-victims", "English"]
+tags: ["深度思考与决策分析", "thinking", "战略规划与深度决策", "Fabric", "detect_silent_victims", "detect-silent-victims", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/detect_silent_victims"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Fabric）：Analyzes actions, policies, or systems to identify parties harmed but unable to speak up — future generations, voiceless groups, unaware individuals, diffuse...
+适用于「深度思考与决策分析」场景（来源：Fabric）：Analyzes actions, policies, or systems to identify parties harmed but unable to speak up — future generations, voiceless groups, unaware individuals, diffuse...
 
 ## 提示词正文
 
@@ -203,5 +204,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 战略规划与深度决策 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/detect_silent_victims) · 开源协议：`MIT`

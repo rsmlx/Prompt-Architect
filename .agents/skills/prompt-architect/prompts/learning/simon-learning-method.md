@@ -3,8 +3,9 @@ id: "learning-simon-learning-method"
 title: "西蒙学习法：任务拆小，逐步完成"
 original_title: "西蒙学习法：任务拆小，逐步完成"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "学习方法", "学习Agent", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "学习方法", "学习Agent", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/03-ai-learning/learning-methods/simon-learning-method.md"
@@ -42,5 +43,5 @@ Format
 ## 使用说明
 
 - 关键变量/占位符：`{{学习目标}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/03-ai-learning/learning-methods/simon-learning-method.md) · 开源协议：`CC-BY-4.0`

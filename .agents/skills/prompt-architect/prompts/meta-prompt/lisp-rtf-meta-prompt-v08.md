@@ -3,8 +3,9 @@ id: "meta-prompt-lisp-rtf-meta-prompt-v08"
 title: "LISP结构化元提示词系统 V0.8"
 original_title: "LISP结构化元提示词系统 V0.8"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "zh-en"
-tags: ["元提示词与工程", "meta-prompt", "元提示词", "LISP", "RTF"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "元提示词", "LISP", "RTF"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/lisp-rtf-meta-prompt-v08.md"
@@ -393,5 +394,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{Role_超越角色定义}}`、`{{Task_突破式任务系统}}`、`{{Format_超越格式规范}}`
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`zh-en`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/lisp-rtf-meta-prompt-v08.md) · 开源协议：`CC-BY-4.0`

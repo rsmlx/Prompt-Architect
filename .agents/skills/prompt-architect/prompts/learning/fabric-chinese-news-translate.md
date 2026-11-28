@@ -3,8 +3,9 @@ id: "learning-fabric-chinese-news-translate"
 title: "学习 · Chinese News Translate"
 original_title: "chinese_news_translate"
 category: "learning"
+subcategory: "双语翻译与语言教练"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "Fabric", "chinese_news_translate", "chinese-news-translate", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "双语翻译与语言教练", "Fabric", "chinese_news_translate", "chinese-news-translate", "中文"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/chinese_news_translate"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：Fabric）：Translates English news articles into fluent Chinese news style, keeping original names on first mention and adding brief notes for context. Output is in Chi...
+适用于「学习辅导与双语翻译」场景（来源：Fabric）：Translates English news articles into fluent Chinese news style, keeping original names on first mention and adding brief notes for context. Output is in Chi...
 
 ## 提示词正文
 
@@ -55,5 +56,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 双语翻译与语言教练 · 正文语言：`zh`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/chinese_news_translate) · 开源协议：`MIT`

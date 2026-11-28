@@ -3,8 +3,9 @@ id: "meta-prompt-fabric-create-pattern"
 title: "生成模式 (Create Pattern)"
 original_title: "create_pattern"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "Fabric", "create_pattern", "create-pattern", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "Fabric", "create_pattern", "create-pattern", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_pattern"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「元提示词与工程」场景（来源：Fabric）：Extracts, organizes, and formats LLM/AI prompts into structured sections, detailing the AI's role, instructions, output format, and any provided examples for...
+适用于「元提示词与提示工程」场景（来源：Fabric）：Extracts, organizes, and formats LLM/AI prompts into structured sections, detailing the AI's role, instructions, output format, and any provided examples for...
 
 ## 提示词正文
 
@@ -70,5 +71,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_pattern) · 开源协议：`MIT`

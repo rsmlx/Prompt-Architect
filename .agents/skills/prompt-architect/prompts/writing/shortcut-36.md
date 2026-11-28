@@ -3,8 +3,9 @@ id: "writing-shortcut-36"
 title: "随机回复：醉鬼"
 original_title: "随机回复：醉鬼"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "文本处理", "text", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "文本处理", "text", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ I want you to act as a drunk person. You will only answer like a very drunk pers
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

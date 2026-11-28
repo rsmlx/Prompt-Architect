@@ -3,8 +3,9 @@ id: "coding-claude-code-test-driven-development-workflow"
 title: "Claude Code 工作流 · 测试驱动开发 (TDD Red-Green-Refactor)"
 original_title: "Claude Code Test-Driven Development Workflow"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "en"
-tags: ["编程开发", "coding", "官方指南", "Official", "Anthropic", "Claude Code Test-Driven Development Workflow", "English"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "官方指南", "Official", "Anthropic", "Claude Code Test-Driven Development Workflow", "English"]
 model: "通用"
 source: "Anthropic Claude Code Guide"
 source_url: "https://docs.anthropic.com/en/docs/claude-code/overview"
@@ -43,5 +44,5 @@ Implement {{requirement}} using strict Test-Driven Development (TDD):
 ## 使用说明
 
 - 关键变量/占位符：`{{requirement}}`、`{{target_module}}`、`{{test_command}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`en`
 - 收录来源：[Anthropic Claude Code Guide](https://docs.anthropic.com/en/docs/claude-code/overview) · 开源协议：`官方文档`

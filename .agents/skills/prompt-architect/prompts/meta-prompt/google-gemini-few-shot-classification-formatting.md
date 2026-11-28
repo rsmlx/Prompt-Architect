@@ -3,8 +3,9 @@ id: "meta-prompt-google-gemini-few-shot-classification-formatting"
 title: "Google Gemini 指南 · Few-Shot 少样本风格与格式对齐"
 original_title: "Google Gemini Few-Shot Classification & Formatting"
 category: "meta-prompt"
+subcategory: "官方指南与经典范式"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "官方指南", "Official", "Google", "Google Gemini Few-Shot Classification & Formatting", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "官方指南与经典范式", "官方指南", "Official", "Google", "Google Gemini Few-Shot Classification & Formatting", "English"]
 model: "通用"
 source: "Google Gemini Prompting Guide"
 source_url: "https://ai.google.dev/gemini-api/docs/prompting-strategies"
@@ -66,5 +67,5 @@ Label:
 ## 使用说明
 
 - 关键变量/占位符：`{{allowed_labels}}`、`{{example_input_1}}`、`{{example_label_1}}`、`{{example_reason_1}}`、`{{example_input_2}}`、`{{example_label_2}}`、`{{example_reason_2}}`、`{{user_input}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 官方指南与经典范式 · 正文语言：`en`
 - 收录来源：[Google Gemini Prompting Guide](https://ai.google.dev/gemini-api/docs/prompting-strategies) · 开源协议：`官方文档`

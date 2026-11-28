@@ -3,8 +3,9 @@ id: "coding-fabric-create-coding-feature"
 title: "编程 · Create Coding Feature"
 original_title: "create_coding_feature"
 category: "coding"
+subcategory: "DevOps 与终端运维"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "create_coding_feature", "create-coding-feature", "English"]
+tags: ["编程开发与运维", "coding", "DevOps 与终端运维", "Fabric", "create_coding_feature", "create-coding-feature", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_coding_feature"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Generates secure and composable code features using modern technology and best practices from project specifications.
+适用于「编程开发与运维」场景（来源：Fabric）：Generates secure and composable code features using modern technology and best practices from project specifications.
 
 ## 提示词正文
 
@@ -144,5 +145,5 @@ __CREATE_CODING_FEATURE_FILE_CHANGES__
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / DevOps 与终端运维 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_coding_feature) · 开源协议：`MIT`

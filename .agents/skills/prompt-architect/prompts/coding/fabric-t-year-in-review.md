@@ -3,8 +3,9 @@ id: "coding-fabric-t-year-in-review"
 title: "编程 · T Year In Review"
 original_title: "t_year_in_review"
 category: "coding"
+subcategory: "代码审查与安全"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "t_year_in_review", "t-year-in-review", "English"]
+tags: ["编程开发与运维", "coding", "代码审查与安全", "Fabric", "t_year_in_review", "t-year-in-review", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/t_year_in_review"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Analyze a TELOS file to create insights about a person or entity, then summarize accomplishments and visualizations in bullet points.
+适用于「编程开发与运维」场景（来源：Fabric）：Analyze a TELOS file to create insights about a person or entity, then summarize accomplishments and visualizations in bullet points.
 
 ## 提示词正文
 
@@ -47,5 +48,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 代码审查与安全 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/t_year_in_review) · 开源协议：`MIT`

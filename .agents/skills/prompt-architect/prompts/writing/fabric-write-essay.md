@@ -3,8 +3,9 @@ id: "writing-fabric-write-essay"
 title: "编写短文 (Write Essay)"
 original_title: "write_essay"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "write_essay", "write-essay", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "Fabric", "write_essay", "write-essay", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_essay"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Writes essays in the style of a specified author, embodying their unique voice, vocabulary, and approach. Uses `author_name` variable.
+适用于「写作与文本改写」场景（来源：Fabric）：Writes essays in the style of a specified author, embodying their unique voice, vocabulary, and approach. Uses `author_name` variable.
 
 ## 提示词正文
 
@@ -63,5 +64,5 @@ INPUT:
 ## 使用说明
 
 - 关键变量/占位符：`{{author_name}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_essay) · 开源协议：`MIT`

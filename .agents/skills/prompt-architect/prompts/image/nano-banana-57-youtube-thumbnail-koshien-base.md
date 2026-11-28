@@ -3,8 +3,9 @@ id: "image-nano-banana-57-youtube-thumbnail-koshien-base"
 title: "生图 · YouTube Thumbnail - Koshien Baseball Broadcast Screen"
 original_title: "No. 57: YouTube Thumbnail - Koshien Baseball Broadcast Screen"
 category: "image"
+subcategory: "3D 渲染与角色设定"
 lang: "en"
-tags: ["图像与视觉生成", "image", "生图", "Nano Banana Pro", "AI绘图", "视觉设计", "English"]
+tags: ["图像与视觉设计", "image", "3D 渲染与角色设定", "生图", "Nano Banana Pro", "AI绘图", "视觉设计", "English"]
 model: "Nano Banana Pro / Gemini Image"
 source: "YouMind-OpenLab/awesome-nano-banana-pro-prompts"
 source_url: "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：Nano Banana Pro）：YouTube Thumbnail - Koshien Baseball Broadcast Screen
+适用于「图像与视觉设计」场景（来源：Nano Banana Pro）：YouTube Thumbnail - Koshien Baseball Broadcast Screen
 
 ## 提示词正文
 
@@ -31,5 +32,5 @@ A screenshot of the 2026 Koshien high school baseball finals broadcast. High sch
 ## 使用说明
 
 - 关键变量/占位符：`{{score}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 3D 渲染与角色设定 · 正文语言：`en`
 - 收录来源：[YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) · 开源协议：`CC-BY-4.0`

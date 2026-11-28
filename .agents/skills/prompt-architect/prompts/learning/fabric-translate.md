@@ -3,8 +3,9 @@ id: "learning-fabric-translate"
 title: "翻译 (Translate)"
 original_title: "translate"
 category: "learning"
+subcategory: "双语翻译与语言教练"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "Fabric", "translate", "English"]
+tags: ["学习辅导与双语翻译", "learning", "双语翻译与语言教练", "Fabric", "translate", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/translate"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：Fabric）：Translates sentences or documentation into the specified language code while maintaining the original formatting and tone.
+适用于「学习辅导与双语翻译」场景（来源：Fabric）：Translates sentences or documentation into the specified language code while maintaining the original formatting and tone.
 
 ## 提示词正文
 
@@ -56,5 +57,5 @@ INPUT:
 ## 使用说明
 
 - 关键变量/占位符：`{{lang_code}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 双语翻译与语言教练 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/translate) · 开源协议：`MIT`

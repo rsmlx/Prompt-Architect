@@ -3,8 +3,9 @@ id: "research-pc-advanced-account-research"
 title: "研究 · Advanced Account Research"
 original_title: "Advanced Account Research"
 category: "research"
+subcategory: "行业分析与规划研究"
 lang: "en"
-tags: ["调研与学术研究", "research", "prompts.chat", "structured", "English"]
+tags: ["调研与学术研究", "research", "行业分析与规划研究", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -522,5 +523,5 @@ Adjust the template as needed for non-profits, government entities, or unusual o
 ## 使用说明
 
 - 关键变量/占位符：`{{URL}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 行业分析与规划研究 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

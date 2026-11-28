@@ -3,8 +3,9 @@ id: "coding-frontend-design-prompt"
 title: "前端界面设计生成"
 original_title: "前端界面设计生成"
 category: "coding"
+subcategory: "前端与界面开发"
 lang: "zh"
-tags: ["编程开发", "coding", "best-prompts", "frontend-design", "中文"]
+tags: ["编程开发与运维", "coding", "前端与界面开发", "best-prompts", "frontend-design", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/frontend-design-prompt.md"
@@ -95,5 +96,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{需求描述}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 前端与界面开发 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/frontend-design-prompt.md) · 开源协议：`Apache-2.0`

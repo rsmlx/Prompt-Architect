@@ -3,8 +3,9 @@ id: "writing-fabric-fix-typos"
 title: "写作 · Fix Typos"
 original_title: "fix_typos"
 category: "writing"
+subcategory: "润色改写与纠错"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "fix_typos", "fix-typos", "English"]
+tags: ["写作与文本改写", "writing", "润色改写与纠错", "Fabric", "fix_typos", "fix-typos", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/fix_typos"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Proofreads and corrects typos, spelling, grammar, and punctuation errors in text.
+适用于「写作与文本改写」场景（来源：Fabric）：Proofreads and corrects typos, spelling, grammar, and punctuation errors in text.
 
 ## 提示词正文
 
@@ -52,5 +53,5 @@ Take a step back and think step-by-step about how to achieve the best possible r
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 润色改写与纠错 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/fix_typos) · 开源协议：`MIT`

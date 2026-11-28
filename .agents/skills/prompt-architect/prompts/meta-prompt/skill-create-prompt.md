@@ -3,8 +3,9 @@ id: "meta-prompt-skill-create-prompt"
 title: "Skill 创建指南"
 original_title: "Skill 创建指南"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "best-prompts", "skill-create", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "best-prompts", "skill-create", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/skill-create-prompt.md"
@@ -106,5 +107,5 @@ description: 这个 Skill 做什么、什么时候用（含触发关键词）
 ## 使用说明
 
 - 关键变量/占位符：`{{需求描述}}`、`{{Skill_需求}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/skill-create-prompt.md) · 开源协议：`Apache-2.0`

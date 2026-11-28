@@ -3,8 +3,9 @@ id: "video-pc-6-panel-storyboard-mastery"
 title: "视频 · 6-Panel Storyboard Mastery"
 original_title: "6-Panel Storyboard Mastery"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "en"
-tags: ["视频与分镜脚本", "video", "prompts.chat", "structured", "English"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -43,5 +44,5 @@ This ensures the storyboard is well-directed and not random, maintaining focus a
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

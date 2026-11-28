@@ -3,8 +3,9 @@ id: "learning-book-notes-distiller"
 title: "读书笔记提炼"
 original_title: "Book Notes Distiller"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "zh"
-tags: ["学习辅导与翻译", "learning", "读书", "笔记", "知识管理", "Book Notes Distiller", "中文"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "读书", "笔记", "知识管理", "Book Notes Distiller", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -39,5 +40,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

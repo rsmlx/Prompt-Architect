@@ -3,8 +3,9 @@ id: "coding-code-review"
 title: "代码审查（按风险分级）"
 original_title: "代码审查（按风险分级）"
 category: "coding"
+subcategory: "代码审查与安全"
 lang: "zh"
-tags: ["编程开发", "coding", "代码审查", "code review", "PR", "bug", "安全", "架构", "中文"]
+tags: ["编程开发与运维", "coding", "代码审查与安全", "编程开发", "代码审查", "code review", "PR", "bug", "安全", "架构"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -41,5 +42,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{scope}}`、`{{focus}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 代码审查与安全 · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

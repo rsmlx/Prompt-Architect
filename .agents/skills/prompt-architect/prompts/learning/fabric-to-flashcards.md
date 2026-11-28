@@ -3,8 +3,9 @@ id: "learning-fabric-to-flashcards"
 title: "学习 · To Flashcards"
 original_title: "to_flashcards"
 category: "learning"
+subcategory: "教学设计与知识测评"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "Fabric", "to_flashcards", "to-flashcards", "English"]
+tags: ["学习辅导与双语翻译", "learning", "教学设计与知识测评", "Fabric", "to_flashcards", "to-flashcards", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/to_flashcards"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：Fabric）：Create Anki flashcards from a given text, focusing on concise, optimized questions and answers without external context.
+适用于「学习辅导与双语翻译」场景（来源：Fabric）：Create Anki flashcards from a given text, focusing on concise, optimized questions and answers without external context.
 
 ## 提示词正文
 
@@ -84,5 +85,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 教学设计与知识测评 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/to_flashcards) · 开源协议：`MIT`

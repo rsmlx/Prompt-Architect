@@ -3,8 +3,9 @@ id: "marketing-viral-remix-deconstruction-rewriter"
 title: "爆款仿写拆解与重构专家"
 original_title: "爆款仿写拆解与重构专家"
 category: "marketing"
+subcategory: "自媒体爆款与社媒运营"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "爆款拆解", "内容重构", "中文"]
+tags: ["营销与内容运营", "marketing", "自媒体爆款与社媒运营", "爆款拆解", "内容重构", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/viral-remix-deconstruction-rewriter.md"
@@ -191,5 +192,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{模式A_同题材结构复刻}}`、`{{模式B_策略驱动创作}}`、`{{模式C_钩子迁移新主题}}`、`{{开场_0_5秒}}`、`{{承接_5_15秒}}`、`{{干货_翻转_15_45秒}}`、`{{结尾_45_60秒}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 自媒体爆款与社媒运营 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/viral-remix-deconstruction-rewriter.md) · 开源协议：`CC-BY-4.0`

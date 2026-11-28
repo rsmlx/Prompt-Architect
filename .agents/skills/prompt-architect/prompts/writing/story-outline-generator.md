@@ -3,8 +3,9 @@ id: "writing-story-outline-generator"
 title: "故事大纲生成器"
 original_title: "Story Outline Generator"
 category: "writing"
+subcategory: "故事诗歌与创意表达"
 lang: "zh"
-tags: ["写作改写", "writing", "小说", "编剧", "故事", "Story Outline Generator", "中文"]
+tags: ["写作与文本改写", "writing", "故事诗歌与创意表达", "小说", "编剧", "故事", "Story Outline Generator", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -38,5 +39,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写创意}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 故事诗歌与创意表达 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

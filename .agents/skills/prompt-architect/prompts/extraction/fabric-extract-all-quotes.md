@@ -3,8 +3,9 @@ id: "extraction-fabric-extract-all-quotes"
 title: "提取 · Extract All Quotes"
 original_title: "extract_all_quotes"
 category: "extraction"
+subcategory: "结构化信息解析"
 lang: "en"
-tags: ["信息提取与总结", "extraction", "Fabric", "extract_all_quotes", "extract-all-quotes", "English"]
+tags: ["信息提取与总结", "extraction", "结构化信息解析", "Fabric", "extract_all_quotes", "extract-all-quotes", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/extract_all_quotes"
@@ -96,5 +97,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`extraction` / 结构化信息解析 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/extract_all_quotes) · 开源协议：`MIT`

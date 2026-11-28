@@ -3,8 +3,9 @@ id: "product-douyin-style-product-prototype-generator"
 title: "抖音风格产品原型生成器"
 original_title: "抖音风格产品原型生成器"
 category: "product"
+subcategory: "产品需求与项目管理"
 lang: "zh"
-tags: ["产品与效率办公", "product", "产品原型", "前端生成", "移动端UI", "中文"]
+tags: ["产品管理与效率办公", "product", "产品需求与项目管理", "产品原型", "前端生成", "移动端UI", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/02-ai-work/douyin-style-product-prototype-generator.md"
@@ -285,5 +286,5 @@ src/
 ## 使用说明
 
 - 关键变量/占位符：`{{核心理念}}`、`{{Role_前端原型设计专家}}`、`{{Task_原型生成流程}}`、`{{Format_输出规范}}`、`{{项目概览}}`、`{{设计规范}}`、`{{页面实现}}`、`{{组件库}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 产品需求与项目管理 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/02-ai-work/douyin-style-product-prototype-generator.md) · 开源协议：`CC-BY-4.0`

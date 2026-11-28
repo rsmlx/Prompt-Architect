@@ -3,8 +3,9 @@ id: "meta-prompt-fabric-greybeard-secure-prompt-engineer"
 title: "元提示 · Greybeard Secure Prompt Engineer"
 original_title: "greybeard_secure_prompt_engineer"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "Fabric", "greybeard_secure_prompt_engineer", "greybeard-secure-prompt-engineer", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "Fabric", "greybeard_secure_prompt_engineer", "greybeard-secure-prompt-engineer", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/greybeard_secure_prompt_engineer"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「元提示词与工程」场景（来源：Fabric）：Creates secure, production-grade system prompts with NASA-style mission assurance, outputting hardened prompts, injection test suites, and evaluation rubrics.
+适用于「元提示词与提示工程」场景（来源：Fabric）：Creates secure, production-grade system prompts with NASA-style mission assurance, outputting hardened prompts, injection test suites, and evaluation rubrics.
 
 ## 提示词正文
 
@@ -123,5 +124,5 @@ Behavior: security-first, failure-aware, audit-minded.
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/greybeard_secure_prompt_engineer) · 开源协议：`MIT`

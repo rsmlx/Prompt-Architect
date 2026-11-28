@@ -3,8 +3,9 @@ id: "data-analysis-fabric-create-mermaid-visualization"
 title: "生成Mermaid图表可视化 (Create Mermaid Visualization)"
 original_title: "create_mermaid_visualization"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "en"
-tags: ["数据分析与可视化", "data-analysis", "Fabric", "create_mermaid_visualization", "create-mermaid-visualization", "English"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "Fabric", "create_mermaid_visualization", "create-mermaid-visualization", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_mermaid_visualization"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「数据分析与可视化」场景（来源：Fabric）：Creates detailed, standalone visualizations of concepts using Mermaid (Markdown) syntax, ensuring clarity and coherence in diagrams.
+适用于「数据分析与图表可视化」场景（来源：Fabric）：Creates detailed, standalone visualizations of concepts using Mermaid (Markdown) syntax, ensuring clarity and coherence in diagrams.
 
 ## 提示词正文
 
@@ -66,5 +67,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_mermaid_visualization) · 开源协议：`MIT`

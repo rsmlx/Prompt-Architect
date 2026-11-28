@@ -3,8 +3,9 @@ id: "data-analysis-fabric-create-investigation-visualization-mermai"
 title: "数据 · Create Investigation Visualization Mermaid"
 original_title: "create_investigation_visualization_mermaid"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "en"
-tags: ["数据分析与可视化", "data-analysis", "Fabric", "create_investigation_visualization_mermaid", "create-investigation-visualization-mermaid", "English"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "Fabric", "create_investigation_visualization_mermaid", "create-investigation-visualization-mermaid", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_investigation_visualization_mermaid"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「数据分析与可视化」场景（来源：Fabric）：Creates detailed Mermaid flowchart visualizations of investigation data, showing people, organizations, systems, events, and evidence with labeled relationsh...
+适用于「数据分析与图表可视化」场景（来源：Fabric）：Creates detailed Mermaid flowchart visualizations of investigation data, showing people, organizations, systems, events, and evidence with labeled relationsh...
 
 ## 提示词正文
 
@@ -88,5 +89,5 @@ INPUT:
 ## 使用说明
 
 - 关键变量/占位符：`{{Name}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_investigation_visualization_mermaid) · 开源协议：`MIT`

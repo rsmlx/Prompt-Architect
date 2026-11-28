@@ -3,8 +3,9 @@ id: "video-seven-second-account-launch-copy"
 title: "7秒起号文案"
 original_title: "7秒起号文案"
 category: "video"
+subcategory: "分镜脚本与商业短片"
 lang: "zh"
-tags: ["视频与分镜脚本", "video", "短视频", "起号文案", "中文"]
+tags: ["视频与分镜脚本", "video", "分镜脚本与商业短片", "短视频", "起号文案", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/seven-second-account-launch-copy.md"
@@ -285,5 +286,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`、`{{适合的账号阶段}}`、`{{预期效果}}`、`{{文案1_揭秘型}}`、`{{文案2_争议型}}`、`{{文案3_数字冲击型}}`、`{{文案4_身份对立型}}`、`{{文案5_紧迫警告型}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 分镜脚本与商业短片 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/seven-second-account-launch-copy.md) · 开源协议：`CC-BY-4.0`

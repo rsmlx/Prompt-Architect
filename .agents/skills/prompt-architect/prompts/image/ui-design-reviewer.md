@@ -3,8 +3,9 @@ id: "image-ui-design-reviewer"
 title: "UI 设计评审"
 original_title: "UI Design Reviewer"
 category: "image"
+subcategory: "插画版画与艺术风格"
 lang: "zh"
-tags: ["图像与视觉生成", "image", "UI", "设计", "评审", "UI Design Reviewer", "中文"]
+tags: ["图像与视觉设计", "image", "插画版画与艺术风格", "UI", "设计", "评审", "UI Design Reviewer", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -38,5 +39,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写或上传截图}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 插画版画与艺术风格 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

@@ -3,8 +3,9 @@ id: "meta-prompt-image-reverse-engineering"
 title: "图片反编译：RTF通用提示词"
 original_title: "图片反编译：RTF通用提示词"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "图片反编译", "RTF", "设计还原", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "图片反编译", "RTF", "设计还原", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/image-reverse-engineering.md"
@@ -202,5 +203,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/image-reverse-engineering.md) · 开源协议：`CC-BY-4.0`

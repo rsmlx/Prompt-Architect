@@ -3,8 +3,9 @@ id: "meta-prompt-anthropic-xml-structured-task-thinking-pattern"
 title: "Anthropic 官方模板 · XML 结构化任务与思考标签"
 original_title: "Anthropic XML-Structured Task & Thinking Pattern"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "官方指南", "Official", "Anthropic", "Anthropic XML-Structured Task & Thinking Pattern", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "官方指南", "Official", "Anthropic", "Anthropic XML-Structured Task & Thinking Pattern", "English"]
 model: "通用"
 source: "Anthropic Prompting Guide"
 source_url: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/use-xml-tags"
@@ -67,5 +68,5 @@ Return the verified final answer inside <answer> tags using {{output_format}}.
 ## 使用说明
 
 - 关键变量/占位符：`{{domain_role}}`、`{{background_context}}`、`{{constraints}}`、`{{user_input}}`、`{{output_format}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`en`
 - 收录来源：[Anthropic Prompting Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/use-xml-tags) · 开源协议：`官方文档`

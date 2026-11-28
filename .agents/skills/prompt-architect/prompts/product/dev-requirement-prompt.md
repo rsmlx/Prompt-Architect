@@ -3,8 +3,9 @@ id: "product-dev-requirement-prompt"
 title: "需求理解与分析"
 original_title: "需求理解与分析"
 category: "product"
+subcategory: "产品需求与项目管理"
 lang: "zh"
-tags: ["产品与效率办公", "product", "best-prompts", "dev-requirement", "中文"]
+tags: ["产品管理与效率办公", "product", "产品需求与项目管理", "best-prompts", "dev-requirement", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/dev-requirement-prompt.md"
@@ -67,5 +68,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{需求描述}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 产品需求与项目管理 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/dev-requirement-prompt.md) · 开源协议：`Apache-2.0`

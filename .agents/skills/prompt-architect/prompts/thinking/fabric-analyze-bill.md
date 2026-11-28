@@ -3,8 +3,9 @@ id: "thinking-fabric-analyze-bill"
 title: "分析法案 (Analyze Bill)"
 original_title: "analyze_bill"
 category: "thinking"
+subcategory: "战略规划与深度决策"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Fabric", "analyze_bill", "analyze-bill", "English"]
+tags: ["深度思考与决策分析", "thinking", "战略规划与深度决策", "Fabric", "analyze_bill", "analyze-bill", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_bill"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Fabric）：Analyzes legislation to identify overt and covert goals, examining bills for hidden agendas and true intentions.
+适用于「深度思考与决策分析」场景（来源：Fabric）：Analyzes legislation to identify overt and covert goals, examining bills for hidden agendas and true intentions.
 
 ## 提示词正文
 
@@ -51,5 +52,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 战略规划与深度决策 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_bill) · 开源协议：`MIT`

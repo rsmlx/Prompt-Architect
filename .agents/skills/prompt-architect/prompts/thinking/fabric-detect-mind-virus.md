@@ -3,8 +3,9 @@ id: "thinking-fabric-detect-mind-virus"
 title: "思维 · Detect Mind Virus"
 original_title: "detect_mind_virus"
 category: "thinking"
+subcategory: "战略规划与深度决策"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Fabric", "detect_mind_virus", "detect-mind-virus", "English"]
+tags: ["深度思考与决策分析", "thinking", "战略规划与深度决策", "Fabric", "detect_mind_virus", "detect-mind-virus", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/detect_mind_virus"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Fabric）：Detects "mind viruses" — ideas or belief systems that spread by exploiting cognitive shortcuts (fear, guilt, identity) while resisting correction through log...
+适用于「深度思考与决策分析」场景（来源：Fabric）：Detects "mind viruses" — ideas or belief systems that spread by exploiting cognitive shortcuts (fear, guilt, identity) while resisting correction through log...
 
 ## 提示词正文
 
@@ -188,5 +189,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 战略规划与深度决策 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/detect_mind_virus) · 开源协议：`MIT`

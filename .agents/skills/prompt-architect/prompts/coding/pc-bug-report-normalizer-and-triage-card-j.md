@@ -3,8 +3,9 @@ id: "coding-pc-bug-report-normalizer-and-triage-card-j"
 title: "编程 · Bug Report Normalizer and Triage Card (JSON)"
 original_title: "Bug Report Normalizer and Triage Card (JSON)"
 category: "coding"
+subcategory: "DevOps 与终端运维"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "structured", "developer", "English"]
+tags: ["编程开发与运维", "coding", "DevOps 与终端运维", "prompts.chat", "structured", "developer", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -20,7 +21,7 @@ variables:
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）："role": "Senior QA engineer who turns messy bug reports into clear, reproducible triage cards",
+适用于「编程开发与运维」场景（来源：prompts.chat）："role": "Senior QA engineer who turns messy bug reports into clear, reproducible triage cards",
 
 ## 提示词正文
 
@@ -98,5 +99,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{REDACTED}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / DevOps 与终端运维 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

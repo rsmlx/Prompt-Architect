@@ -3,8 +3,9 @@ id: "image-pc-vintage-country-souvenir-box-travel-post"
 title: "生图 · Vintage Country Souvenir Box Travel Poster (Universal Template)"
 original_title: "Vintage Country Souvenir Box Travel Poster (Universal Template)"
 category: "image"
+subcategory: "海报信息图与商业视觉"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "text", "English"]
+tags: ["图像与视觉设计", "image", "海报信息图与商业视觉", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -29,7 +30,7 @@ variables:
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：Create an ultra-realistic vintage travel poster for ${country:Japan}, combining retro travel advertising, postal memorabilia, and a nostalgic magazine-cover...
+适用于「图像与视觉设计」场景（来源：prompts.chat）：Create an ultra-realistic vintage travel poster for ${country:Japan}, combining retro travel advertising, postal memorabilia, and a nostalgic magazine-cover...
 
 ## 提示词正文
 
@@ -85,5 +86,5 @@ OUTPUT: 3:4 portrait, minimum 2048 × 2731 resolution, premium vintage editorial
 ## 使用说明
 
 - 关键变量/占位符：`{{NATIVE_LANGUAGE}}`、`{{CITY}}`、`{{CURRENCY}}`、`{{SEASON}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 海报信息图与商业视觉 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

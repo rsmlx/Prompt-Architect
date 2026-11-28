@@ -3,8 +3,9 @@ id: "learning-shortcut-262"
 title: "学习计划制定"
 original_title: "学习计划制定"
 category: "learning"
+subcategory: "教学设计与知识测评"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "社区贡献", "contribute", "教学育儿", "pedagogy", "English"]
+tags: ["学习辅导与双语翻译", "learning", "教学设计与知识测评", "社区贡献", "contribute", "教学育儿", "pedagogy", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ I want to enhance my [目标技能] through a personalized 30-day learning plan.
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 教学设计与知识测评 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

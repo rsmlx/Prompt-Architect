@@ -3,8 +3,9 @@ id: "meta-prompt-peg-reliability"
 title: "提示工程范式 · Reliability"
 original_title: "Reliability"
 category: "meta-prompt"
+subcategory: "官方指南与经典范式"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "Prompt Engineering", "提示词工程", "Reliability", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "官方指南与经典范式", "Prompt Engineering", "提示词工程", "Reliability", "English"]
 model: "通用"
 source: "dair-ai/Prompt-Engineering-Guide"
 source_url: "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-reliability.md"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「元提示词与工程」场景（来源：Prompt-Engineering-Guide）：We have seen already how effective well-crafted prompts can be for various tasks using techniques like few-shot learning. As we think about building real-wor...
+适用于「元提示词与提示工程」场景（来源：Prompt-Engineering-Guide）：We have seen already how effective well-crafted prompts can be for various tasks using techniques like few-shot learning. As we think about building real-wor...
 
 ## 提示词正文
 
@@ -40,5 +41,5 @@ Q: Who is Neto Beto Roberto?
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 官方指南与经典范式 · 正文语言：`en`
 - 收录来源：[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-reliability.md) · 开源协议：`MIT`

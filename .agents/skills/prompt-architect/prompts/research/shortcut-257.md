@@ -3,8 +3,9 @@ id: "research-shortcut-257"
 title: "学术写作 - 概念界定"
 original_title: "学术写作 - 概念界定"
 category: "research"
+subcategory: "学位论文全流程"
 lang: "en"
-tags: ["调研与学术研究", "research", "社区贡献", "contribute", "学术", "academic", "English"]
+tags: ["调研与学术研究", "research", "学位论文全流程", "社区贡献", "contribute", "学术", "academic", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -34,5 +35,5 @@ As a top researcher and specialist in【对应领域】, provide a detailed expl
 ## 使用说明
 
 - 关键变量/占位符：`{{对应领域}}`、`{{概念}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 学位论文全流程 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

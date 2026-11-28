@@ -3,8 +3,9 @@ id: "agent-ai-agent-specialist"
 title: "Ai Agent Specialist 开发规范 (Cursor Rules)"
 original_title: "ai-agent-specialist"
 category: "agent"
+subcategory: "开发与运维 Agent"
 lang: "en"
-tags: ["单 Agent 工作流", "agent", "Cursor Rules", "编码规范", "coding", "ai", "specialist", "English"]
+tags: ["单 Agent 与系统提示", "agent", "开发与运维 Agent", "Cursor Rules", "编码规范", "cursor-rules", "ai", "specialist", "English"]
 model: "Cursor / Coding Agent"
 source: "PatrickJS/awesome-cursorrules"
 source_url: "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ai-agent-specialist.mdc"
@@ -69,5 +70,5 @@ Every rule includes a WHY explanation for the reasoning behind it.
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`agent` / 开发与运维 Agent · 正文语言：`en`
 - 收录来源：[PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ai-agent-specialist.mdc) · 开源协议：`CC0-1.0`

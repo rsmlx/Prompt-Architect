@@ -3,8 +3,9 @@ id: "marketing-seo-to-geo-transition-comparison"
 title: "SEO到GEO转型对比分析提示词"
 original_title: "SEO到GEO转型对比分析提示词"
 category: "marketing"
+subcategory: "SEO/GEO 与流量增长"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "SEO", "GEO", "转型对比", "中文"]
+tags: ["营销与内容运营", "marketing", "SEO/GEO 与流量增长", "SEO", "GEO", "转型对比", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/seo-to-geo-transition-comparison.md"
@@ -146,5 +147,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / SEO/GEO 与流量增长 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/seo-to-geo-transition-comparison.md) · 开源协议：`CC-BY-4.0`

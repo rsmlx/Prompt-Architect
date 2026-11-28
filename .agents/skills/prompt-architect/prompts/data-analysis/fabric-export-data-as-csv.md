@@ -3,8 +3,9 @@ id: "data-analysis-fabric-export-data-as-csv"
 title: "数据 · Export Data As CSV"
 original_title: "export_data_as_csv"
 category: "data-analysis"
+subcategory: "指标诊断与科学计算"
 lang: "en"
-tags: ["数据分析与可视化", "data-analysis", "Fabric", "export_data_as_csv", "export-data-as-csv", "English"]
+tags: ["数据分析与图表可视化", "data-analysis", "指标诊断与科学计算", "Fabric", "export_data_as_csv", "export-data-as-csv", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/export_data_as_csv"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「数据分析与可视化」场景（来源：Fabric）：Extracts and outputs all data structures from the input in properly formatted CSV data.
+适用于「数据分析与图表可视化」场景（来源：Fabric）：Extracts and outputs all data structures from the input in properly formatted CSV data.
 
 ## 提示词正文
 
@@ -48,5 +49,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 指标诊断与科学计算 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/export_data_as_csv) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "product-fabric-analyze-product-feedback"
 title: "分析产品反馈 (Analyze Product Feedback)"
 original_title: "analyze_product_feedback"
 category: "product"
+subcategory: "产品需求与项目管理"
 lang: "en"
-tags: ["产品与效率办公", "product", "Fabric", "analyze_product_feedback", "analyze-product-feedback", "English"]
+tags: ["产品管理与效率办公", "product", "产品需求与项目管理", "Fabric", "analyze_product_feedback", "analyze-product-feedback", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_product_feedback"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：Fabric）：A prompt for analyzing and organizing user feedback by identifying themes, consolidating similar comments, and prioritizing them based on usefulness.
+适用于「产品管理与效率办公」场景（来源：Fabric）：A prompt for analyzing and organizing user feedback by identifying themes, consolidating similar comments, and prioritizing them based on usefulness.
 
 ## 提示词正文
 
@@ -74,5 +75,5 @@ INPUT:%
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 产品需求与项目管理 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_product_feedback) · 开源协议：`MIT`

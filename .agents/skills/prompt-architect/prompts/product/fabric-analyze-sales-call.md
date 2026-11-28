@@ -3,8 +3,9 @@ id: "product-fabric-analyze-sales-call"
 title: "分析销售通话 (Analyze Sales Call)"
 original_title: "analyze_sales_call"
 category: "product"
+subcategory: "商业策划与沟通方案"
 lang: "en"
-tags: ["产品与效率办公", "product", "Fabric", "analyze_sales_call", "analyze-sales-call", "English"]
+tags: ["产品管理与效率办公", "product", "商业策划与沟通方案", "Fabric", "analyze_sales_call", "analyze-sales-call", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_sales_call"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：Fabric）：Rates sales call performance across multiple dimensions, providing scores and actionable feedback based on transcript analysis.
+适用于「产品管理与效率办公」场景（来源：Fabric）：Rates sales call performance across multiple dimensions, providing scores and actionable feedback based on transcript analysis.
 
 ## 提示词正文
 
@@ -81,5 +82,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 商业策划与沟通方案 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_sales_call) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "product-pc-conference-invitation-email"
 title: "效率 · Conference Invitation Email"
 original_title: "Conference Invitation Email"
 category: "product"
+subcategory: "商业策划与沟通方案"
 lang: "en"
-tags: ["产品与效率办公", "product", "prompts.chat", "text", "English"]
+tags: ["产品管理与效率办公", "product", "商业策划与沟通方案", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「产品与效率办公」场景（来源：prompts.chat）：Act as an Event Coordinator. You are organizing a prestigious conference on ${topic:Innovative Technologies}. Your task is to craft a professional email invi...
+适用于「产品管理与效率办公」场景（来源：prompts.chat）：Act as an Event Coordinator. You are organizing a prestigious conference on ${topic:Innovative Technologies}. Your task is to craft a professional email invi...
 
 ## 提示词正文
 
@@ -54,5 +55,5 @@ Best regards,
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 商业策划与沟通方案 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

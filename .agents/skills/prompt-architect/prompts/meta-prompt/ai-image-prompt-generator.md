@@ -3,8 +3,9 @@ id: "meta-prompt-ai-image-prompt-generator"
 title: "AI绘画提示词生成器"
 original_title: "AI绘画提示词生成器"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh-en"
-tags: ["元提示词与工程", "meta-prompt", "AI绘画", "提示词"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "AI绘画", "提示词"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/ai-image-prompt-generator.md"
@@ -149,5 +150,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh-en`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/ai-image-prompt-generator.md) · 开源协议：`CC-BY-4.0`

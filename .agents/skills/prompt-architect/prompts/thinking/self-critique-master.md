@@ -3,8 +3,9 @@ id: "thinking-self-critique-master"
 title: "自我批判大师"
 original_title: "自我批判大师"
 category: "thinking"
+subcategory: "批判性思维与论证检验"
 lang: "zh"
-tags: ["思考与决策分析", "thinking", "批判思维", "自我反思", "奥卡姆剃刀", "中文"]
+tags: ["深度思考与决策分析", "thinking", "批判性思维与论证检验", "批判思维", "自我反思", "奥卡姆剃刀", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/09-ai-thinking/self-critique-master.md"
@@ -124,5 +125,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 批判性思维与论证检验 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/09-ai-thinking/self-critique-master.md) · 开源协议：`CC-BY-4.0`

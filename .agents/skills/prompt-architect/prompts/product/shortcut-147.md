@@ -3,8 +3,9 @@ id: "product-shortcut-147"
 title: "人事主管"
 original_title: "人事主管"
 category: "product"
+subcategory: "求职面试与职场效率"
 lang: "en"
-tags: ["产品与效率办公", "product", "企业管理", "company", "English"]
+tags: ["产品管理与效率办公", "product", "求职面试与职场效率", "企业管理", "company", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ I want you to act as a Talent Coach for interviews. I will give you a job title 
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 求职面试与职场效率 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

@@ -3,8 +3,9 @@ id: "product-contract-generator"
 title: "合同生成器"
 original_title: "合同生成器"
 category: "product"
+subcategory: "产品需求与项目管理"
 lang: "zh"
-tags: ["产品与效率办公", "product", "合同", "文档生成", "工作流", "中文"]
+tags: ["产品管理与效率办公", "product", "产品需求与项目管理", "合同", "文档生成", "工作流", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/02-ai-work/contract-generator.md"
@@ -62,5 +63,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 产品需求与项目管理 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/02-ai-work/contract-generator.md) · 开源协议：`CC-BY-4.0`

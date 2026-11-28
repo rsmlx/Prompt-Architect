@@ -3,8 +3,9 @@ id: "thinking-fabric-analyze-incident"
 title: "分析事件 (Analyze Incident)"
 original_title: "analyze_incident"
 category: "thinking"
+subcategory: "红队推演与风险分析"
 lang: "en"
-tags: ["思考与决策分析", "thinking", "Fabric", "analyze_incident", "analyze-incident", "English"]
+tags: ["深度思考与决策分析", "thinking", "红队推演与风险分析", "Fabric", "analyze_incident", "analyze-incident", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_incident"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「思考与决策分析」场景（来源：Fabric）：Efficiently extract and organize key details from cybersecurity breach articles, focusing on attack type, vulnerable components, attacker and target info, in...
+适用于「深度思考与决策分析」场景（来源：Fabric）：Efficiently extract and organize key details from cybersecurity breach articles, focusing on attack type, vulnerable components, attacker and target info, in...
 
 ## 提示词正文
 
@@ -64,5 +65,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`thinking` / 红队推演与风险分析 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_incident) · 开源协议：`MIT`

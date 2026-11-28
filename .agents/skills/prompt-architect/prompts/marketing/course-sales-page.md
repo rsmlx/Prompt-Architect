@@ -3,8 +3,9 @@ id: "marketing-course-sales-page"
 title: "包装：如何为课程披上好外衣"
 original_title: "包装：如何为课程披上好外衣"
 category: "marketing"
+subcategory: "自媒体爆款与社媒运营"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "课程营销", "售卖", "知识产品", "中文"]
+tags: ["营销与内容运营", "marketing", "自媒体爆款与社媒运营", "课程营销", "售卖", "知识产品", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/course-sales-page.md"
@@ -87,5 +88,5 @@ Format（格式）：
 ## 使用说明
 
 - 关键变量/占位符：`{{课程名称}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 自媒体爆款与社媒运营 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/course-sales-page.md) · 开源协议：`CC-BY-4.0`

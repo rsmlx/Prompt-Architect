@@ -3,8 +3,9 @@ id: "image-pc-3d-layered-paper-cut-architectural-trave"
 title: "生图 · 3D Layered Paper-Cut Architectural Travel Poster: Fill-in Template for Any Landmark, City and Country (2:3)"
 original_title: "3D Layered Paper-Cut Architectural Travel Poster: Fill-in Template for Any Landmark, City and Country (2:3)"
 category: "image"
+subcategory: "海报信息图与商业视觉"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "text", "English"]
+tags: ["图像与视觉设计", "image", "海报信息图与商业视觉", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -26,7 +27,7 @@ variables:
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：Create an extraordinarily beautiful 3D layered paper-cut architectural travel poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+适用于「图像与视觉设计」场景（来源：prompts.chat）：Create an extraordinarily beautiful 3D layered paper-cut architectural travel poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
 
 ## 提示词正文
 
@@ -125,5 +126,5 @@ Portrait 2:3 composition. No watermark, no unnecessary text, no photorealistic b
 ## 使用说明
 
 - 关键变量/占位符：`{{LANDMARK_NAME}}`、`{{CITY}}`、`{{COUNTRY}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 海报信息图与商业视觉 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

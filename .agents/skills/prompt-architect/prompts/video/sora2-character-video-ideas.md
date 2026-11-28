@@ -3,8 +3,9 @@ id: "video-sora2-character-video-ideas"
 title: "Sora2主人公视频创意生成器"
 original_title: "Sora2主人公视频创意生成器"
 category: "video"
+subcategory: "视频分析与章节拆解"
 lang: "zh"
-tags: ["视频与分镜脚本", "video", "Sora2", "视频创意", "双语输出", "中文"]
+tags: ["视频与分镜脚本", "video", "视频分析与章节拆解", "Sora2", "视频创意", "双语输出", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/sora2-character-video-ideas.md"
@@ -367,5 +368,5 @@ Lao Wang is having a therapy session with a depressed AI chatbot on a couch, hol
 ## 使用说明
 
 - 关键变量/占位符：`{{Role_角色定义}}`、`{{Task_任务说明}}`、`{{职业_场景反差}}`、`{{尺度_比例反差}}`、`{{文化梗融合}}`、`{{物理荒诞}}`、`{{时空错位}}`、`{{Format_输出格式}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`video` / 视频分析与章节拆解 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/sora2-character-video-ideas.md) · 开源协议：`CC-BY-4.0`

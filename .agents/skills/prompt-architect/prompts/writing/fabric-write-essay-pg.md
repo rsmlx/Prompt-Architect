@@ -3,8 +3,9 @@ id: "writing-fabric-write-essay-pg"
 title: "写作 · Write Essay Pg"
 original_title: "write_essay_pg"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "write_essay_pg", "write-essay-pg", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "Fabric", "write_essay_pg", "write-essay-pg", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_essay_pg"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Writes concise, clear essays in the style of Paul Graham, focusing on simplicity, clarity, and illumination of the provided topic.
+适用于「写作与文本改写」场景（来源：Fabric）：Writes concise, clear essays in the style of Paul Graham, focusing on simplicity, clarity, and illumination of the provided topic.
 
 ## 提示词正文
 
@@ -349,5 +350,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_essay_pg) · 开源协议：`MIT`

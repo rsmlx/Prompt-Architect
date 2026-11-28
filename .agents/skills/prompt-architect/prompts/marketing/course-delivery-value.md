@@ -3,8 +3,9 @@ id: "marketing-course-delivery-value"
 title: "交付：如何让用户感觉很超值"
 original_title: "交付：如何让用户感觉很超值"
 category: "marketing"
+subcategory: "SEO/GEO 与流量增长"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "课程营销", "设计", "知识产品", "中文"]
+tags: ["营销与内容运营", "marketing", "SEO/GEO 与流量增长", "课程营销", "设计", "知识产品", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/course-delivery-value.md"
@@ -58,5 +59,5 @@ Format（格式）：
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / SEO/GEO 与流量增长 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/course-delivery-value.md) · 开源协议：`CC-BY-4.0`

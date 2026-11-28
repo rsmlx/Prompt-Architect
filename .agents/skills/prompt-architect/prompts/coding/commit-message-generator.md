@@ -3,8 +3,9 @@ id: "coding-commit-message-generator"
 title: "Git 提交信息生成"
 original_title: "Commit Message Generator"
 category: "coding"
+subcategory: "DevOps 与终端运维"
 lang: "zh-en"
-tags: ["编程开发", "coding", "git", "commit", "规范", "Commit Message Generator"]
+tags: ["编程开发与运维", "coding", "DevOps 与终端运维", "git", "commit", "规范", "Commit Message Generator"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -38,5 +39,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写改动内容}}`
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / DevOps 与终端运维 · 正文语言：`zh-en`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

@@ -3,8 +3,9 @@ id: "research-fabric-analyze-paper"
 title: "分析论文 (Analyze Paper)"
 original_title: "analyze_paper"
 category: "research"
+subcategory: "学位论文全流程"
 lang: "en"
-tags: ["调研与学术研究", "research", "Fabric", "analyze_paper", "analyze-paper", "English"]
+tags: ["调研与学术研究", "research", "学位论文全流程", "Fabric", "analyze_paper", "analyze-paper", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_paper"
@@ -152,5 +153,5 @@ Theoretical   [--3-------]     Empirical
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 学位论文全流程 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/analyze_paper) · 开源协议：`MIT`

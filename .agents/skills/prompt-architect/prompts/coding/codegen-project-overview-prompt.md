@@ -3,8 +3,9 @@ id: "coding-codegen-project-overview-prompt"
 title: "代码生成·项目整体梳理"
 original_title: "代码生成·项目整体梳理"
 category: "coding"
+subcategory: "架构设计与系统实现"
 lang: "zh"
-tags: ["编程开发", "coding", "best-prompts", "codegen-project-overview", "中文"]
+tags: ["编程开发与运维", "coding", "架构设计与系统实现", "best-prompts", "codegen-project-overview", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/codegen-project-overview-prompt.md"
@@ -75,5 +76,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{梳理格式_大纲}}`、`{{项目信息_仓库路径}}`、`{{项目信息}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 架构设计与系统实现 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/codegen-project-overview-prompt.md) · 开源协议：`Apache-2.0`

@@ -3,8 +3,9 @@ id: "writing-fabric-write-nuclei-template-rule"
 title: "写作 · Write Nuclei Template Rule"
 original_title: "write_nuclei_template_rule"
 category: "writing"
+subcategory: "文章与通用写作"
 lang: "en"
-tags: ["写作改写", "writing", "Fabric", "write_nuclei_template_rule", "write-nuclei-template-rule", "English"]
+tags: ["写作与文本改写", "writing", "文章与通用写作", "Fabric", "write_nuclei_template_rule", "write-nuclei-template-rule", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_nuclei_template_rule"
@@ -41,7 +42,7 @@ variables:
 
 ## 适用场景
 
-适用于「写作改写」场景（来源：Fabric）：Generates Nuclei YAML templates for detecting vulnerabilities using HTTP requests, matchers, extractors, and dynamic data extraction.
+适用于「写作与文本改写」场景（来源：Fabric）：Generates Nuclei YAML templates for detecting vulnerabilities using HTTP requests, matchers, extractors, and dynamic data extraction.
 
 ## 提示词正文
 
@@ -1824,5 +1825,5 @@ INPUT:
 ## 使用说明
 
 - 关键变量/占位符：`{{BaseURL}}`、`{{FQDN}}`、`{{a1}}`、`{{a2}}`、`{{Hostname}}`、`{{interactsh_url}}`、`{{alg}}`、`{{sig}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 文章与通用写作 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/write_nuclei_template_rule) · 开源协议：`MIT`

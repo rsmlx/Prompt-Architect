@@ -3,8 +3,9 @@ id: "marketing-geo-metrics-monitoring-analysis"
 title: "GEO数据监测分析提示词"
 original_title: "GEO数据监测分析提示词"
 category: "marketing"
+subcategory: "SEO/GEO 与流量增长"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "GEO", "数据监测", "指标分析", "中文"]
+tags: ["营销与内容运营", "marketing", "SEO/GEO 与流量增长", "GEO", "数据监测", "指标分析", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-metrics-monitoring-analysis.md"
@@ -256,5 +257,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{Role_GEO数据分析专家}}`、`{{Task_GEO指标监测分析任务}}`、`{{Format_分析报告格式}}`、`{{执行摘要}}`、`{{基础指标表现}}`、`{{质量指标分析}}`、`{{商业指标评估}}`、`{{问题诊断与解决方案}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / SEO/GEO 与流量增长 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/geo-metrics-monitoring-analysis.md) · 开源协议：`CC-BY-4.0`

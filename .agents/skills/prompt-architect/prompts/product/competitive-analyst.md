@@ -3,8 +3,9 @@ id: "product-competitive-analyst"
 title: "竞品分析师"
 original_title: "Competitive Analyst"
 category: "product"
+subcategory: "产品需求与项目管理"
 lang: "zh"
-tags: ["产品与效率办公", "product", "竞品", "分析", "产品", "Competitive Analyst", "中文"]
+tags: ["产品管理与效率办公", "product", "产品需求与项目管理", "竞品", "分析", "产品", "Competitive Analyst", "中文"]
 model: "通用"
 source: "AnonymousLeeJJ/awesome-ai-prompts"
 source_url: "https://github.com/AnonymousLeeJJ/awesome-ai-prompts"
@@ -42,5 +43,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{填写}}`、`{{填写_2_3_个}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`product` / 产品需求与项目管理 · 正文语言：`zh`
 - 收录来源：[AnonymousLeeJJ/awesome-ai-prompts](https://github.com/AnonymousLeeJJ/awesome-ai-prompts) · 开源协议：`CC0-1.0`

@@ -3,8 +3,9 @@ id: "writing-doc-work-report-prompt"
 title: "工作汇报"
 original_title: "工作汇报"
 category: "writing"
+subcategory: "公文与结构化文档"
 lang: "zh"
-tags: ["写作改写", "writing", "best-prompts", "doc-work-report", "中文"]
+tags: ["写作与文本改写", "writing", "公文与结构化文档", "best-prompts", "doc-work-report", "中文"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/doc-work-report-prompt.md"
@@ -112,5 +113,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{草稿_背景信息}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 公文与结构化文档 · 正文语言：`zh`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/doc-work-report-prompt.md) · 开源协议：`Apache-2.0`

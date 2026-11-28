@@ -3,8 +3,9 @@ id: "meta-prompt-cut-everything-video-generator"
 title: "切万物视频提示词生成器"
 original_title: "切万物视频提示词生成器"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "zh-en"
-tags: ["元提示词与工程", "meta-prompt", "视频创意", "ASMR", "双语提示词"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "视频创意", "ASMR", "双语提示词"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/cut-everything-video-generator.md"
@@ -75,5 +76,5 @@ Extreme close-up, slightly overhead angle. One hand firmly holds [object descrip
 ## 使用说明
 
 - 关键变量/占位符：`{{中文版}}`、`{{English_Version}}`
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`zh-en`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/cut-everything-video-generator.md) · 开源协议：`CC-BY-4.0`

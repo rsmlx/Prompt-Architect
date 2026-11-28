@@ -3,8 +3,9 @@ id: "meta-prompt-prompt-e2e51da5"
 title: "数据分析知识探索专家"
 original_title: "数据分析知识探索专家"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "LangGPT", "结构化提示词", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "LangGPT", "结构化提示词", "中文"]
 model: "通用"
 source: "langgptai/LangGPT"
 source_url: "https://github.com/langgptai/LangGPT/blob/main/examples/数据分析.md"
@@ -70,5 +71,5 @@ Description: 擅长数据分析，对你提出的任何数据分析术语、工�
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh`
 - 收录来源：[langgptai/LangGPT](https://github.com/langgptai/LangGPT/blob/main/examples/数据分析.md) · 开源协议：`Apache-2.0`

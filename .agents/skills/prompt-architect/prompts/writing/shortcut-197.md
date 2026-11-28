@@ -3,8 +3,9 @@ id: "writing-shortcut-197"
 title: "Nature 风格润色"
 original_title: "Nature 风格润色"
 category: "writing"
+subcategory: "润色改写与纠错"
 lang: "en"
-tags: ["写作改写", "writing", "社区贡献", "contribute", "写作", "write", "English"]
+tags: ["写作与文本改写", "writing", "润色改写与纠错", "社区贡献", "contribute", "写作", "write", "English"]
 model: "通用"
 source: "rockbenben/ChatGPT-Shortcut"
 source_url: "https://github.com/rockbenben/ChatGPT-Shortcut"
@@ -28,5 +29,5 @@ I want you to act as an professional spelling and grammer corrector and improver
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`writing` / 润色改写与纠错 · 正文语言：`en`
 - 收录来源：[rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) · 开源协议：`MIT`

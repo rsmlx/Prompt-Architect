@@ -3,8 +3,9 @@ id: "data-analysis-drawio-diagram-generator-prompt"
 title: "Draw.io 图表生成器"
 original_title: "Draw.io 图表生成器"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "zh-en"
-tags: ["数据分析与可视化", "data-analysis", "best-prompts", "drawio-diagram-generator"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "best-prompts", "drawio-diagram-generator"]
 model: "通用"
 source: "xstongxue/best-prompts"
 source_url: "https://github.com/xstongxue/best-prompts/blob/main/prompts/drawio-diagram-generator-prompt.md"
@@ -90,5 +91,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{需求描述}}`、`{{参考信息}}`
-- 正文语言：`zh-en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`zh-en`
 - 收录来源：[xstongxue/best-prompts](https://github.com/xstongxue/best-prompts/blob/main/prompts/drawio-diagram-generator-prompt.md) · 开源协议：`Apache-2.0`

@@ -3,8 +3,9 @@ id: "multi-agent-plan-implement-review"
 title: "规划-实现-审查多角色协作"
 original_title: "规划-实现-审查多角色协作"
 category: "multi-agent"
+subcategory: "多角色协同与交接编排"
 lang: "zh"
-tags: ["多 Agent 协作", "multi-agent", "多智能体", "协作", "分工", "交接", "workflow", "中文"]
+tags: ["多 Agent 协作", "multi-agent", "多角色协同与交接编排", "多智能体", "协作", "分工", "交接", "workflow", "中文"]
 model: "通用"
 source: "promptbetter (built-in)"
 source_url: ""
@@ -49,5 +50,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{goal}}`、`{{shared_artifact}}`、`{{acceptance_criteria}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`multi-agent` / 多角色协同与交接编排 · 正文语言：`zh`
 - 收录来源：promptbetter (built-in) · 开源协议：`Apache-2.0`

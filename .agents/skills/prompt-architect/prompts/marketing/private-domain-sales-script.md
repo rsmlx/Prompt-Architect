@@ -3,8 +3,9 @@ id: "marketing-private-domain-sales-script"
 title: "私域成交话术专家"
 original_title: "私域成交话术专家"
 category: "marketing"
+subcategory: "品牌文案与课程转化"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "私域成交", "销售话术", "中文"]
+tags: ["营销与内容运营", "marketing", "品牌文案与课程转化", "私域成交", "销售话术", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/private-domain-sales-script.md"
@@ -155,5 +156,5 @@ variables:
 ## 使用说明
 
 - 关键变量/占位符：`{{user_information}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 品牌文案与课程转化 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/06-ai-content/private-domain-sales-script.md) · 开源协议：`CC-BY-4.0`

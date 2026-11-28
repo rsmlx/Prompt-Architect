@@ -3,8 +3,9 @@ id: "marketing-lesson-peak-experience"
 title: "讲课：如何让学员听课听上瘾"
 original_title: "讲课：如何让学员听课听上瘾"
 category: "marketing"
+subcategory: "品牌文案与课程转化"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "课程营销", "运营", "知识产品", "中文"]
+tags: ["营销与内容运营", "marketing", "品牌文案与课程转化", "课程营销", "运营", "知识产品", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/lesson-peak-experience.md"
@@ -61,5 +62,5 @@ Format（格式）：
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 品牌文案与课程转化 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/lesson-peak-experience.md) · 开源协议：`CC-BY-4.0`

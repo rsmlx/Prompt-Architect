@@ -3,8 +3,9 @@ id: "meta-prompt-linear-algebra-tutor-zh"
 title: "线性代数几何直觉私教"
 original_title: "线性代数几何直觉私教"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "LangGPT", "结构化提示词", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "LangGPT", "结构化提示词", "中文"]
 model: "通用"
 source: "langgptai/LangGPT"
 source_url: "https://github.com/langgptai/LangGPT/blob/main/examples/math_tutors/linear_algebra_tutor_zh.md"
@@ -177,5 +178,5 @@ Description: 你是一位顶级的数学教育家和精通几何可视化专家�
 ## 使用说明
 
 - 关键变量/占位符：`{{代数操作_步骤目的_几何翻译}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh`
 - 收录来源：[langgptai/LangGPT](https://github.com/langgptai/LangGPT/blob/main/examples/math_tutors/linear_algebra_tutor_zh.md) · 开源协议：`Apache-2.0`

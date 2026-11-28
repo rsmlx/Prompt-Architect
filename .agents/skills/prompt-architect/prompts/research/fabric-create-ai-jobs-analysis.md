@@ -3,8 +3,9 @@ id: "research-fabric-create-ai-jobs-analysis"
 title: "生成AI岗位分析 (Create AI Jobs Analysis)"
 original_title: "create_ai_jobs_analysis"
 category: "research"
+subcategory: "行业分析与规划研究"
 lang: "en"
-tags: ["调研与学术研究", "research", "Fabric", "create_ai_jobs_analysis", "create-ai-jobs-analysis", "English"]
+tags: ["调研与学术研究", "research", "行业分析与规划研究", "Fabric", "create_ai_jobs_analysis", "create-ai-jobs-analysis", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_ai_jobs_analysis"
@@ -58,5 +59,5 @@ INPUT:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`research` / 行业分析与规划研究 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/create_ai_jobs_analysis) · 开源协议：`MIT`

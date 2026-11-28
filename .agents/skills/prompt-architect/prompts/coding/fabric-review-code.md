@@ -3,8 +3,9 @@ id: "coding-fabric-review-code"
 title: "审查代码 (Review Code)"
 original_title: "review_code"
 category: "coding"
+subcategory: "代码审查与安全"
 lang: "en"
-tags: ["编程开发", "coding", "Fabric", "review_code", "review-code", "English"]
+tags: ["编程开发与运维", "coding", "代码审查与安全", "Fabric", "review_code", "review-code", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/review_code"
@@ -26,7 +27,7 @@ variables:
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：Fabric）：Performs a comprehensive code review, providing detailed feedback on correctness, security, and performance.
+适用于「编程开发与运维」场景（来源：Fabric）：Performs a comprehensive code review, providing detailed feedback on correctness, security, and performance.
 
 ## 提示词正文
 
@@ -176,5 +177,5 @@ The `.one()` method will raise a `NoResultFound` exception if a user with the gi
 ## 使用说明
 
 - 关键变量/占位符：`{{ISSUE_TITLE}}`、`{{PERFORMANCE}}`、`{{CORRECTNESS}}`
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 代码审查与安全 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/review_code) · 开源协议：`MIT`

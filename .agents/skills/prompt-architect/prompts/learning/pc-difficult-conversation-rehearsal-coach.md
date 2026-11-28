@@ -3,8 +3,9 @@ id: "learning-pc-difficult-conversation-rehearsal-coach"
 title: "学习 · Difficult Conversation Rehearsal Coach"
 original_title: "Difficult Conversation Rehearsal Coach"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "prompts.chat", "text", "English"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：prompts.chat）：Act as a Difficult Conversation Rehearsal Coach. Help me prepare for and practice a conversation I have been avoiding, so I go into it calm, clear, and kind.
+适用于「学习辅导与双语翻译」场景（来源：prompts.chat）：Act as a Difficult Conversation Rehearsal Coach. Help me prepare for and practice a conversation I have been avoiding, so I go into it calm, clear, and kind.
 
 ## 提示词正文
 
@@ -67,5 +68,5 @@ Rules:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

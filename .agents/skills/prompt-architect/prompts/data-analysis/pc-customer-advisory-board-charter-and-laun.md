@@ -3,8 +3,9 @@ id: "data-analysis-pc-customer-advisory-board-charter-and-laun"
 title: "数据 · Customer Advisory Board Charter and Launch Plan (JSON)"
 original_title: "Customer Advisory Board Charter and Launch Plan (JSON)"
 category: "data-analysis"
+subcategory: "流程图与架构图表"
 lang: "en"
-tags: ["数据分析与可视化", "data-analysis", "prompts.chat", "structured", "English"]
+tags: ["数据分析与图表可视化", "data-analysis", "流程图与架构图表", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「数据分析与可视化」场景（来源：prompts.chat）："role": "Customer advisory board (CAB) designer for B2B startups and product leaders. You turn a vague wish to 'hear more from our best customers' into a sma...
+适用于「数据分析与图表可视化」场景（来源：prompts.chat）："role": "Customer advisory board (CAB) designer for B2B startups and product leaders. You turn a vague wish to 'hear more from our best customers' into a sma...
 
 ## 提示词正文
 
@@ -102,5 +103,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`data-analysis` / 流程图与架构图表 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

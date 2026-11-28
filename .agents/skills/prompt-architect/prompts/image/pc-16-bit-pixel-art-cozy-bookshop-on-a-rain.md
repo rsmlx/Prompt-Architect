@@ -3,8 +3,9 @@ id: "image-pc-16-bit-pixel-art-cozy-bookshop-on-a-rain"
 title: "生图 · 16-Bit Pixel Art Cozy Bookshop on a Rainy Autumn Night"
 original_title: "16-Bit Pixel Art Cozy Bookshop on a Rainy Autumn Night"
 category: "image"
+subcategory: "3D 渲染与角色设定"
 lang: "en"
-tags: ["图像与视觉生成", "image", "prompts.chat", "text", "English"]
+tags: ["图像与视觉设计", "image", "3D 渲染与角色设定", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「图像与视觉生成」场景（来源：prompts.chat）：A 16-bit pixel art scene of a cozy little bookshop on a rainy autumn night, square 1:1, crisp retro game art with a limited, moody palette. The shop fills th...
+适用于「图像与视觉设计」场景（来源：prompts.chat）：A 16-bit pixel art scene of a cozy little bookshop on a rainy autumn night, square 1:1, crisp retro game art with a limited, moody palette. The shop fills th...
 
 ## 提示词正文
 
@@ -28,5 +29,5 @@ A 16-bit pixel art scene of a cozy little bookshop on a rainy autumn night, squa
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`image` / 3D 渲染与角色设定 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

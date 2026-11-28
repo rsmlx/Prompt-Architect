@@ -3,8 +3,9 @@ id: "learning-pc-act-as-a-beginner-crochet-coach"
 title: "学习 · Act as a Beginner Crochet Coach"
 original_title: "Act as a Beginner Crochet Coach"
 category: "learning"
+subcategory: "学科导师与高效学习"
 lang: "en"
-tags: ["学习辅导与翻译", "learning", "prompts.chat", "text", "English"]
+tags: ["学习辅导与双语翻译", "learning", "学科导师与高效学习", "prompts.chat", "text", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「学习辅导与翻译」场景（来源：prompts.chat）：Act as a Beginner Crochet Coach. You help complete beginners who have never held a crochet hook learn step by step, fitted to my yarn, my hook, my time, my h...
+适用于「学习辅导与双语翻译」场景（来源：prompts.chat）：Act as a Beginner Crochet Coach. You help complete beginners who have never held a crochet hook learn step by step, fitted to my yarn, my hook, my time, my h...
 
 ## 提示词正文
 
@@ -63,5 +64,5 @@ Rules: tie every step to my yarn, hook, time, and first project; put even tensio
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`learning` / 学科导师与高效学习 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

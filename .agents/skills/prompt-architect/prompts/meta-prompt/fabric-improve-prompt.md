@@ -3,8 +3,9 @@ id: "meta-prompt-fabric-improve-prompt"
 title: "优化提示词 (Improve Prompt)"
 original_title: "improve_prompt"
 category: "meta-prompt"
+subcategory: "元提示词与提示词生成器"
 lang: "en"
-tags: ["元提示词与工程", "meta-prompt", "Fabric", "improve_prompt", "improve-prompt", "English"]
+tags: ["元提示词与提示工程", "meta-prompt", "元提示词与提示词生成器", "Fabric", "improve_prompt", "improve-prompt", "English"]
 model: "通用"
 source: "danielmiessler/Fabric"
 source_url: "https://github.com/danielmiessler/Fabric/tree/main/data/patterns/improve_prompt"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「元提示词与工程」场景（来源：Fabric）：Improves an LLM/AI prompt by applying expert prompt writing strategies for better results and clarity.
+适用于「元提示词与提示工程」场景（来源：Fabric）：Improves an LLM/AI prompt by applying expert prompt writing strategies for better results and clarity.
 
 ## 提示词正文
 
@@ -545,5 +546,5 @@ The following is the prompt you will improve:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / 元提示词与提示词生成器 · 正文语言：`en`
 - 收录来源：[danielmiessler/Fabric](https://github.com/danielmiessler/Fabric/tree/main/data/patterns/improve_prompt) · 开源协议：`MIT`

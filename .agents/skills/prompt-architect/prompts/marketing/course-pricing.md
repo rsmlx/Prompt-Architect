@@ -3,8 +3,9 @@ id: "marketing-course-pricing"
 title: "价格：定价并不由成本决定"
 original_title: "价格：定价并不由成本决定"
 category: "marketing"
+subcategory: "品牌文案与课程转化"
 lang: "zh"
-tags: ["营销与内容运营", "marketing", "课程营销", "售卖", "知识产品", "中文"]
+tags: ["营销与内容运营", "marketing", "品牌文案与课程转化", "课程营销", "售卖", "知识产品", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/course-pricing.md"
@@ -68,5 +69,5 @@ Format（格式）：
 ## 使用说明
 
 - 关键变量/占位符：`{{价格基础建议}}`、`{{综合发布建议}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`marketing` / 品牌文案与课程转化 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/08-ai-marketing/course-marketing/course-pricing.md) · 开源协议：`CC-BY-4.0`

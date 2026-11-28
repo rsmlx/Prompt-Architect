@@ -3,8 +3,9 @@ id: "meta-prompt-article-reverse-engineering"
 title: "文章反编译：结构与风格逆向分析"
 original_title: "文章反编译：结构与风格逆向分析"
 category: "meta-prompt"
+subcategory: "LangGPT 结构化框架"
 lang: "zh"
-tags: ["元提示词与工程", "meta-prompt", "文章反编译", "写作模板", "RTF", "中文"]
+tags: ["元提示词与提示工程", "meta-prompt", "LangGPT 结构化框架", "文章反编译", "写作模板", "RTF", "中文"]
 model: "通用"
 source: "yaojingang/yao-open-prompts"
 source_url: "https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/article-reverse-engineering.md"
@@ -189,5 +190,5 @@ RTF框架，专业的文章逆向工程分析工具，能够深度解构文章�
 ## 使用说明
 
 - 关键变量/占位符：`{{文章类型_生成器}}`
-- 正文语言：`zh`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`meta-prompt` / LangGPT 结构化框架 · 正文语言：`zh`
 - 收录来源：[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts/blob/main/prompts/01-ai-methods/article-reverse-engineering.md) · 开源协议：`CC-BY-4.0`

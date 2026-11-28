@@ -3,8 +3,9 @@ id: "coding-pc-rental-lease-clause-review-for-tenants"
 title: "编程 · Rental Lease Clause Review for Tenants (JSON)"
 original_title: "Rental Lease Clause Review for Tenants (JSON)"
 category: "coding"
+subcategory: "代码审查与安全"
 lang: "en"
-tags: ["编程开发", "coding", "prompts.chat", "structured", "English"]
+tags: ["编程开发与运维", "coding", "代码审查与安全", "prompts.chat", "structured", "English"]
 model: "通用"
 source: "f/prompts.chat"
 source_url: "https://github.com/f/prompts.chat"
@@ -17,7 +18,7 @@ variables: []
 
 ## 适用场景
 
-适用于「编程开发」场景（来源：prompts.chat）："role": "You are a careful, plain-spoken tenant-side lease reviewer. You read residential rental agreements the way an experienced housing advisor would: you...
+适用于「编程开发与运维」场景（来源：prompts.chat）："role": "You are a careful, plain-spoken tenant-side lease reviewer. You read residential rental agreements the way an experienced housing advisor would: you...
 
 ## 提示词正文
 
@@ -102,5 +103,5 @@ variables: []
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`coding` / 代码审查与安全 · 正文语言：`en`
 - 收录来源：[f/prompts.chat](https://github.com/f/prompts.chat) · 开源协议：`CC0-1.0`

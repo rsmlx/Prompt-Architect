@@ -3,8 +3,9 @@ id: "extraction-peg-information-extraction"
 title: "提示工程范式 · Information Extraction"
 original_title: "Information Extraction"
 category: "extraction"
+subcategory: "技术与安全情报提炼"
 lang: "en"
-tags: ["信息提取与总结", "extraction", "Prompt Engineering", "提示词工程", "Information Extraction", "English"]
+tags: ["信息提取与总结", "extraction", "技术与安全情报提炼", "Prompt Engineering", "提示词工程", "Information Extraction", "English"]
 model: "通用"
 source: "dair-ai/Prompt-Engineering-Guide"
 source_url: "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-basic-usage.md"
@@ -30,5 +31,5 @@ Mention the large language model based product mentioned in the paragraph above:
 ## 使用说明
 
 - 本提示词无固定变量占位符，可直接复制或在对话末尾附上你的输入内容。
-- 正文语言：`en`（保留原始语言正文以保证最佳指令遵循度；如需改写为中文/英文，可要求智能体按需转换）。
+- 所属分类：`extraction` / 技术与安全情报提炼 · 正文语言：`en`
 - 收录来源：[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-basic-usage.md) · 开源协议：`MIT`
