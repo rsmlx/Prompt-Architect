@@ -20,7 +20,7 @@
 
 <p>
   <a href="#domain-frameworks"><img src="https://img.shields.io/badge/Domain_Frameworks-16-0EA5E9?style=for-the-badge&logo=blueprint&logoColor=white" alt="16 Domain Frameworks" /></a>
-  <a href="#engineering-standards"><img src="https://img.shields.io/badge/Engineering_Standards-6-06B6D4?style=for-the-badge&logo=checklist&logoColor=white" alt="6 Engineering Standards" /></a>
+  <a href="#engineering-standards"><img src="https://img.shields.io/badge/Engineering_Standards-6-06B6D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="6 Engineering Standards" /></a>
   <a href="#domain-frameworks"><img src="https://img.shields.io/badge/Curated_Examples-186-6366F1?style=for-the-badge&logo=bookstack&logoColor=white" alt="186 Curated Examples" /></a>
   <a href="#structure"><img src="https://img.shields.io/badge/Format-Pure_Markdown-10B981?style=for-the-badge&logo=markdown&logoColor=white" alt="Pure Markdown" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-F59E0B?style=for-the-badge&logo=apache&logoColor=white" alt="Apache-2.0 License" /></a>
@@ -78,8 +78,8 @@ For modern agents with strong reasoning, repository exploration, and terminal ex
 | Dimension | Legacy Raw Prompt Collections | Prompt-Architect Three-Layer Engine |
 | :--- | :--- | :--- |
 | **Signal-to-Noise & Context Budget** | Dumps hundreds of raw prompts into search, bloating context | **Intent router loads 1 concise distilled framework** first; examples stay lazy-loaded |
-| **Agent Capability Alignment** | Assumes copy-paste chat loops (*"paste your logs below"*) | Automatically upgrades instructions to **read-before-edit, tool calls &amp; live tests** |
-| **Anti-Hallucination & Quality Gates** | Unbounded outputs with inconsistent structure | Enforces **4-tier evidence separation, strict output specs &amp; 5D pre-delivery checks** |
+| **Agent Capability Alignment** | Assumes copy-paste chat loops (*"paste your logs below"*) | Automatically upgrades instructions to **read-before-edit, tool calls & live tests** |
+| **Anti-Hallucination & Quality Gates** | Unbounded outputs with inconsistent structure | Enforces **4-tier evidence separation, strict output specs & 5D pre-delivery checks** |
 | **Intent Mode Separation** | Often conflates *"do the task"* with *"write me a prompt"* | Explicitly splits **Mode A (Direct Execution)** from **Mode B (Reusable Prompt Delivery)** |
 
 - **Layer 1 · Skill Router ([`SKILL.md`](.agents/skills/prompt-architect/SKILL.md))**: Enforces the 4-stage cognitive loop (*Recognize → Retrieve → Enrich & Adapt → Execute & Verify*) and global 16-domain routing.
@@ -96,11 +96,11 @@ Whenever an agent receives a coding, analysis, writing, research, product, or mu
 
 ```mermaid
 flowchart LR
-    S1["1. Recognize &amp; Scope<br/>Detect Mode A/B · Route Domain"] --> S2["2. Retrieve Framework<br/>Load 1 Framework + Standards"]
+    S1["1. Recognize & Scope<br/>Detect Mode A/B · Route Domain"] --> S2["2. Retrieve Framework<br/>Load 1 Framework + Standards"]
     S2 -. On-Demand 1-2 Files .-> EX["186 Curated Examples<br/>(examples/)"]
-    S2 --> S3["3. Think, Enrich &amp; Adapt<br/>Inject Workspace Context · Prune Noise"]
+    S2 --> S3["3. Think, Enrich & Adapt<br/>Inject Workspace Context · Prune Noise"]
     S3 --> S4{"4. Delivery Mode"}
-    S4 -- "Mode A: Direct Execution" --> MA["Run Tools &amp; Local Checks<br/>Pass 5D Eval Gate"]
+    S4 -- "Mode A: Direct Execution" --> MA["Run Tools & Local Checks<br/>Pass 5D Eval Gate"]
     S4 -- "Mode B: Prompt Delivery" --> MB["Deliver Self-Contained Prompt<br/>With {{variables}} · No Overreach"]
 
     classDef stepNode fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC

@@ -20,7 +20,7 @@
 
 <p>
   <a href="#domain-frameworks"><img src="https://img.shields.io/badge/Domain_Frameworks-16-0EA5E9?style=for-the-badge&logo=blueprint&logoColor=white" alt="16 Domain Frameworks" /></a>
-  <a href="#engineering-standards"><img src="https://img.shields.io/badge/Engineering_Standards-6-06B6D4?style=for-the-badge&logo=checklist&logoColor=white" alt="6 Engineering Standards" /></a>
+  <a href="#engineering-standards"><img src="https://img.shields.io/badge/Engineering_Standards-6-06B6D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="6 Engineering Standards" /></a>
   <a href="#domain-frameworks"><img src="https://img.shields.io/badge/Curated_Examples-186-6366F1?style=for-the-badge&logo=bookstack&logoColor=white" alt="186 Curated Examples" /></a>
   <a href="#structure"><img src="https://img.shields.io/badge/Format-Pure_Markdown-10B981?style=for-the-badge&logo=markdown&logoColor=white" alt="Pure Markdown" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-F59E0B?style=for-the-badge&logo=apache&logoColor=white" alt="Apache-2.0 License" /></a>
